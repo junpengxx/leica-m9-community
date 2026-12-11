@@ -99,6 +99,7 @@ uso y comprobaciones de diagnóstico.
 | Nombre | Tipo | Características | Autor | Original |
 | --- | --- | --- | --- | --- |
 | [leica-m9-firmware, ingeniería inversa completa](06-investigacion/README.md) | [investigación M9] | ⭐ Ingeniería inversa completa de la M9: estructura, color y tablas de objetivos | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock, emulador de la M9](06-investigacion/README.md) | [investigación M9] | ⭐ Emula una M9 completa en el ordenador con el firmware original: una joya para investigar reparaciones | @DujDDx | [Repositorio en GitHub](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public, interior de la cámara](06-investigacion/README.md) | [investigación M9] | Investigación del interior y la interfaz de servicio de la M9 | @saramhs5-art | [Repositorio en GitHub](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9, traslado del color](06-investigacion/README.md) | [color M9] | Lleva el color M9 al móvil y al ordenador | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-investigacion/README.md) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
@@ -109,8 +110,8 @@ uso y comprobaciones de diagnóstico.
 - **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
 - **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
 - **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos
-- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / [lista de segunda mano](04-guias/comprar-de-segunda-mano.md) / [M9 / M9-P / M-E](04-guias/m9-m9p-me.md) / [detección de objetivo 6-bit](04-guias/deteccion-objetivo-6bit.md) / [limpieza del sensor](04-guias/limpieza-sensor.md) / [número de serie](04-guias/numero-de-serie.md) / [M8 o M9](04-guias/m8-o-m9.md) / [exposición y medición](04-guias/exposicion-medicion.md) / [revelado DNG](04-guias/revelado-dng.md) / [ruido a ISO alto](04-guias/iso-alto-ruido.md) / [adaptadores y objetivos de terceros](04-guias/adaptadores-objetivos-terceros.md) / [almacenamiento y humedad](04-guias/almacenamiento-humedad.md) / [canales de reparación](04-guias/reparacion-servicio.md)
-- **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro / [borde rojo](05-diagnostico/borde-rojo.md) / [errores comunes](05-diagnostico/errores-comunes.md)
+- **[04-guias](04-guias/README.md)**: [pasos para actualizar el firmware](04-guias/actualizar-firmware.md) / [elegir tarjeta SD](04-guias/tarjetas-sd.md) / [batería y cargador](04-guias/bateria-cargador.md) / [lista de segunda mano](04-guias/comprar-de-segunda-mano.md) / [M9 / M9-P / M-E](04-guias/m9-m9p-me.md) / [detección de objetivo 6-bit](04-guias/deteccion-objetivo-6bit.md) / [limpieza del sensor](04-guias/limpieza-sensor.md) / [número de serie](04-guias/numero-de-serie.md) / [M8 o M9](04-guias/m8-o-m9.md) / [exposición y medición](04-guias/exposicion-medicion.md) / [revelado DNG](04-guias/revelado-dng.md) / [ruido a ISO alto](04-guias/iso-alto-ruido.md) / [adaptadores y objetivos de terceros](04-guias/adaptadores-objetivos-terceros.md) / [almacenamiento y humedad](04-guias/almacenamiento-humedad.md) / [canales de reparación](04-guias/reparacion-servicio.md)
+- **[05-diagnostico](05-diagnostico/README.md)**: [comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md) / [contador de disparos](05-diagnostico/contador-disparos.md) / [comprobación del telémetro](05-diagnostico/comprobar-telemetro.md) / [borde rojo](05-diagnostico/borde-rojo.md) / [errores comunes](05-diagnostico/errores-comunes.md)
 - **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.)
 - **[07-enlaces](07-enlaces/README.md)**: páginas oficiales de descarga, manuales, foros, reparaciones
 - **[08-preguntas-frecuentes](08-preguntas-frecuentes.md)**: preguntas frecuentes en una página
@@ -123,7 +124,7 @@ Obras y autores recogidos en este archivo:
 
 - Firmware con aspecto de película Leica-M-FilmLab: @shanleiguang
 - Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9: Dabuliuxiansen (Xiaohongshu)
-- Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art
+- Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - Investigación del color de la M9: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
 - Modelo hermano M8: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
 

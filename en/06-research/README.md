@@ -13,6 +13,7 @@ original project — go there and star it to support the author.
 | Project | Author | What it does |
 |---|---|---|
 | [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | The most complete M9 firmware teardown so far: PWAD container, 1021-byte XOR table, CRC-32, 20 colour matrices and tone curves, 58-lens detection table, dual-processor service console; includes unpack/verify/replace tools and a reference rendering implementation (MIT) |
+| [leica-bedrock](https://github.com/DujDDx/leica-bedrock) | @DujDDx | ⭐ M9 emulator: runs the stock 1.216 main-processor firmware (BF547) on a computer, with screen/buttons/virtual SD card/USB, for repair and preservation research — aiming to rebuild service knowledge such as CCD bad-pixel remapping; contains no Leica firmware, bring your own 1.216 file (SHA-256 matches this archive); PolyForm Noncommercial 1.0.0 licence (patches GPL-3.0+); created 2026-12-10, bilingual README. ⚠️ Warning: never put the experimental `M9DbgCmd.ini` into a real camera |
 | [LeicaHacks](https://github.com/alexhude/LeicaHacks) | @alexhude | Early M firmware reverse-engineering toolkit: `pwadsplit` unpacks M8/M9 firmware packages, `xortool` handles the M9 firmware XOR encryption |
 | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) | @saramhs5-art | M9/M9-P 1.216 camera-internals research notes: USB/PTP, service initialisation, storage and FIS/NOR, resident interfaces; publishes only research findings and offline tools, no firmware or disassembly |
 

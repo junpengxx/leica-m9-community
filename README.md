@@ -97,6 +97,7 @@
 | 名称 | 类型 | 特点 | 作者 | 原网页 |
 | --- | --- | --- | --- | --- |
 | [leica-m9-firmware 完全逆向](06-研究工具/README.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock M9 模拟器](06-研究工具/README.md) | [M9 研究] | ⭐ 电脑上模拟整台 M9 跑原厂固件，维修研究神器 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public 机身内部](06-研究工具/README.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9 色彩移植](06-研究工具/README.md) | [M9 色彩] | 把 M9 色彩移植到手机和电脑 | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-研究工具/README.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
@@ -107,8 +108,8 @@
 - **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
 - **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
 - **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明
-- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器 / [二手验机清单](04-新手指南/二手验机清单.md) / [M9 / M9-P / M-E 怎么选](04-新手指南/M9-M9P-ME怎么选.md) / [镜头识别与 6-bit 编码](04-新手指南/镜头识别与6bit编码.md) / [传感器清洁](04-新手指南/传感器清洁.md) / [机身与镜头编号查询](04-新手指南/编号查询.md) / [M8 与 M9 怎么选](04-新手指南/M8与M9怎么选.md) / [曝光与测光](04-新手指南/曝光与测光.md) / [DNG 后期入门](04-新手指南/DNG后期入门.md) / [高 ISO 噪点与可用范围](04-新手指南/高ISO噪点与可用范围.md) / [镜头转接与副厂镜头](04-新手指南/镜头转接与副厂镜头.md) / [长期存放与防潮](04-新手指南/长期存放与防潮.md) / [维修渠道与送修流程](04-新手指南/维修渠道与送修流程.md)
-- **[05-故障自查](05-故障自查/README.md)**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查 / [红移与广角偏色](05-故障自查/红移与广角偏色.md) / [常见报错自查](05-故障自查/常见报错自查.md)
+- **[04-新手指南](04-新手指南/README.md)**：[固件升级步骤](04-新手指南/固件升级步骤.md) / [SD 卡怎么选](04-新手指南/SD卡怎么选.md) / [电池与充电器](04-新手指南/电池与充电器.md) / [二手验机清单](04-新手指南/二手验机清单.md) / [M9 / M9-P / M-E 怎么选](04-新手指南/M9-M9P-ME怎么选.md) / [镜头识别与 6-bit 编码](04-新手指南/镜头识别与6bit编码.md) / [传感器清洁](04-新手指南/传感器清洁.md) / [机身与镜头编号查询](04-新手指南/编号查询.md) / [M8 与 M9 怎么选](04-新手指南/M8与M9怎么选.md) / [曝光与测光](04-新手指南/曝光与测光.md) / [DNG 后期入门](04-新手指南/DNG后期入门.md) / [高 ISO 噪点与可用范围](04-新手指南/高ISO噪点与可用范围.md) / [镜头转接与副厂镜头](04-新手指南/镜头转接与副厂镜头.md) / [长期存放与防潮](04-新手指南/长期存放与防潮.md) / [维修渠道与送修流程](04-新手指南/维修渠道与送修流程.md)
+- **[05-故障自查](05-故障自查/README.md)**：[CCD 脱膜自查](05-故障自查/CCD脱膜自查.md) / [快门数怎么看](05-故障自查/快门数怎么看.md) / [黄斑对焦自查](05-故障自查/黄斑对焦自查.md) / [红移与广角偏色](05-故障自查/红移与广角偏色.md) / [常见报错自查](05-故障自查/常见报错自查.md)
 - **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）
 - **[07-资料链接](07-资料链接/README.md)**：官方下载页、说明书、论坛、维修
 - **[08-常见问题](08-常见问题.md)**：一页查完常见问题
@@ -121,7 +122,7 @@
 
 - 胶片风格固件 Leica-M-FilmLab：@shanleiguang
 - M9 亮点坏线简单修复工具：达不溜先森（小红书）
-- 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art
+- 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art、@DujDDx
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
 - M8 姊妹机型：@lukebaze、@gasdevmco、@WarsawYing、@botrx555、@BlackCursive
 

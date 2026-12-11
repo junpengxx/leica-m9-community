@@ -98,6 +98,7 @@ guides, and troubleshooting checks.
 | Name | Type | Highlights | Author | Original |
 | --- | --- | --- | --- | --- |
 | [leica-m9-firmware full reverse engineering](06-research/README.md) | [M9 research] | ⭐ Full M9 reverse engineering: firmware structure, colour, lens tables | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock M9 emulator](06-research/README.md) | [M9 research] | ⭐ Emulates a whole M9 on your computer running the stock firmware — a repair-research gem | @DujDDx | [GitHub repository](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public internals](06-research/README.md) | [M9 research] | M9 internals and service-interface research | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9 colour porting](06-research/README.md) | [M9 colour] | Brings M9 colour to phones and computers | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-research/README.md) | [M9 colour] | M9 colour LUT extracted from original firmware | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
@@ -108,8 +109,8 @@ guides, and troubleshooting checks.
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
 - **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes
-- **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md) / [serial number lookup](04-guides/serial-number-lookup.md) / [M8 or M9](04-guides/m8-vs-m9.md) / [exposure and metering](04-guides/exposure-metering.md) / [DNG processing](04-guides/dng-processing.md) / [high ISO noise](04-guides/high-iso-noise.md) / [lens adapters and third-party lenses](04-guides/lens-adapters-third-party.md) / [storage and humidity](04-guides/storage-humidity.md) / [repair channels](04-guides/repair-service.md)
-- **[05-troubleshooting](05-troubleshooting/README.md)**: CCD corrosion check / shutter count / rangefinder check / [red edge](05-troubleshooting/red-edge.md) / [common errors](05-troubleshooting/common-errors.md)
+- **[04-guides](04-guides/README.md)**: [firmware update steps](04-guides/firmware-update.md) / [choosing an SD card](04-guides/sd-cards.md) / [battery and charger](04-guides/battery-charger.md) / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md) / [serial number lookup](04-guides/serial-number-lookup.md) / [M8 or M9](04-guides/m8-vs-m9.md) / [exposure and metering](04-guides/exposure-metering.md) / [DNG processing](04-guides/dng-processing.md) / [high ISO noise](04-guides/high-iso-noise.md) / [lens adapters and third-party lenses](04-guides/lens-adapters-third-party.md) / [storage and humidity](04-guides/storage-humidity.md) / [repair channels](04-guides/repair-service.md)
+- **[05-troubleshooting](05-troubleshooting/README.md)**: [CCD corrosion check](05-troubleshooting/ccd-corrosion.md) / [shutter count](05-troubleshooting/shutter-count.md) / [rangefinder check](05-troubleshooting/rangefinder-check.md) / [red edge](05-troubleshooting/red-edge.md) / [common errors](05-troubleshooting/common-errors.md)
 - **[06-research](06-research/README.md)**: M9 research projects (firmware reverse engineering, colour research, etc.)
 - **[07-links](07-links/README.md)**: official download pages, manuals, forums, repairs
 - **[08-faq](08-faq.md)**: common questions on one page
@@ -122,7 +123,7 @@ Works and authors listed in this archive:
 
 - Film-look firmware Leica-M-FilmLab: @shanleiguang
 - M9 hot-pixel / bad-line repair tool: Dabuliuxiansen (Xiaohongshu)
-- Firmware reverse-engineering research: @jacobjuul, @alexhude, @saramhs5-art
+- Firmware reverse-engineering research: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - M9 colour research: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
 - M8 sibling model: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
 
