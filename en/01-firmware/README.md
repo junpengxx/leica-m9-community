@@ -1,4 +1,4 @@
-[中文](../../01-固件下载/README.md) | English | [Español](../../es/01-firmware/README.md)
+<p align="center">[🇨🇳 中文](../../01-固件下载/README.md) | 🇬🇧 English | [🇪🇸 Español](../../es/01-firmware/README.md)</p>
 
 # 01 · Firmware Downloads
 
@@ -14,13 +14,11 @@
   [Leica downloads area (M9 & M9-P)](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4)
   While the official site still has them, download from Leica first.
 
-> Status of firmware files in this repository: the maintainer has decided
-> to also archive the firmware files here, and accepts the risk of being
-> asked to take them down. **The first release contains no .upd files yet** —
-> the initial push tool could only transfer text files; binaries need a
-> separate upload step. Checksums (SHA-256) will be measured from the
-> official files and filled in once the files are in place — never guessed
-> or made up.
+> **Firmware files are archived in this repository** (Releases, original files
+> obtained from leica-camera.com on 2026-12-11):
+> [1.216](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd).
+> Firmware © Leica; archived here for the community, will be removed on request.
+> Verify the SHA-256 in the table after downloading.
 
 ## Full version table
 
@@ -33,9 +31,9 @@
 | 1.174 | 2011-11-08 | Fixes compatibility with some newer memory cards (some SanDisk UHS-I cards still not recommended at the time) | None |
 | 1.176 | 2011-12-06 | SanDisk card compatibility tested | None |
 | 1.196 | 2012-07-23 | Further SD card compatibility, APO-Summicron-M 50 f/2 ASPH lens detection, power management | None |
-| 1.202 | 2014 (exact date to verify) | Summarit-M 35/50/75/90 f/2.4 lens detection | Official .upd, about 8.8 MB, checksum to add |
-| 1.210 | 2016-11 | Summaron-M 28 f/5.6 lens detection | Official .upd, about 8.94 MB, checksum to add |
-| **1.216** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | Official .upd, about 8.97 MB, checksum to add |
+| 1.202 | 2014 (exact date to verify) | Summarit-M 35/50/75/90 f/2.4 lens detection | [m9-1_202.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) 9,228,516 bytes<br>SHA-256 `7f7bc56cc8444da507823b101afd682d40a8f612a049f99f5657900b7ebb2628` |
+| 1.210 | 2016-11 | Summaron-M 28 f/5.6 lens detection | [m9-1_210.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) 9,377,664 bytes<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
+| **1.216** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | [m9-1_216.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) 9,407,124 bytes<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 ## Two common points of confusion
 

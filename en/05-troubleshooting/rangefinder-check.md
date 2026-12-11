@@ -1,4 +1,4 @@
-[中文](../../05-故障自查/黄斑对焦自查.md) | English | [Español](../../es/05-diagnostico/comprobar-telemetro.md)
+<p align="center">[🇨🇳 中文](../../05-故障自查/黄斑对焦自查.md) | 🇬🇧 English | [🇪🇸 Español](../../es/05-diagnostico/comprobar-telemetro.md)</p>
 
 # Rangefinder (Patch) Focus Check
 

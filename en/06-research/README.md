@@ -1,4 +1,4 @@
-[中文](../../06-研究工具/README.md) | English | [Español](../../es/06-investigacion/README.md)
+<p align="center">[🇨🇳 中文](../../06-研究工具/README.md) | 🇬🇧 English | [🇪🇸 Español](../../es/06-investigacion/README.md)</p>
 
 # 06 · Research Projects
 

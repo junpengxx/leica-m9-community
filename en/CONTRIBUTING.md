@@ -1,4 +1,4 @@
-[中文](../CONTRIBUTING.md) | English | [Español](../es/CONTRIBUTING.md)
+<p align="center">[🇨🇳 中文](../CONTRIBUTING.md) | 🇬🇧 English | [🇪🇸 Español](../es/CONTRIBUTING.md)</p>
 
 # Contributing and Corrections
 

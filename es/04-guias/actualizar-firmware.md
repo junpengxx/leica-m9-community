@@ -1,4 +1,4 @@
-[中文](../../04-新手指南/固件升级步骤.md) | [English](../../en/04-guides/firmware-update.md) | Español
+<p align="center">[🇨🇳 中文](../../04-新手指南/固件升级步骤.md) | [🇬🇧 English](../../en/04-guides/firmware-update.md) | 🇪🇸 Español</p>
 
 # Pasos para actualizar el firmware
 

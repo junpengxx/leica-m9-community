@@ -1,4 +1,4 @@
-[中文](../08-常见问题.md) | English | [Español](../es/08-preguntas-frecuentes.md)
+<p align="center">[🇨🇳 中文](../08-常见问题.md) | 🇬🇧 English | [🇪🇸 Español](../es/08-preguntas-frecuentes.md)</p>
 
 # 08 · Frequently Asked Questions
 

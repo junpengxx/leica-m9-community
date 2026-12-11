@@ -1,4 +1,4 @@
-中文 | [English](../en/03-repair-tools/README.md) | [Español](../es/03-herramientas-reparacion/README.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/03-repair-tools/README.md) | [🇪🇸 Español](../es/03-herramientas-reparacion/README.md)</p>
 
 # 03 · 修复工具（亮点 / 坏点 / 坏线）
 

@@ -1,4 +1,4 @@
-[中文](../../05-故障自查/快门数怎么看.md) | English | [Español](../../es/05-diagnostico/contador-disparos.md)
+<p align="center">[🇨🇳 中文](../../05-故障自查/快门数怎么看.md) | 🇬🇧 English | [🇪🇸 Español](../../es/05-diagnostico/contador-disparos.md)</p>
 
 # How to Check the Shutter Count
 

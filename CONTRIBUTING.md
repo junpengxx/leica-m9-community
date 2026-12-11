@@ -1,4 +1,4 @@
-中文 | [English](en/CONTRIBUTING.md) | [Español](es/CONTRIBUTING.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](en/CONTRIBUTING.md) | [🇪🇸 Español](es/CONTRIBUTING.md)</p>
 
 # 投稿与纠错
 

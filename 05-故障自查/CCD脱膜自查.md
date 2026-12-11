@@ -1,4 +1,4 @@
-中文 | [English](../en/05-troubleshooting/ccd-corrosion.md) | [Español](../es/05-diagnostico/corrosion-ccd.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/05-troubleshooting/ccd-corrosion.md) | [🇪🇸 Español](../es/05-diagnostico/corrosion-ccd.md)</p>
 
 # CCD 脱膜自查
 

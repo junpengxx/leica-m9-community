@@ -1,4 +1,4 @@
-中文 | [English](../en/01-firmware/README.md) | [Español](../es/01-firmware/README.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/01-firmware/README.md) | [🇪🇸 Español](../es/01-firmware/README.md)</p>
 
 # 01 · 固件下载
 
@@ -13,10 +13,10 @@
   [徕卡官网下载区（M9 & M9-P）](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4)
   官网还能下的时候，优先下官网的。
 
-> 本仓库收录固件文件的状态：维护者已决定把固件文件也收录进本仓库存档，
-> 并自行承担被要求下架的风险。**首版草稿里还没有放 .upd 文件**——
-> 首版推送工具只能传文字文件，二进制文件要另走一步上传。
-> 校验和（SHA-256）也会在文件到位后按官网文件实测填入，不猜、不编。
+> **固件文件已收录进本仓库**（Releases 下载区，2026-12-11 从徕卡官网取得原文件存档）：
+> [1.216](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd)。
+> 固件版权归徕卡所有，本仓仅作社区存档；如权利方要求下架将配合移除。
+> 下载后请核对下表 SHA-256。
 
 ## 版本全表
 
@@ -29,9 +29,9 @@
 | 1.174 | 2011-11-08 | 修某些新存储卡的兼容问题（当时部分闪迪 UHS-I 卡仍不推荐） | 无 |
 | 1.176 | 2011-12-06 | 闪迪卡兼容测试通过 | 无 |
 | 1.196 | 2012-07-23 | SD 卡兼容再改进，支持 APO-Summicron-M 50 f/2 ASPH 识别，电源管理 | 无 |
-| 1.202 | 2014 年（具体日期待核） | 支持 Summarit-M 35/50/75/90 f/2.4 镜头识别 | 官网 .upd 约 8.8 MB，校验和待补 |
-| 1.210 | 2016-11 | 支持 Summaron-M 28 f/5.6 镜头识别 | 官网 .upd 约 8.94 MB，校验和待补 |
-| **1.216** | **2017-11-29** | **支持 Thambar-M 90 f/2.2、Noctilux-M 75 f/1.25 ASPH 镜头识别（最新版）** | 官网 .upd 约 8.97 MB，校验和待补 |
+| 1.202 | 2014 年（具体日期待核） | 支持 Summarit-M 35/50/75/90 f/2.4 镜头识别 | [m9-1_202.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) 9,228,516 字节<br>SHA-256 `7f7bc56cc8444da507823b101afd682d40a8f612a049f99f5657900b7ebb2628` |
+| 1.210 | 2016-11 | 支持 Summaron-M 28 f/5.6 镜头识别 | [m9-1_210.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) 9,377,664 字节<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
+| **1.216** | **2017-11-29** | **支持 Thambar-M 90 f/2.2、Noctilux-M 75 f/1.25 ASPH 镜头识别（最新版）** | [m9-1_216.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) 9,407,124 字节<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 ## 容易搞混的两件事
 

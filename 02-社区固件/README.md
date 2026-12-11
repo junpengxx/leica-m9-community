@@ -1,4 +1,4 @@
-中文 | [English](../en/02-community-firmware/README.md) | [Español](../es/02-firmware-comunitario/README.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/02-community-firmware/README.md) | [🇪🇸 Español](../es/02-firmware-comunitario/README.md)</p>
 
 # 02 · 社区固件（胶片滤镜等改版固件）
 

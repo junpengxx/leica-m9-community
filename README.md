@@ -1,4 +1,4 @@
-中文 | [English](en/README.md) | [Español](es/README.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](en/README.md) | [🇪🇸 Español](es/README.md)</p>
 
 <h1 align="center">徕卡 M9 社区存档</h1>
 
@@ -32,9 +32,7 @@
 亮点/坏点/坏线修复工具、使用指南、故障自查。
 
 > [!IMPORTANT]
-> 先说清：这是民间社区存档，不是徕卡官方网站。
-> 官方最新固件是 **1.216**。电池是 **BP-SCL1（14464）**，充电器是 **14470**，
-> 不要买成 M240 的 BP-SCL2。
+> 这是民间社区存档，不是徕卡官方网站。官方最新固件是 **1.216**。
 
 ## 目录
 

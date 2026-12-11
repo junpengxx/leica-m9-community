@@ -1,4 +1,4 @@
-[中文](../../05-故障自查/黄斑对焦自查.md) | [English](../../en/05-troubleshooting/rangefinder-check.md) | Español
+<p align="center">[🇨🇳 中文](../../05-故障自查/黄斑对焦自查.md) | [🇬🇧 English](../../en/05-troubleshooting/rangefinder-check.md) | 🇪🇸 Español</p>
 
 # Comprobación de enfoque del telémetro (parche)
 

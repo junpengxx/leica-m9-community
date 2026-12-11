@@ -1,4 +1,4 @@
-[中文](../../02-社区固件/Leica-M-FilmLab-胶片固件.md) | [English](../../en/02-community-firmware/Leica-M-FilmLab.md) | Español
+<p align="center">[🇨🇳 中文](../../02-社区固件/Leica-M-FilmLab-胶片固件.md) | [🇬🇧 English](../../en/02-community-firmware/Leica-M-FilmLab.md) | 🇪🇸 Español</p>
 
 # Firmware con aspecto de película Leica-M-FilmLab
 

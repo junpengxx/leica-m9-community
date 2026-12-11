@@ -1,4 +1,4 @@
-[中文](../../03-修复工具/README.md) | [English](../../en/03-repair-tools/README.md) | Español
+<p align="center">[🇨🇳 中文](../../03-修复工具/README.md) | [🇬🇧 English](../../en/03-repair-tools/README.md) | 🇪🇸 Español</p>
 
 # 03 · Herramientas de reparación (píxeles calientes / muertos / líneas defectuosas)
 

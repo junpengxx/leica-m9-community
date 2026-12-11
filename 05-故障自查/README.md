@@ -1,4 +1,4 @@
-中文 | [English](../en/05-troubleshooting/README.md) | [Español](../es/05-diagnostico/README.md)
+<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/05-troubleshooting/README.md) | [🇪🇸 Español](../es/05-diagnostico/README.md)</p>
 
 # 05 · 故障自查
 

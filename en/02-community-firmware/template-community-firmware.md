@@ -1,4 +1,4 @@
-[中文](../../02-社区固件/模板-社区固件页.md) | English | [Español](../../es/02-firmware-comunitario/plantilla-firmware-comunitario.md)
+<p align="center">[🇨🇳 中文](../../02-社区固件/模板-社区固件页.md) | 🇬🇧 English | [🇪🇸 Español](../../es/02-firmware-comunitario/plantilla-firmware-comunitario.md)</p>
 
 # (Firmware name)
 

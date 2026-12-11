@@ -1,4 +1,4 @@
-[中文](../声明.md) | [English](../en/DISCLAIMER.md) | Español
+<p align="center">[🇨🇳 中文](../声明.md) | [🇬🇧 English](../en/DISCLAIMER.md) | 🇪🇸 Español</p>
 
 # Aviso
 

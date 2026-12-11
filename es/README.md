@@ -1,4 +1,4 @@
-[中文](../README.md) | [English](../en/README.md) | Español
+<p align="center">[🇨🇳 中文](../README.md) | [🇬🇧 English](../en/README.md) | 🇪🇸 Español</p>
 
 <h1 align="center">Archivo comunitario Leica M9</h1>
 
@@ -34,10 +34,7 @@ reparación de píxeles calientes / muertos / líneas defectuosas, guías de
 uso y comprobaciones de diagnóstico.
 
 > [!IMPORTANT]
-> Antes de nada: este es un archivo comunitario no oficial, no una página
-> de Leica. El firmware oficial más reciente es el **1.216**. La batería es
-> la **BP-SCL1 (14464)** y el cargador el **14470**: no compres por error
-> la BP-SCL2 de la M240.
+> Archivo comunitario no oficial, no es la web de Leica. Firmware oficial más reciente: **1.216**.
 
 ## Contenido
 

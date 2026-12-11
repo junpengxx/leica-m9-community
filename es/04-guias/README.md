@@ -1,4 +1,4 @@
-[中文](../../04-新手指南/README.md) | [English](../../en/04-guides/README.md) | Español
+<p align="center">[🇨🇳 中文](../../04-新手指南/README.md) | [🇬🇧 English](../../en/04-guides/README.md) | 🇪🇸 Español</p>
 
 # 04 · Guías de uso
 

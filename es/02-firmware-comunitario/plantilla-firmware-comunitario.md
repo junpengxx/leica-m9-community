@@ -1,4 +1,4 @@
-[中文](../../02-社区固件/模板-社区固件页.md) | [English](../../en/02-community-firmware/template-community-firmware.md) | Español
+<p align="center">[🇨🇳 中文](../../02-社区固件/模板-社区固件页.md) | [🇬🇧 English](../../en/02-community-firmware/template-community-firmware.md) | 🇪🇸 Español</p>
 
 # (Nombre del firmware)
 

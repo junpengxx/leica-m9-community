@@ -1,4 +1,4 @@
-[中文](../README.md) | English | [Español](../es/README.md)
+<p align="center">[🇨🇳 中文](../README.md) | 🇬🇧 English | [🇪🇸 Español](../es/README.md)</p>
 
 <h1 align="center">Leica M9 Community Archive</h1>
 
@@ -33,10 +33,7 @@ film-look firmware, hot-pixel / dead-pixel / bad-line repair tools, user
 guides, and troubleshooting checks.
 
 > [!IMPORTANT]
-> Up front: this is an unofficial community archive, not a Leica website.
-> The latest official firmware is **1.216**. The battery is the
-> **BP-SCL1 (14464)** and the charger is the **14470** — don't buy the
-> M240's BP-SCL2 by mistake.
+> Unofficial community archive, not a Leica website. Latest official firmware: **1.216**.
 
 ## Contents
 
