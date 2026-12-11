@@ -24,3 +24,7 @@
   crédito al autor y al enlace original, y la obra no autorizada no se
   realoja. Si un autor pide su retirada, el mantenedor eliminará los
   archivos y páginas correspondientes.
+
+## Licencia de la documentación
+
+La documentación original de este repositorio (guías, comprobaciones, textos de índice, plantillas) está bajo licencia CC BY 4.0, ver [LICENSE](../LICENSE). Los proyectos de terceros, herramientas y el firmware oficial de Leica no están cubiertos; el copyright es de sus autores / Leica.

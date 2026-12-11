@@ -23,3 +23,7 @@
   original repository, authorised work credits the author and original link,
   and unauthorised work is not re-hosted. If an author asks for removal, the
   maintainer will delete the corresponding files and pages.
+
+## Documentation license
+
+Original documentation in this repository (guides, checks, index texts, templates) is licensed under CC BY 4.0, see [LICENSE](../LICENSE). Collected third-party projects, tools and Leica official firmware are not covered; copyright remains with their authors / Leica.
