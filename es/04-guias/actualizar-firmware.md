@@ -7,8 +7,8 @@ Palabras clave: actualización de firmware, flasheo, upd, 1.216
 
 **En resumen: casi todo el mundo debería actualizar directamente a la
 última versión oficial, la 1.216. Batería totalmente cargada + tarjeta
-formateada en la cámara + archivo .upd en el directorio raíz + mantener
-INFO al encender. Unos 3 minutos en total, y nunca cortes la corriente
+formateada en la cámara + archivo .upd en el directorio raíz + encender
+y confirmar el aviso. Unos 3 minutos en total, y nunca cortes la corriente
 a mitad de camino.**
 
 ## Contexto
@@ -68,9 +68,9 @@ sensor (experiencia de la comunidad).
    cambies el nombre.
 4. Expulsa la tarjeta de forma segura, vuelve a ponerla en la cámara y
    cierra la tapa inferior.
-5. Mantén pulsado el botón **INFO** mientras enciendes, y sigue
-   manteniéndolo unos 3 segundos, hasta que aparezca el aviso de
-   actualización.
+5. Enciende la cámara directamente y espera unos segundos; aparecerá
+   el aviso de actualización (no hace falta mantener pulsado ningún
+   botón).
 6. La pantalla pregunta si quieres actualizar y muestra la versión que
    instalará. **Comprueba que es la versión que quieres** y confirma.
 7. Espera unos 180 segundos sin tocar nada: no apagues, no retires la
@@ -78,11 +78,6 @@ sensor (experiencia de la comunidad).
 8. Cuando se te pida reiniciar, apaga y vuelve a encender. Listo.
 
 ## Después de actualizar: los ajustes se restablecen
-
-> La actualización restablece los ajustes de la cámara a los valores
-> por defecto: carpetas, numeración de archivos y perfiles de usuario
-> se restablecen todos. Esto ocurre incluso si reinstalas la misma
-> versión que ya tenías.
 
 Anota (o fotografía) tus ajustes habituales antes y vuelve a ponerlos
 después. Los más comunes: formato de archivo (DNG/JPEG), ISO,
@@ -124,8 +119,8 @@ cámara; en el peor caso necesita servicio técnico. Por tanto:
 ## Notas
 
 - El .upd debe estar en el directorio raíz de la tarjeta. Dentro de
-  DCIM o de cualquier otra carpeta la cámara no lo encontrará, y
-  mantener INFO al encender no hará nada.
+  DCIM o de cualquier otra carpeta la cámara no lo encontrará, y no
+  aparecerá ningún aviso de actualización al encender.
 - Usa solo firmware de una fuente fiable (la página de descargas de
   Leica, o los archivos verificados de
   [Descargas de firmware](../01-firmware/README.md) de este sitio).
@@ -143,7 +138,7 @@ cámara; en el peor caso necesita servicio técnico. Por tanto:
   El firmware corrige compatibilidad y reconocimiento.
 - «Actualizar borra mis fotos» — solo las que dejes en la tarjeta que
   formatees; cópialas antes. La cámara en sí no guarda fotos.
-- «Mantener INFO no hace nada, la cámara está rota» — comprueba antes
+- «No aparece el aviso al encender, la cámara está rota» — comprueba antes
   que el .upd está en el directorio raíz, que el nombre no ha cambiado
   y que la tarjeta se formateó en la cámara.
 

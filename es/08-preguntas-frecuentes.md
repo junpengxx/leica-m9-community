@@ -26,7 +26,7 @@ enlaces están en [01-firmware](01-firmware/README.md) y
 **¿Cómo actualizo?**
 Sigue los [pasos para actualizar el firmware](04-guias/actualizar-firmware.md);
 lleva unos 3 minutos: batería llena, archivo de firmware en la carpeta
-raíz de la tarjeta SD, mantener INFO al encender y confirmar la versión.
+raíz de la tarjeta SD, encender, esperar el aviso y confirmar la versión.
 Hecho: los ajustes vuelven a los valores por defecto después (carpeta,
 numeración de archivos y perfiles de usuario se reinician); no apagues ni
 retires la batería a mitad de la actualización.

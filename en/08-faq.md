@@ -25,7 +25,7 @@ Fact: checked on 2026-12-11, Leica's official downloads area still offers
 **How do I update?**
 Follow the [firmware update steps](04-guides/firmware-update.md); it
 takes about 3 minutes: full battery, firmware file in the SD card's root
-folder, hold INFO while switching on and confirm the version. Fact:
+folder, switch on, wait for the prompt and confirm the version. Fact:
 settings return to defaults afterwards (folder, file numbering and user
 profiles all reset); do not switch off or remove the battery mid-update.
 

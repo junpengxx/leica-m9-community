@@ -7,7 +7,7 @@ Keywords: firmware update, flashing, upd, 1.216
 
 **In short: almost everyone should just update to the latest official
 version, 1.216. Fully charged battery + card formatted in the camera +
-.upd file in the root directory + hold INFO while switching on.
+.upd file in the root directory + switch on and confirm the prompt.
 About 3 minutes total, and never cut the power midway.**
 
 ## Background
@@ -62,8 +62,8 @@ sensor (community experience).
 3. Copy the firmware file (.upd) to the **outermost level** (root
    directory) of the card; do not put it in a folder, and do not rename it.
 4. Eject the card safely, put it back in the camera, and close the baseplate.
-5. Hold down the **INFO** button while switching the power on, and keep
-   holding for about 3 seconds, until the update prompt appears.
+5. Simply switch the power on and wait a few seconds; the update
+   prompt appears on screen (no button needs to be held).
 6. The screen asks whether to update and shows the version it will
    install. **Check that the version is the one you want**, then confirm.
 7. Wait about 180 seconds, touching nothing: do not power off, do not
@@ -71,10 +71,6 @@ sensor (community experience).
 8. When prompted to restart, power off and on again. Done.
 
 ## After updating: settings are reset
-
-> Updating resets the camera settings to defaults: folders, file
-> numbering and user profiles are all reset. This happens even if you
-> reinstall the same version you already had.
 
 So write down (or photograph) your usual settings beforehand, then set
 them again afterwards. Common ones to redo: file format (DNG/JPEG),
@@ -116,8 +112,8 @@ case it needs service. So:
 ## Notes
 
 - The .upd must sit in the card's root directory. Inside DCIM or any
-  other folder the camera will not find it, and holding INFO at power-on
-  will do nothing.
+  other folder the camera will not find it, and no update prompt will
+  appear at power-on.
 - Only use firmware from a trustworthy source (Leica's download page,
   or the verified files in [Firmware downloads](../01-firmware/README.md)
   here). Do not use renamed files of unknown origin.
@@ -134,7 +130,7 @@ case it needs service. So:
   compatibility and recognition problems.
 - "Updating deletes my photos" — only photos left on the card you
   format; copy them off first. The camera itself stores no photos.
-- "Holding INFO does nothing, so the camera is broken" — first check
+- "No update prompt at power-on, so the camera is broken" — first check
   the .upd is in the root directory, the file name is unchanged, and
   the card was formatted in the camera.
 
