@@ -90,7 +90,7 @@ Obras y autores recogidos en este archivo:
 - Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9: Dabuliuxiansen (Xiaohongshu)
 - Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art
 - Investigación del color de la M9: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
-- Modelo hermano M8: @lukebaze, @gasdevmco
+- Modelo hermano M8: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
 
 Gracias a estos autores por su trabajo público: dale una estrella a sus
 proyectos en sus propios repositorios para apoyarlos.

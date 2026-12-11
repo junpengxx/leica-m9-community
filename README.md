@@ -87,7 +87,7 @@
 - M9 亮点坏线简单修复工具：达不溜先森（小红书）
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
-- M8 姊妹机型：@lukebaze、@gasdevmco
+- M8 姊妹机型：@lukebaze、@gasdevmco、@WarsawYing、@botrx555、@BlackCursive
 
 感谢以上作者的公开工作，各项目请去原仓库点 Star 支持。
 发现错误、想补充实测经验、你是工具/固件作者想认领或下架：

@@ -89,7 +89,7 @@ Works and authors listed in this archive:
 - M9 hot-pixel / bad-line repair tool: Dabuliuxiansen (Xiaohongshu)
 - Firmware reverse-engineering research: @jacobjuul, @alexhude, @saramhs5-art
 - M9 colour research: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
-- M8 sibling model: @lukebaze, @gasdevmco
+- M8 sibling model: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
 
 Thanks to these authors for their public work — please star their projects
 in their own repositories to support them.

@@ -31,6 +31,9 @@
 |---|---|---|
 | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) | @lukebaze | 给 M8 JPG 管线做 Kodachrome 64 / Portra 160 胶片外观（柯达数据表建模），可与 14-bit DNG 补丁合并刷入 |
 | [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) | @gasdevmco | M8 社区固件补丁：14-bit DNG、用户预设、拨轮 EV/ISO 等；不附带徕卡固件、用户自备原厂文件打补丁的模式值得 M9 借鉴 |
+| [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) | @WarsawYing | M8 2.014 整合补丁：方向键 ISO/白平衡偏移、A/B 双 JPG 外观切换、14-bit DNG，整合 gasdevmco 与 lukebaze 的工作（中英双语文档） |
+| [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) | @botrx555 | 净室重写的 Python 工具：把 M8 诊断模式 RAW 转储转成 DNG |
+| [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) | @BlackCursive | M8 RAW 转 DNG 工具（早期实现） |
 
 ## 相关但不是 M9（防混淆）
 

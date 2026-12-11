@@ -33,6 +33,9 @@ autor.
 |---|---|---|
 | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) | @lukebaze | Aspectos de película Kodachrome 64 / Portra 160 para el proceso JPG de la M8 (modelados desde hojas de datos de Kodak), combinables con el parche DNG de 14 bits al flashear |
 | [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) | @gasdevmco | Parches comunitarios de firmware para la M8: DNG de 14 bits, perfiles de usuario, EV/ISO con el dial, etc.; su modelo de no incluir el firmware de Leica y hacer que los usuarios parcheen su propio archivo de fábrica vale la pena tomarlo prestado para la M9 |
+| [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) | @WarsawYing | Parches integrados para M8 2.014: ISO con flechas / desplazamiento de balance de blancos, cambio de looks JPG A/B, DNG de 14 bits, combinando el trabajo de gasdevmco y lukebaze (docs bilingües) |
+| [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) | @botrx555 | Conversor Python clean-room de volcados RAW del modo diagnóstico de la M8 a DNG |
+| [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) | @BlackCursive | Conversor RAW a DNG para Leica M8 (implementación anterior) |
 
 ## Relacionado pero no es M9 (evitando confusiones)
 
