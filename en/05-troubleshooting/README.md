@@ -7,3 +7,5 @@
 - [CCD corrosion check](ccd-corrosion.md): one sky photo gives a first judgement
 - [Shutter count](shutter-count.md): NumExposures in the hidden menu
 - [Rangefinder check](rangefinder-check.md): first judge whether it's accurate, then decide on repair vs. adjusting it yourself
+- [Red edge and wide-angle colour shift](red-edge.md): red one side, cyan the other — check lens detection
+- [Common errors: first checks](common-errors.md): swap card, swap battery, restart

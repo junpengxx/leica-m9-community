@@ -56,6 +56,12 @@ uso y comprobaciones de diagnóstico.
 | [Comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md) | [comprobación M9] | Mantenedores del archivo |
 | [Consultar el contador de disparos](05-diagnostico/contador-disparos.md) | [comprobación M9] | Mantenedores del archivo |
 | [Comprobación del parche telemétrico](05-diagnostico/comprobar-telemetro.md) | [comprobación M9] | Mantenedores del archivo |
+| [Lista de comprobación de segunda mano](04-guias/comprar-de-segunda-mano.md) | [guía M9] | Mantenedores del archivo |
+| [M9 / M9-P / M-E: cuál elegir](04-guias/m9-m9p-me.md) | [guía M9] | Mantenedores del archivo |
+| [Detección de objetivo y codificación 6-bit](04-guias/deteccion-objetivo-6bit.md) | [guía M9] | Mantenedores del archivo |
+| [Limpieza del sensor](04-guias/limpieza-sensor.md) | [guía M9] | Mantenedores del archivo |
+| [Borde rojo y dominante en gran angular](05-diagnostico/borde-rojo.md) | [comprobación M9] | Mantenedores del archivo |
+| [Errores comunes: primeras comprobaciones](05-diagnostico/errores-comunes.md) | [comprobación M9] | Mantenedores del archivo |
 | [Enlaces (manuales / foros / reparaciones)](07-enlaces/README.md) | [Enlaces] | Mantenedores del archivo |
 | [Preguntas frecuentes](08-preguntas-frecuentes.md) | [FAQ] | Mantenedores del archivo |
 
@@ -94,8 +100,8 @@ uso y comprobaciones de diagnóstico.
 - **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
 - **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
 - **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos
-- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador
-- **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro
+- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / [lista de segunda mano](04-guias/comprar-de-segunda-mano.md) / [M9 / M9-P / M-E](04-guias/m9-m9p-me.md) / [detección de objetivo 6-bit](04-guias/deteccion-objetivo-6bit.md) / [limpieza del sensor](04-guias/limpieza-sensor.md)
+- **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro / [borde rojo](05-diagnostico/borde-rojo.md) / [errores comunes](05-diagnostico/errores-comunes.md)
 - **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.)
 - **[07-enlaces](07-enlaces/README.md)**: páginas oficiales de descarga, manuales, foros, reparaciones
 - **[08-preguntas-frecuentes](08-preguntas-frecuentes.md)**: preguntas frecuentes en una página

@@ -7,3 +7,5 @@
 - [Comprobación de corrosión del CCD](corrosion-ccd.md): una foto del cielo da un primer juicio
 - [Contador de disparos](contador-disparos.md): NumExposures en el menú oculto
 - [Comprobación del telémetro](comprobar-telemetro.md): primero juzga si es preciso, luego decide entre reparación o ajuste propio
+- [Borde rojo y dominante en gran angular](borde-rojo.md): rojo a un lado, cian al otro — revisa la detección
+- [Errores comunes](errores-comunes.md): cambia tarjeta, batería y reinicia

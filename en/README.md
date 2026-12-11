@@ -55,6 +55,12 @@ guides, and troubleshooting checks.
 | [CCD cover-glass corrosion check](05-troubleshooting/ccd-corrosion.md) | [M9 check] | Archive maintainers |
 | [Checking the shutter count](05-troubleshooting/shutter-count.md) | [M9 check] | Archive maintainers |
 | [Rangefinder patch check](05-troubleshooting/rangefinder-check.md) | [M9 check] | Archive maintainers |
+| [Used-buying checklist](04-guides/used-buying-checklist.md) | [M9 guide] | Archive maintainers |
+| [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) | [M9 guide] | Archive maintainers |
+| [Lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) | [M9 guide] | Archive maintainers |
+| [Sensor cleaning](04-guides/sensor-cleaning.md) | [M9 guide] | Archive maintainers |
+| [Red edge and wide-angle colour shift](05-troubleshooting/red-edge.md) | [M9 check] | Archive maintainers |
+| [Common errors: first checks](05-troubleshooting/common-errors.md) | [M9 check] | Archive maintainers |
 | [Links (manuals / forums / repairs)](07-links/README.md) | [Links] | Archive maintainers |
 | [FAQ](08-faq.md) | [FAQ] | Archive maintainers |
 
@@ -93,8 +99,8 @@ guides, and troubleshooting checks.
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
 - **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes
-- **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger
-- **[05-troubleshooting](05-troubleshooting/README.md)**: CCD corrosion check / shutter count / rangefinder check
+- **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md)
+- **[05-troubleshooting](05-troubleshooting/README.md)**: CCD corrosion check / shutter count / rangefinder check / [red edge](05-troubleshooting/red-edge.md) / [common errors](05-troubleshooting/common-errors.md)
 - **[06-research](06-research/README.md)**: M9 research projects (firmware reverse engineering, colour research, etc.)
 - **[07-links](07-links/README.md)**: official download pages, manuals, forums, repairs
 - **[08-faq](08-faq.md)**: common questions on one page

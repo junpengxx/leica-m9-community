@@ -7,3 +7,7 @@
 - [Firmware update steps](firmware-update.md): follow them step by step, about 3 minutes
 - [Choosing an SD card](sd-cards.md): SD / SDHC only, 32 GB maximum
 - [Battery and charger](battery-charger.md): BP-SCL1 (14464) + 14470 — don't buy the wrong one
+- [Used-buying checklist](used-buying-checklist.md): corrosion, shutter count, rangefinder first, then the rest
+- [M9 vs M9-P vs M-E](m9-m9p-me.md): same sensor; finish and two small features differ
+- [Lens detection and 6-bit coding](lens-detection-6bit.md): select uncoded lenses manually; wides must be right
+- [Sensor cleaning](sensor-cleaning.md): blower first; never wet-wipe a corroded sensor
