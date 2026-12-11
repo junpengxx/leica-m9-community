@@ -19,6 +19,8 @@
 | [Ken Rockwell lens serial numbers](https://www.kenrockwell.com/leica/lens-serial-numbers.htm) | Lenses | 1931–2012 |
 | [Underpriced camera serial lookup](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Bodies | Body batch matching |
 | [Leica Wiki serial number links](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Number_Links_for_Leica_Cameras_and_Lenses) | Bodies + lenses | Index of serial tables |
+| [my-leica.com serial lookup](https://my-leica.com/) | Bodies + lenses | Chinese site: bodies 1923–2006, lenses 1933–2005 (no M9 bodies) |
+| [i50mm body serial lookup](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Bodies | Chinese site: body serial table, enter number for year/model |
 
 ## How to use them
 

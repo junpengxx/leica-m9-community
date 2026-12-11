@@ -19,6 +19,8 @@
 | [Ken Rockwell: números de serie de objetivos](https://www.kenrockwell.com/leica/lens-serial-numbers.htm) | Objetivos | 1931–2012 |
 | [Underpriced: consulta de número de cuerpo](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Cuerpos | Coincidencia por lote de cuerpo |
 | [Leica Wiki: enlaces de números de serie](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Number_Links_for_Leica_Cameras_and_Lenses) | Cuerpos + objetivos | Índice de tablas de series |
+| [my-leica.com: consulta de series](https://my-leica.com/) | Cuerpos + objetivos | Sitio en chino: cuerpos 1923–2006, objetivos 1933–2005 (sin cuerpos M9) |
+| [i50mm: consulta de series de cuerpos](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Cuerpos | Sitio en chino: tabla de series, introduce el número para año/modelo |
 
 ## Cómo usarlos
 
