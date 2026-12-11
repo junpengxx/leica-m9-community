@@ -1,20 +1,33 @@
-# 06 · 研究工具
+# 06 · 研究项目收录
 
-[返回首页](../README.md) ｜ 关键词：工具、逆向、pwadsplit、xortool、libgphoto2
+[返回首页](../README.md) ｜ 关键词：研究、逆向、固件结构、色彩科学、LUT、DCP、开源项目
 
-> 这一区需要编程基础。普通用户不用看，跳过不影响用相机。
-> 刷改版固件有变砖风险；动手前备好一张原厂固件卡用于恢复。
+社区对 M9 的好研究收录在这里：固件逆向、色彩还原、风格 LUT。
+都是链接到作者原项目，去原仓库点 Star 支持作者。
 
-这里只做索引，工具都在各自的仓库里，按各自的许可证使用。
+## 固件与机身内部研究
 
-| 工具 | 做什么 | 和 M9 的关系 |
+| 项目 | 作者 | 做什么 |
 |---|---|---|
-| [alexhude/LeicaHacks](https://github.com/alexhude/LeicaHacks) | 徕卡 M 固件逆向工具集；`pwadsplit` 解包 M8/M9 固件包，`xortool` 处理 M9 固件 XOR 加密 | 直接相关（另含 M240 工具） |
-| [iampaulc/open-camera-firmware](https://github.com/iampaulc/open-camera-firmware) | 松下/徕卡 Venus 引擎 UPD、富士、尼康固件工具箱 | **与 M9 无关**：它的徕卡支持是 D-Lux / V-Lux 类机器，列在这里是为防混淆 |
-| libgphoto2 | 开源相机 USB 控制 | M9 在支持列表内（控制/传文件，不刷机） |
+| [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | 目前最完整的 M9 固件拆解：PWAD 容器、1021 字节 XOR 表、CRC-32、20 组色彩矩阵与色调曲线、58 支镜头识别表、双处理器维修控制台；附解包/校验/替换工具与参考显影实现（MIT） |
+| [LeicaHacks](https://github.com/alexhude/LeicaHacks) | @alexhude | 早期 M 固件逆向工具集：`pwadsplit` 解包 M8/M9 固件包，`xortool` 处理 M9 固件 XOR 加密 |
+| [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) | @saramhs5-art | M9/M9-P 1.216 机身内部研究笔记：USB/PTP、维修初始化、存储与 FIS/NOR、常驻接口；只发研究结论与离线工具，不含固件与反汇编 |
 
-相关参考（非 M9）：M8 有社区固件补丁项目（如 gasdevmco/leica-m8-firmware），
-做法是「不附带徕卡固件，用户用自己的原厂文件打补丁」，
-以后本仓库收补丁类投稿可参考这个模式。
+## 色彩研究与还原
 
-想收录你的工具：看 [投稿与纠错](../CONTRIBUTING.md)。
+| 项目 | 作者 | 做什么 |
+|---|---|---|
+| [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | @benbaobaoshigemi | 逆向小米 17 Ultra「徕卡一瞬 · M9」的离线 RAW 渲染复刻，含 M9 风格分析与节点核对表 |
+| [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | @benbaobaoshigemi | 虚拟传感器色彩移植：把 M9 CCD 色彩与黑白、富士胶片模拟等管线移植到任意 RAW（GPL-3.0） |
+| [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) | @LaowuENT | 从 M9 固件（1.210/1.216）提取的风格 LUT：Capture One ICC、通用 .cube、Lightroom XMP，黑白/老照片/彩色 |
+
+## 相关但不是 M9（防混淆）
+
+- [open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)（@iampaulc）：
+  徕卡支持是 D-Lux / V-Lux 类 Venus 引擎机器，与 M9 无关。
+- libgphoto2：M9 在 USB/PTP 控制支持列表内（传文件/遥控，不刷机）。
+
+## 收录标准
+
+与 M9 直接相关、有公开成果（代码、文档或数据）、作者可署名。
+想推荐项目：开 issue 给链接和一句话理由，见 [投稿与纠错](../CONTRIBUTING.md)。
