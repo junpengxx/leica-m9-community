@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner-v4.png" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
+  <img src="assets/banner-v5.png" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
 </p>
 
 <p align="center">
