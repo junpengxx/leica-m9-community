@@ -11,3 +11,4 @@
 - [M9 / M9-P / M-E: cuál elegir](m9-m9p-me.md): mismo sensor; cambian acabado y dos detalles
 - [Detección de objetivo y 6-bit](deteccion-objetivo-6bit.md): selección manual sin código; angulares exactos
 - [Limpieza del sensor](limpieza-sensor.md): pera primero; nunca húmedo con corrosión
+- [Consulta de número de serie](numero-de-serie.md): fechar cuerpo u objetivo por lote, con sitios de consulta

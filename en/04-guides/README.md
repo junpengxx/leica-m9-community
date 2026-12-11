@@ -11,3 +11,4 @@
 - [M9 vs M9-P vs M-E](m9-m9p-me.md): same sensor; finish and two small features differ
 - [Lens detection and 6-bit coding](lens-detection-6bit.md): select uncoded lenses manually; wides must be right
 - [Sensor cleaning](sensor-cleaning.md): blower first; never wet-wipe a corroded sensor
+- [Body and lens serial number lookup](serial-number-lookup.md): date a body or lens by batch, with lookup sites
