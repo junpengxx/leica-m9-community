@@ -20,6 +20,15 @@
 | [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | @benbaobaoshigemi | 逆向小米 17 Ultra「徕卡一瞬 · M9」的离线 RAW 渲染复刻，含 M9 风格分析与节点核对表 |
 | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | @benbaobaoshigemi | 虚拟传感器色彩移植：把 M9 CCD 色彩与黑白、富士胶片模拟等管线移植到任意 RAW（GPL-3.0） |
 | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) | @LaowuENT | 从 M9 固件（1.210/1.216）提取的风格 LUT：Capture One ICC、通用 .cube、Lightroom XMP，黑白/老照片/彩色 |
+| [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) | @marvinsir | Android 离线暗房 App：M9 CCD 色彩模型在手机本地显影 RAW，含胶片负片显影与 LUT |
+| [m9-simulation](https://github.com/Starship111-dyx/m9-simulation) | @Starship111-dyx | M9 色彩科学模拟：STD 33 点 .cube LUT（Rec.709）与网页演示 |
+
+## 姊妹机型 M8（方法可借鉴）
+
+| 项目 | 作者 | 做什么 |
+|---|---|---|
+| [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) | @lukebaze | 给 M8 JPG 管线做 Kodachrome 64 / Portra 160 胶片外观（柯达数据表建模），可与 14-bit DNG 补丁合并刷入 |
+| [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) | @gasdevmco | M8 社区固件补丁：14-bit DNG、用户预设、拨轮 EV/ISO 等；不附带徕卡固件、用户自备原厂文件打补丁的模式值得 M9 借鉴 |
 
 ## 相关但不是 M9（防混淆）
 

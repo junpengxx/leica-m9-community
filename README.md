@@ -26,6 +26,8 @@
 | 了解 M9 机身内部（USB/PTP、维修接口） | [06-研究工具](06-研究工具/README.md) | @saramhs5-art | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) |
 | 把 M9 色彩移植到其他相机 RAW | [06-研究工具](06-研究工具/README.md) | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) / [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | 用 M9 固件提取的 LUT 后期调色 | [06-研究工具](06-研究工具/README.md) | @LaowuENT | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) |
+| 在手机上用 M9 色彩显影 RAW | [06-研究工具](06-研究工具/README.md) | @marvinsir | [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) |
+| 看 M8 的胶片外观固件（姊妹机型） | [06-研究工具](06-研究工具/README.md) | @lukebaze | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) |
 | 找说明书、论坛、维修渠道 | [07-资料链接](07-资料链接/README.md) | 本仓维护者 | — |
 | 快速查一个问题 | [08-常见问题](08-常见问题.md) | 本仓维护者 | — |
 
@@ -49,7 +51,8 @@
 - 胶片风格固件 Leica-M-FilmLab：@shanleiguang
 - M9 亮点坏线简单修复工具：达不溜先森（小红书）
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art
-- M9 色彩研究：@benbaobaoshigemi、@LaowuENT
+- M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
+- M8 姊妹机型：@lukebaze、@gasdevmco
 
 感谢以上作者的公开工作，各项目请去原仓库点 Star 支持。
 发现错误、想补充实测经验、你是工具/固件作者想认领或下架：
