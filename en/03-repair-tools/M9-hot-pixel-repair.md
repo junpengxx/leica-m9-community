@@ -14,7 +14,7 @@ in-camera masking tool, not photo retouching.**
 |---|---|
 | Author | Dabuliuxiansen (Xiaohongshu) |
 | Original release | Xiaohongshu post "徕卡M9系列亮点坏线简易清除工具" (Leica M9 hot-pixel / bad-line simple removal tool) https://xhslink.com/o/JjZ9Ot4ayn ; author's Baidu Netdisk https://pan.baidu.com/s/1NnBfCab1aNPdpNU_7U6c3A?pwd=iu6r (extraction code iu6r) |
-| Copyright and permission | Copyright belongs to the original author; redistribution permission for this archive: awaiting the author's confirmation. Until confirmed, this page is an introduction only — download via the original release channels |
+| Copyright and permission | Copyright belongs to the original author; **redistribution here approved by the author** (2026-12-11). Download: [LeicaM9HotPixelRepair.zip](https://github.com/junpengxx/leica-m9-community/releases/download/hot-pixel-tool/LeicaM9HotPixelRepair.zip) (31,481 bytes, SHA-256 `7c7b51c5c6c1be4203f227b0b51e2bc85fb51591d490e5a3092c2ed9cb182d8e`); original channels above |
 | Type | In-camera masking (writes the camera's EEPROM defect table) |
 | How it runs | Single-file HTML; double-click to open in a browser on Windows / macOS / Linux; runs entirely locally |
 | Files | LeicaM9HotPixelRepair.html (92,060 bytes); archive LeicaM9HotPixelRepair.zip (31,481 bytes, containing the same HTML) |
