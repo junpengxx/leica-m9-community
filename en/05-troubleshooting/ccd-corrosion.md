@@ -136,3 +136,4 @@ Three cautions:
 - Red Dot Forum, corrosion test method and trade-in programme update: https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/
 - Red Dot Forum, 2014 acknowledgement and June 2015 improved sensor: https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
 - August 2020 CCD discontinuation report: https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
+- 8 Camera (London): M9 sensor corrosion teardown and pre-purchase checks (2026-11-30): https://8camera.com/stories/leica-m9-sensor-corrosion

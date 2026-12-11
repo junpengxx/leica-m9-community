@@ -29,6 +29,9 @@
   按国家找本地客服、维修和门店联系方式，问脱膜置换政策先从这里找人。
 - [徕卡官方经销商查询（Dealer Locator）](https://leica-camera.com/en-int/dealer-locator)：
   查你附近的授权经销商，适合问配件、备件和送修转交。
+- [徕卡中国官方维修页](https://www.leica-camera.cn/service-support/repair-maintenance)：
+  中文官方口径：M9 CCD 停产说明与国内服务中心信息，
+  国内用户问送修和置换先看这里。
 
 ## 社区知识：百科、论坛与长期报道
 
@@ -43,6 +46,23 @@
 - [Ken Rockwell 的 M9 使用指南](https://KENROCKWELL.COM/leica/m9/users-guide/index.htm)：
   个人作者的英文实操指南，菜单设置、曝光习惯写得很细；
   属于个人经验，与说明书冲突时以说明书为准。
+- [Chiphell M9 长帖（foolbirdcn）](https://www.chiphell.com/thread-2379452-1-1.html)：
+  中文选购维修经验最完整的一帖：官换 CCD 查询、CCD ID 说法、
+  国内维修情况、验机要点。社区经验，价格与政策以当时为准。
+- [8 Camera：M9 传感器腐蚀拆解（2026-11-30）](https://8camera.com/stories/leica-m9-sensor-corrosion)：
+  伦敦维修店的拆解实录，讲腐蚀机理和买前自查，
+  配合本仓 [CCD 脱膜自查](../05-故障自查/CCD脱膜自查.md) 看。
+
+## 镜头编码与色彩资料
+
+- [Leica Lens Codes（La Vida Leica）](https://lavidaleica.com/content/leica-lens-codes)：
+  6-bit 编码全表 + 副厂镜头借码对照表，事实标准；
+  原理与用法见本仓 [镜头识别与 6-bit 编码](../04-新手指南/镜头识别与6bit编码.md)。
+- [yukosteel 6-bit 编码模板](https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files)：
+  3D 打印编码模板（STL）+ 编码原理综述，自己给老镜头涂码时用。
+- [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages)：
+  最早的免费 M9 DCP 配置文件，附色卡 DNG，
+  给 Lightroom / Camera Raw 用。
 
 ## 编号查询
 
@@ -60,6 +80,9 @@
     按国家/地区整理的维修师与店家名单，适合先找你所在地区的候选人。
   - [Johnny Martyr 的 2023 Leica 维修师名单](https://johnnymartyr.wordpress.com/2023/01/08/the-2023-leica-repair-tech-list/)：
     以美国为主的个人整理名单，写于 2023 年，联系前先确认对方还在接单。
+  - [Kolari Vision M9 传感器维修](https://kolarivision.com/product/leica_m9_repair/)：
+    换抗腐蚀盖板玻璃，起价 $999；页内对 CCD ID 与腐蚀的说明
+    是公开资料里最全的之一。价格以对方页面为准。
 - 送修前问清：换什么件、含不含黄斑重新校准、保修多久、
   总价含不含税和运费、周期多久。名录只是线索，不等于本仓背书。
 - 配件先认准型号再找渠道：电池 BP-SCL1（14464）、充电器 14470，

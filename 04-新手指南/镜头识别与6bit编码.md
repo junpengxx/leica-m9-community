@@ -129,3 +129,6 @@ M9 换了新的盖板玻璃、内置红外截止更强，官方说法是不再
   https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - Chuck Hawks M9/M9-P 评测（手动选镜头前后暗角实测）：
   https://chuckhawks.com/leicaM9_camera.htm
+- yukosteel：6-bit 编码 3D 打印模板（STL）与原理综述：
+  https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- 本站收录：[uncoded 镜头元数据修正](../03-修复工具/uncoded镜头元数据修正.md)（改回借码写错的 DNG 镜头型号）

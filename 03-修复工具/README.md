@@ -24,6 +24,10 @@
 |---|---|---|---|---|---|
 | [M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | 达不溜先森 | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) · [本仓 Releases 下载 ZIP](https://github.com/junpengxx/leica-m9-community/releases/download/hot-pixel-tool/LeicaM9HotPixelRepair.zip) | 已收录 |
 | [FixBadPixels 后期坏点修复](FixBadPixels后期修复.md) | Eric Chan | 后期修复（修已拍 DNG，低风险） | 仅 Mac（Intel 64 位，老系统时代测试，现代 macOS 待核） | 作者原链接：[文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | 已收录 |
+| [libgphoto2 联机库](libgphoto2联机库.md) | gphoto 项目 | 联机库（USB/PTP 传图遥控，支持 M9） | 主要 Linux | [GitHub 原仓库](https://github.com/gphoto/libgphoto2/) | 已收录 |
+| [M9 USB-Tethertool 联机工具](M9-USB-Tethertool联机工具.md) | Tobias Spranger | 联机拍摄（Windows + Lightroom 组件） | Windows 11 | [作者原页面](https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether) | 已收录 |
+| [CornerFix 广角偏色校正](CornerFix广角偏色校正.md) | Sandy | 后期校正（广角边缘红青偏色，平场修正） | 以作者页面为准 | [作者原页面](https://sites.google.com/site/cornerfix/) | 已收录 |
+| [uncoded 镜头元数据修正](uncoded镜头元数据修正.md) | @arthursoares | 后期修正（改回借码写错的 DNG 镜头型号） | macOS（M8/M9 未明说实测） | [GitHub 原仓库](https://github.com/arthursoares/uncoded) | 已收录 |
 
 ## 收录原则（版权）
 

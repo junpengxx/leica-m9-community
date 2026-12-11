@@ -144,3 +144,6 @@ whether to use one on the M9 is personal preference.
   https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - Chuck Hawks M9/M9-P review (vignetting tests with manual selection):
   https://chuckhawks.com/leicaM9_camera.htm
+- yukosteel: 3D-printable 6-bit coding template (STL) and coding overview:
+  https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- Listed in this archive: [uncoded lens-metadata fixer](../03-repair-tools/uncoded.md) (rewrites borrowed-code lens names in DNG files)

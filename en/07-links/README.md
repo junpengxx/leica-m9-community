@@ -36,6 +36,9 @@ and stock, the provider's latest answer is what counts.
 - [Leica official dealer locator](https://leica-camera.com/en-int/dealer-locator):
   find authorised dealers near you, for accessories, spare parts and
   forwarding a camera for repair.
+- [Leica China official repair page](https://www.leica-camera.cn/service-support/repair-maintenance):
+  the official Chinese-language statement: M9 CCD discontinuation
+  and service-centre information in China.
 
 ## Community knowledge: wiki, forum and long-running coverage
 
@@ -56,6 +59,27 @@ and stock, the provider's latest answer is what counts.
   a personal English hands-on guide with detailed menu and exposure
   habits; it is one person's experience — where it conflicts with the
   manual, the manual wins.
+- [Chiphell M9 thread (foolbirdcn, in Chinese)](https://www.chiphell.com/thread-2379452-1-1.html):
+  the most complete Chinese buying-and-repair account: checking
+  factory-replaced CCDs, the CCD ID lore, repair in China, buying
+  checks. Community experience; prices and policy are as of writing.
+- [8 Camera: M9 sensor corrosion teardown (2026-11-30)](https://8camera.com/stories/leica-m9-sensor-corrosion):
+  a London repair shop's teardown record explaining the corrosion
+  mechanism and pre-purchase checks; read with this archive's
+  [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md).
+
+## Lens coding and colour references
+
+- [Leica Lens Codes (La Vida Leica)](https://lavidaleica.com/content/leica-lens-codes):
+  the full 6-bit code table plus borrowed-code matches for
+  third-party lenses — the de facto standard. Background in this
+  archive's [lens detection and 6-bit coding](../04-guides/lens-detection-6bit.md).
+- [yukosteel 6-bit coding template](https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files):
+  a 3D-printable coding template (STL) plus an overview of how the
+  coding works, for painting codes onto vintage lenses yourself.
+- [ChromaSoft M9 camera profile](https://sites.google.com/site/chromasoft/referenceimages):
+  the earliest free M9 DCP profile, with colour-chart DNG, for
+  Lightroom / Camera Raw.
 
 ## Serial-number lookup
 
@@ -80,6 +104,10 @@ batch; it cannot prove authenticity or that a camera was never repaired.
   - [Johnny Martyr's 2023 Leica repair tech list](https://johnnymartyr.wordpress.com/2023/01/08/the-2023-leica-repair-tech-list/):
     a personally compiled, US-focused list written in 2023; confirm the
     person still takes work before sending anything.
+  - [Kolari Vision M9 sensor repair](https://kolarivision.com/product/leica_m9_repair/):
+    anti-corrosion cover-glass replacement from $999; its page has
+    one of the fullest public explanations of CCD IDs and corrosion.
+    Prices as stated on their page.
 - Before sending a camera in, ask clearly: what parts are replaced,
   whether rangefinder recalibration is included, how long the warranty
   is, whether the total price includes tax and shipping, and how long it

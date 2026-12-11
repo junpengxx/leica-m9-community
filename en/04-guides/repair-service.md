@@ -62,3 +62,5 @@ Send photos/sample files of the fault with your description — faster diagnosis
 - [Leica official: repair & maintenance (M9 CCD discontinuation and contacts)](https://leica-camera.com/en-US/repair-maintenance)
 - [PetaPixel: M9 CCD production discontinued (Aug 2020)](https://petapixel.com/2020/08/10/leica-has-stopped-making-the-m9s-ccd-sensor-future-repairs-impossible/)
 - [Red Dot Forum: sensor replacement ended, trade-in options (Aug 2020)](https://www.reddotforum.com/content/2020/08/leica-no-longer-offering-ccd-sensor-replacement-adds-new-upgrade-options/)
+- [Leica China official repair page (CCD discontinuation and service centres in China)](https://www.leica-camera.cn/service-support/repair-maintenance)
+- [Kolari Vision M9 sensor repair (anti-corrosion cover glass from $999; fullest public CCD ID explanation)](https://kolarivision.com/product/leica_m9_repair/)

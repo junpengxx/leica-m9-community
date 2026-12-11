@@ -115,3 +115,4 @@ Also: use a platform with buyer protection and keep the chat history; be very wa
 - Red Dot Forum: CCD corrosion check method and policy updates https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
 - Red Dot Forum: M-E compared with M9 / M9-P (frameline lever, USB and other differences) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - This site: [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md), [shutter count](../05-troubleshooting/shutter-count.md), [rangefinder check](../05-troubleshooting/rangefinder-check.md)
+- Chiphell M9 thread (foolbirdcn, in Chinese): buying and repair experience, checking factory-replaced CCDs, inspection points https://www.chiphell.com/thread-2379452-1-1.html

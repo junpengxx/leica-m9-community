@@ -111,3 +111,4 @@ that matter are **focal length, lens design, and the lens-detection setting**.
 - L-Camera-Forum, Italian flag cause discussion (mechanism unsettled): https://www.l-camera-forum.com/topic/153464-towards-an-explanation-of-the-italian-flag-phenomenon/page/2/
 - Older ultra-wides' left–right cast on the M9, with examples: https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - GetDPI forum, community experience on coding third-party wides as nearby Leica models and CornerFix: https://forum.getdpi.com/forum/index.php?threads/how-to-remove-color-shift-and-keep-vignetting.41259/
+- Listed in this archive: [CornerFix wide-angle colour-shift correction](../03-repair-tools/cornerfix.md) (flat-field correction tool page)

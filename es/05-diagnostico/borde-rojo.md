@@ -120,3 +120,4 @@ detección de objetivo**.
 - L-Camera-Forum, discusión sobre la causa del Italian flag (mecanismo sin resolver): https://www.l-camera-forum.com/topic/153464-towards-an-explanation-of-the-italian-flag-phenomenon/page/2/
 - Dominante izquierda–derecha de ultraangulares antiguos en la M9, con ejemplos: https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - Foro GetDPI, experiencia de la comunidad codificando angulares de terceros como modelos Leica cercanos y CornerFix: https://forum.getdpi.com/forum/index.php?threads/how-to-remove-color-shift-and-keep-vignetting.41259/
+- Incluido en este archivo: [CornerFix, corrección de color en gran angular](../03-herramientas-reparacion/cornerfix.md) (página de la herramienta de campo plano)

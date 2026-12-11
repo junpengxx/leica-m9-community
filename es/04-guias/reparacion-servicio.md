@@ -62,3 +62,5 @@ Envía fotos/archivos de ejemplo de la avería con tu descripción: diagnóstico
 - [Leica oficial: reparación y mantenimiento (fin del CCD M9 y contactos)](https://leica-camera.com/en-US/repair-maintenance)
 - [PetaPixel: fin de producción del CCD M9 (ago 2020)](https://petapixel.com/2020/08/10/leica-has-stopped-making-the-m9s-ccd-sensor-future-repairs-impossible/)
 - [Red Dot Forum: fin del cambio de sensor y entrega a cuenta (ago 2020)](https://www.reddotforum.com/content/2020/08/leica-no-longer-offering-ccd-sensor-replacement-adds-new-upgrade-options/)
+- [Página oficial de reparación de Leica China (fin del CCD y centros de servicio en China)](https://www.leica-camera.cn/service-support/repair-maintenance)
+- [Kolari Vision, reparación del sensor M9 (cristal anticorrosión desde $999; explicación pública más completa del CCD ID)](https://kolarivision.com/product/leica_m9_repair/)

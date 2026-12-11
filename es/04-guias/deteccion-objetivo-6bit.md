@@ -153,3 +153,6 @@ usarlo o no en la M9 es preferencia personal.
 - Reseña M9/M9-P de Chuck Hawks (pruebas de viñeteo con selección
   manual):
   https://chuckhawks.com/leicaM9_camera.htm
+- yukosteel: plantilla de codificación 6-bit imprimible en 3D (STL) y resumen del sistema:
+  https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- Incluido en este archivo: [uncoded, corrección de metadatos de objetivo](../03-herramientas-reparacion/uncoded.md) (reescribe el nombre de objetivo prestado en los DNG)

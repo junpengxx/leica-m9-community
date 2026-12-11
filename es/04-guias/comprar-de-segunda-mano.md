@@ -115,3 +115,4 @@ Además: usa una plataforma con protección al comprador y guarda la conversaci�
 - Red Dot Forum: método de comprobación de la corrosión CCD y novedades de la política https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
 - Red Dot Forum: la M-E comparada con la M9 / M9-P (palanca de marcos, USB y otras diferencias) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - Este sitio: [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md), [contador de disparos](../05-diagnostico/contador-disparos.md), [comprobación del telémetro](../05-diagnostico/comprobar-telemetro.md)
+- Hilo M9 de Chiphell (foolbirdcn, en chino): experiencia de compra y reparación, comprobación de CCD sustituidos de fábrica y puntos de revisión https://www.chiphell.com/thread-2379452-1-1.html

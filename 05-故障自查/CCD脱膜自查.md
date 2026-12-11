@@ -114,3 +114,4 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
 - Red Dot Forum，CCD 腐蚀自查拍法与置换计划更新：https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/
 - Red Dot Forum，2014 年承认问题、2015 年 6 月改进版传感器：https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
 - 2020 年 8 月 CCD 停产报道：https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
+- 8 Camera（伦敦）：M9 传感器腐蚀拆解实录与买前自查（2026-11-30）：https://8camera.com/stories/leica-m9-sensor-corrosion
