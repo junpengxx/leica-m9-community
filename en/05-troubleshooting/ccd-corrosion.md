@@ -4,48 +4,135 @@
 
 [Back to home](../README.md) | Keywords: delamination, sensor corrosion, white spots, CCD ID, used M9
 
-## What this problem is
+**In short: shoot a defocused blue sky or pale wall at a small aperture and view it at 100% — spots with a white halo that survive cleaning mean corrosion; plain dark dots are usually just dust.**
 
-The cover-glass coating on the sensors of the M9 / M9-P / M-E / M Monochrom
-(CCD version) can corrode, showing up in photos as **small spots with a
-white halo**, most obvious at small apertures (f/5.6–f/22). Leica publicly
-acknowledged the problem at the end of 2014; sensors replaced from June 2015
-onwards are the improved version. In August 2020 Leica announced that this
-CCD was discontinued and sensor replacement would no longer be offered,
-replaced by trade-in offers on new cameras for confirmed affected bodies
-(subject to Leica's current policy).
+## Background: what this problem is
+
+The sensors of the M9 / M9-P / M-E / M Monochrom (CCD version) sit behind a
+cover glass whose coating can corrode, showing up in photos as
+**small spots with a white halo**, most obvious at small apertures
+(f/5.6–f/22) and often invisible in everyday wide-aperture photos.
+This is not dirt on the surface, so wiping will not remove it.
+
+Confirmed timeline:
+
+- Leica publicly acknowledged the problem at the end of 2014 and replaced
+  affected sensors free of charge at the time.
+- Sensors replaced from June 2015 onwards are the improved version
+  (different cover glass); bodies fixed after that are generally considered
+  free of the problem.
+- In August 2020 Leica announced that this CCD was discontinued and sensor
+  replacement would no longer be offered, replaced by trade-in offers on new
+  cameras for confirmed affected bodies. Leica's repair page still states:
+  CCD production discontinued, defective sensors cannot be replaced, other
+  repairs remain possible until further notice, contact Customer Care for
+  trade-in terms (subject to Leica's current policy).
+
+So when buying used today, the key question is not "is it under warranty"
+but **was this sensor replaced with the improved version, and does it show
+corrosion now** — answered by paperwork plus a test shot.
 
 ## How to check it yourself (5 minutes)
 
 1. Set ISO to the minimum (160); shoot DNG+JPEG or JPEG only.
-2. Fit a 35mm or 50mm lens and stop down to the smallest aperture (f/16 or f/22).
+   JPEG is easy to inspect and to send to a seller or repairer.
+2. Fit a 35mm or 50mm lens and stop down to the smallest aperture
+   (f/16 or f/22). Avoid wide-angles: their edge colour shift
+   (see [red edge](red-edge.md)) muddies the judgement.
 3. Point at a clear sky or a pale wall: focus at the closest distance for
    the sky, at infinity for the wall — either way, make the image completely
-   out of focus.
+   out of focus. The more even the surface, the better; avoid cloudy skies.
 4. Move the camera gently during the exposure to blur away background
-   detail, leaving only marks on the sensor.
-5. View the photo on a computer at 100%:
-   - Ordinary dust: small dark dots that disappear after sensor cleaning.
-   - Corrosion/delamination: **spots with a white-edged halo** that remain
-     after cleaning.
+   detail, leaving only marks on the sensor. Do not overexpose to pure
+   white — that washes out pale spots. Aim for light blue / light grey
+   with visible tone.
+5. View the photo on a computer at 100% and scan the corners and centre.
+   Do not judge on the camera's small screen; the spots are too small.
+6. If unsure, shoot again in the other orientation (portrait vs. landscape):
+   spots that stay fixed in frame coordinates and remain with a different
+   lens are on the sensor, not on the subject or the lens.
 
-## Supporting evidence
+## Reading the result: corrosion vs. dust vs. fungus
+
+| What you see | Most likely | Next step |
+|---|---|---|
+| Spots with a white-edged halo, like tiny water stains, still there after cleaning | **Corrosion / delamination** | See "If you find corrosion" below |
+| Small dark dots with firmer edges, obvious at small apertures, gone wide open | Ordinary dust | Clean the sensor and re-shoot to compare; see [sensor cleaning](../04-guides/sensor-cleaning.md) |
+| Thread-like, branching marks, like tiny twigs or cobwebs | Fungus (usually in the lens, rarely on the sensor) | Rule out the lens first; if confirmed on the sensor, do not keep wet-cleaning — send it for professional cleaning/inspection |
+| A bright line or a whole row of bad pixels | Not corrosion; possibly a bad line / hot pixels | See the repair-tools pages; do not treat it as corrosion |
+
+Three cautions:
+
+- **Dust and corrosion often coexist.** Dark dust dots plus white-halo spots
+  in the same frame is a common combination; "some spots cleaned off"
+  does not clear the sensor.
+- Judge in this order: shoot → clean → shoot again with the same settings.
+  What disappears was dust; white-halo spots unchanged in place and shape
+  are corrosion.
+- Fungus and corrosion can be hard to tell apart in a photo. If you cannot
+  tell, do not guess — send the original file to a repairer or Leica
+  customer service. That beats wiping ten times.
+
+## Supporting evidence (not a substitute for the test shot)
 
 - CCD ID in the hidden menu: community experience holds that **15 and above**
   is the improved sensor (how to get there: see
-  [Shutter count](shutter-count.md)). This is community experience, not an
-  official criterion; when buying used, still ask the seller for replacement
-  documentation and do the sky test yourself.
-- The firmware version cannot prove whether the sensor has been replaced.
+  [shutter count](shutter-count.md)). This is community experience, not an
+  official criterion, and sources do not fully agree on the threshold.
+  When buying used, still ask for replacement documentation (Leica service
+  paperwork with a date) and do the sky test yourself.
+- The firmware version cannot prove whether the sensor has been replaced,
+  and neither can the body serial number's age.
+- If a seller claims "sensor replaced" but has no paperwork, treat it as
+  not replaced and negotiate from the test-shot result.
 
-## If you find corrosion
+## If you find corrosion: realistic options
 
-- First contact Leica customer service to confirm the current trade-in policy.
-- Independent repairers offer cover-glass replacement (prices vary widely by
-  country and shop). Before sending it in, ask clearly: what glass is fitted,
-  whether rangefinder recalibration is included, and how long the warranty is.
-- Don't scrub the sensor yourself; scratches from improper cleaning were not
-  covered by Leica's warranty/goodwill handling at the time.
+1. **Contact Leica customer service first** to confirm the current trade-in
+   policy: whether your body is accepted, which models are offered, and on
+   what terms. Policies and model lists change; do not decide from prices
+   in old forum posts.
+2. **Independent cover-glass replacement**: some repairers replace only the
+   cover glass. Prices and methods vary widely by country and shop, so this
+   page lists no quotes. Before sending it in, ask clearly: what glass is
+   fitted (IR-cut or not, thickness vs. original), whether colour-shading
+   recalibration and rangefinder recalibration are included, how long the
+   warranty is, and whether the M Monochrom (CCD version) is accepted
+   (varies by shop — to be verified).
+3. **Keep using it**: with few spots that only show at small apertures on
+   even backgrounds, everyday wide-aperture shooting may be barely affected,
+   and spots can be cloned out in post. But corrosion does not heal itself,
+   and whether/how fast it spreads has no reliable single answer
+   (to be verified) — shoot a test frame before important work.
+4. **Sell it on**: disclose the corrosion and include the test image.
+   Undisclosed corrosion is the most common dispute in used M9 sales.
 
-Sources: key points of Leica's 2014 sensor corrosion statement; Red Dot
-Forum's check method and policy update reports.
+## Notes
+
+- Don't scrub the sensor yourself; scratches from improper cleaning were
+  not covered by Leica's warranty/goodwill handling at the time, and
+  scratches plus corrosion make later judgement harder.
+- Keep the original test file. For Leica, a repairer, or a seller dispute,
+  the full-size JPEG/DNG is the useful evidence; a screenshot is not.
+- When inspecting a used body, do this check together with the
+  [rangefinder check](rangefinder-check.md) and
+  [shutter count](shutter-count.md) before discussing price.
+
+## Common misconceptions
+
+- "No spots in wide-aperture photos = no corrosion": wrong. Corrosion shows
+  at small apertures; you must shoot the test as described.
+- "CCD ID ≥ 15 means no test needed": that is community experience, not an
+  official criterion, and the number cannot prove the sensor's current state.
+- "Clean it more and it will come off": the corrosion is in the cover-glass
+  coating. Harder wiping only adds scratches.
+- "Leica still replaces it free": free and later paid replacement have both
+  ended; since August 2020 the official route is trade-in only
+  (subject to current policy).
+
+## Sources
+
+- Leica repair page (CCD discontinued, no replacement, trade-in via Customer Care): https://leica-camera.com/en-DK/repair-maintenance
+- Red Dot Forum, corrosion test method and trade-in programme update: https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/
+- Red Dot Forum, 2014 acknowledgement and June 2015 improved sensor: https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
+- August 2020 CCD discontinuation report: https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/

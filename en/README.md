@@ -49,19 +49,26 @@ guides, and troubleshooting checks.
 
 <table>
 <tr><th>Category</th><th>Name</th><th>Description</th></tr>
-<tr><td rowspan="3" valign="middle">Buying &amp; Checking</td><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td>Check item by item before buying; corrosion, shutter and rangefinder are musts</td></tr>
+<tr><td rowspan="4" valign="middle">Buying &amp; Checking</td><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td>Check item by item before buying; corrosion, shutter and rangefinder are musts</td></tr>
 <tr><td><a href="04-guides/m9-m9p-me.md">M9 vs M9-P vs M-E</a></td><td>How the three bodies differ, and which to buy</td></tr>
+<tr><td><a href="04-guides/m8-vs-m9.md">M8 or M9: which to choose</a></td><td>Crop, filters and corrosion: the three key differences</td></tr>
 <tr><td><a href="04-guides/serial-number-lookup.md">Body and lens serial number lookup</a></td><td>Enter a serial to find year and model; 6 lookup sites</td></tr>
-<tr><td rowspan="5" valign="middle">Using Your M9</td><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td>Step by step to 1.216, without bricking it</td></tr>
+<tr><td rowspan="10" valign="middle">Using Your M9</td><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td>Step by step to 1.216, without bricking it</td></tr>
 <tr><td><a href="04-guides/sd-cards.md">Choosing an SD card</a></td><td>SDHC only, 32 GB or smaller</td></tr>
 <tr><td><a href="04-guides/battery-charger.md">Battery and charger</a></td><td>BP-SCL1 battery, 14470 charger</td></tr>
 <tr><td><a href="04-guides/lens-detection-6bit.md">Lens detection and 6-bit coding</a></td><td>Pick the model manually for old lenses; avoid red edge and vignetting</td></tr>
 <tr><td><a href="04-guides/sensor-cleaning.md">Sensor cleaning</a></td><td>From blower to wet cleaning; cautions for corroded sensors</td></tr>
-<tr><td rowspan="5" valign="middle">Troubleshooting</td><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>Shoot a white wall stopped down and judge for yourself</td></tr>
+<tr><td><a href="04-guides/exposure-metering.md">Exposure and metering</a></td><td>Centre-weighted metering; bright add, dark subtract</td></tr>
+<tr><td><a href="04-guides/dng-processing.md">DNG processing basics</a></td><td>Lightroom / Capture One workflow</td></tr>
+<tr><td><a href="04-guides/high-iso-noise.md">High ISO noise and usable range</a></td><td>Clean to 640; 2500 is emergency only</td></tr>
+<tr><td><a href="04-guides/lens-adapters-third-party.md">Lens adapters and third-party lenses</a></td><td>LTM rings, third-party coding and coupling</td></tr>
+<tr><td><a href="04-guides/storage-humidity.md">Long-term storage and humidity</a></td><td>Battery out, humidity 40–50%</td></tr>
+<tr><td rowspan="6" valign="middle">Troubleshooting</td><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>Shoot a white wall stopped down and judge for yourself</td></tr>
 <tr><td><a href="05-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>See the shot count in the hidden menu</td></tr>
 <tr><td><a href="05-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>Check at infinity and at close distance</td></tr>
 <tr><td><a href="05-troubleshooting/red-edge.md">Red edge and wide-angle colour shift</a></td><td>Why edges turn red, and how to fix it</td></tr>
 <tr><td><a href="05-troubleshooting/common-errors.md">Common errors: first checks</a></td><td>SD card, shutter or freeze: what to check first</td></tr>
+<tr><td><a href="04-guides/repair-service.md">Repair channels and process</a></td><td>No official CCD swaps; third-party cover glass</td></tr>
 <tr><td rowspan="2" valign="middle">Links &amp; FAQ</td><td><a href="07-links/README.md">Links (manuals / forums / repairs)</a></td><td>Manuals, forums and repair resources in one place</td></tr>
 <tr><td><a href="08-faq.md">FAQ</a></td><td>The questions every new owner asks</td></tr>
 </table>
@@ -101,7 +108,7 @@ guides, and troubleshooting checks.
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
 - **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes
-- **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md) / [serial number lookup](04-guides/serial-number-lookup.md)
+- **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md) / [serial number lookup](04-guides/serial-number-lookup.md) / [M8 or M9](04-guides/m8-vs-m9.md) / [exposure and metering](04-guides/exposure-metering.md) / [DNG processing](04-guides/dng-processing.md) / [high ISO noise](04-guides/high-iso-noise.md) / [lens adapters and third-party lenses](04-guides/lens-adapters-third-party.md) / [storage and humidity](04-guides/storage-humidity.md) / [repair channels](04-guides/repair-service.md)
 - **[05-troubleshooting](05-troubleshooting/README.md)**: CCD corrosion check / shutter count / rangefinder check / [red edge](05-troubleshooting/red-edge.md) / [common errors](05-troubleshooting/common-errors.md)
 - **[06-research](06-research/README.md)**: M9 research projects (firmware reverse engineering, colour research, etc.)
 - **[07-links](07-links/README.md)**: official download pages, manuals, forums, repairs

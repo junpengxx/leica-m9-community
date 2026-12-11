@@ -50,19 +50,26 @@ uso y comprobaciones de diagnóstico.
 
 <table>
 <tr><th>Categoría</th><th>Nombre</th><th>Descripción</th></tr>
-<tr><td rowspan="3" valign="middle">Compra y revisión</td><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
+<tr><td rowspan="4" valign="middle">Compra y revisión</td><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
 <tr><td><a href="04-guias/m9-m9p-me.md">M9 / M9-P / M-E: cuál elegir</a></td><td>Diferencias entre los tres cuerpos y cuál comprar</td></tr>
+<tr><td><a href="04-guias/m8-o-m9.md">M8 o M9: cuál elegir</a></td><td>Recorte, filtros y corrosión: las tres diferencias clave</td></tr>
 <tr><td><a href="04-guias/numero-de-serie.md">Consulta de número de serie (cuerpo y objetivo)</a></td><td>Introduce el número de serie para ver año y modelo; 6 sitios de consulta</td></tr>
-<tr><td rowspan="5" valign="middle">Uso</td><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
+<tr><td rowspan="10" valign="middle">Uso</td><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
 <tr><td><a href="04-guias/tarjetas-sd.md">Elegir tarjeta SD</a></td><td>Solo SDHC, 32 GB o menos</td></tr>
 <tr><td><a href="04-guias/bateria-cargador.md">Batería y cargador</a></td><td>Batería BP-SCL1, cargador 14470</td></tr>
 <tr><td><a href="04-guias/deteccion-objetivo-6bit.md">Detección de objetivo y codificación 6-bit</a></td><td>Elige el modelo a mano en objetivos antiguos; evita borde rojo y viñeteo</td></tr>
 <tr><td><a href="04-guias/limpieza-sensor.md">Limpieza del sensor</a></td><td>Del soplador a la limpieza húmeda; precauciones con sensores corroídos</td></tr>
-<tr><td rowspan="5" valign="middle">Diagnóstico</td><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
+<tr><td><a href="04-guias/exposicion-medicion.md">Exposición y medición</a></td><td>Medición ponderada al centro; claro suma, oscuro resta</td></tr>
+<tr><td><a href="04-guias/revelado-dng.md">Revelado DNG para principiantes</a></td><td>Flujo básico en Lightroom / Capture One</td></tr>
+<tr><td><a href="04-guias/iso-alto-ruido.md">Ruido a ISO alto y rango utilizable</a></td><td>Limpio hasta 640; 2500 solo emergencia</td></tr>
+<tr><td><a href="04-guias/adaptadores-objetivos-terceros.md">Adaptadores y objetivos de terceros</a></td><td>Anillos LTM, codificación y acoplamiento</td></tr>
+<tr><td><a href="04-guias/almacenamiento-humedad.md">Almacenamiento y humedad</a></td><td>Batería fuera, humedad 40–50 %</td></tr>
+<tr><td rowspan="6" valign="middle">Diagnóstico</td><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
 <tr><td><a href="05-diagnostico/contador-disparos.md">Consultar el contador de disparos</a></td><td>Consulta el número de disparos en el menú oculto</td></tr>
 <tr><td><a href="05-diagnostico/comprobar-telemetro.md">Comprobación del parche telemétrico</a></td><td>Comprueba a infinito y de cerca</td></tr>
 <tr><td><a href="05-diagnostico/borde-rojo.md">Borde rojo y dominante en gran angular</a></td><td>Por qué los bordes se vuelven rojos y cómo corregirlo</td></tr>
 <tr><td><a href="05-diagnostico/errores-comunes.md">Errores comunes: primeras comprobaciones</a></td><td>Tarjeta SD, obturador o bloqueo: qué revisar primero</td></tr>
+<tr><td><a href="04-guias/reparacion-servicio.md">Canales y proceso de reparación</a></td><td>Sin cambio oficial de CCD; cristal por terceros</td></tr>
 <tr><td rowspan="2" valign="middle">Enlaces y preguntas</td><td><a href="07-enlaces/README.md">Enlaces (manuales / foros / reparaciones)</a></td><td>Manuales, foros y recursos de reparación reunidos</td></tr>
 <tr><td><a href="08-preguntas-frecuentes.md">Preguntas frecuentes</a></td><td>Las preguntas más frecuentes de los nuevos usuarios</td></tr>
 </table>
@@ -102,7 +109,7 @@ uso y comprobaciones de diagnóstico.
 - **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
 - **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
 - **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos
-- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / [lista de segunda mano](04-guias/comprar-de-segunda-mano.md) / [M9 / M9-P / M-E](04-guias/m9-m9p-me.md) / [detección de objetivo 6-bit](04-guias/deteccion-objetivo-6bit.md) / [limpieza del sensor](04-guias/limpieza-sensor.md) / [número de serie](04-guias/numero-de-serie.md)
+- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / [lista de segunda mano](04-guias/comprar-de-segunda-mano.md) / [M9 / M9-P / M-E](04-guias/m9-m9p-me.md) / [detección de objetivo 6-bit](04-guias/deteccion-objetivo-6bit.md) / [limpieza del sensor](04-guias/limpieza-sensor.md) / [número de serie](04-guias/numero-de-serie.md) / [M8 o M9](04-guias/m8-o-m9.md) / [exposición y medición](04-guias/exposicion-medicion.md) / [revelado DNG](04-guias/revelado-dng.md) / [ruido a ISO alto](04-guias/iso-alto-ruido.md) / [adaptadores y objetivos de terceros](04-guias/adaptadores-objetivos-terceros.md) / [almacenamiento y humedad](04-guias/almacenamiento-humedad.md) / [canales de reparación](04-guias/reparacion-servicio.md)
 - **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro / [borde rojo](05-diagnostico/borde-rojo.md) / [errores comunes](05-diagnostico/errores-comunes.md)
 - **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.)
 - **[07-enlaces](07-enlaces/README.md)**: páginas oficiales de descarga, manuales, foros, reparaciones

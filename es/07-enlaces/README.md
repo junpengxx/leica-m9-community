@@ -4,38 +4,104 @@
 
 [Volver al inicio](../README.md) | Palabras clave: manual, descargas oficiales, foro, reparación, Leica Wiki
 
-## Oficial
+Esta página solo recoge recursos externos, una frase por enlace sobre qué
+es y para qué sirve. Las guías propias de este repositorio (tabla de
+firmware, comprobaciones de segunda mano, corrosión, etc.) parten de la
+página de inicio y no se repiten aquí. Las páginas externas cambian; en
+política de reparación, precios y existencias manda la respuesta más
+reciente del proveedor.
 
-- [Zona de descargas de Leica (firmware/manuales de M9 y M9-P)](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4)
-  (comprobado el 2026-12-11: el firmware 1.202 / 1.210 / 1.216 sigue
-  pudiéndose descargar)
+## Leica oficial: manuales, firmware, reparación y atención al cliente
+
+- [Zona de descargas de Leica (firmware/manuales de M9 y M9-P)](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4):
+  el punto de descarga oficial; busca aquí primero los archivos de
+  firmware y los manuales (comprobado el 2026-12-11: el firmware
+  1.202 / 1.210 / 1.216 sigue pudiéndose descargar). La tabla de versiones
+  de este repositorio está en [01-firmware](../01-firmware/README.md).
 - Notas oficiales de la versión 1.216 (PDF en inglés):
   https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf
+  — qué cambió el firmware más reciente, según la propia Leica.
 - Instrucciones oficiales de actualización de firmware (PDF en chino):
   https://leica-camera.com/sites/default/files/Instruction%20Firmware%20Update%20M8_M9_MM%20_ME_Chi.pdf
+  — el procedimiento oficial de actualización; una versión simplificada
+  paso a paso está en
+  [pasos para actualizar el firmware](../04-guias/actualizar-firmware.md).
+- [Página oficial de reparación y mantenimiento de Leica](https://leica-camera.com/en-DK/repair-maintenance):
+  cómo enviar una cámara y cómo contactar con Leica; la página indica que
+  el CCD de la generación M9 está descatalogado, que los sensores
+  defectuosos ya no pueden sustituirse, que en su lugar hay una oferta de
+  recompra, y que las demás reparaciones aún se aceptan por ahora (leído
+  el 2026-12-11; la política vigente es la que Leica confirme hoy).
+- [Página oficial de contacto de Leica](https://leica-camera.com/en-int/contact?page=1):
+  busca por país la atención al cliente, la reparación y las tiendas
+  locales; empieza aquí para preguntar por la política de recompra por
+  corrosión.
+- [Localizador oficial de distribuidores Leica](https://leica-camera.com/en-int/dealer-locator):
+  encuentra distribuidores autorizados cerca de ti, para accesorios,
+  repuestos y envío a reparación.
 
-## Recursos de la comunidad
+## Conocimiento de la comunidad: wiki, foro y seguimiento continuo
 
-- [Leica Wiki: entrada de la M9](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/M9)
-  (especificaciones, historial de firmware, números de serie, etc.; en
-  inglés)
-- La sección M9 / M-E del L-Camera-Forum: allí está la mayor parte de la
-  discusión sobre comprobaciones de compra de segunda mano, corrosión y el
-  menú oculto.
+- [Leica Wiki: entrada de la M9](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/M9):
+  la wiki en inglés mantenida por la comunidad; consulta aquí primero
+  especificaciones, años de producción, historial de firmware y rangos de
+  números de serie.
+- [Sección M9 / M-E del L-Camera-Forum](https://www.l-camera-forum.com/forum/73-leica-m9-m-e/):
+  uno de los foros de usuarios Leica más grandes; allí está la mayor parte
+  de la discusión sobre comprobaciones de segunda mano, corrosión y el
+  menú oculto. Los mensajes son experiencia de usuarios, no conclusiones
+  oficiales: mira las fechas y las respuestas posteriores antes de
+  seguirlos.
+- [Red Dot Forum: actualización de la política de recompra por corrosión](https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/):
+  seguimiento continuo en inglés de la política de corrosión de la M9, útil
+  para su evolución y el método de autocomprobación; los precios y
+  opciones del artículo son de su fecha: confirma con atención al cliente
+  de Leica si siguen vigentes.
+- [Guía de uso de la M9 de Ken Rockwell](https://KENROCKWELL.COM/leica/m9/users-guide/index.htm):
+  guía práctica personal en inglés, con menús y hábitos de exposición muy
+  detallados; es la experiencia de una persona: si contradice al manual,
+  manda el manual.
 
-## Reparaciones
+## Consulta de números de serie
 
-- Pregunta primero al servicio de atención al cliente de Leica: la política
-  vigente de recompra para cuerpos corroídos, y si aún se aceptan otras
-  reparaciones.
+Los sitios para fechar números de cuerpo y objetivo están reunidos en la
+página [consulta de número de serie](../04-guias/numero-de-serie.md) de
+este repositorio y no se repiten aquí. Un recordatorio: el número de
+serie solo fecha un lote de producción; no demuestra autenticidad ni que
+una cámara no haya sido reparada.
+
+## Reparaciones y accesorios: a quién preguntar y qué preguntar
+
+- Pregunta primero a atención al cliente de Leica: la política vigente de
+  recompra para cuerpos corroídos, y si aún se aceptan otras reparaciones;
+  las vías de contacto están en la sección «Leica oficial» de arriba. Para
+  averías distintas del sensor, la página oficial dice que la reparación
+  aún es posible por ahora.
 - Existen reparadores independientes (sustitución del cristal protector,
-  calibración del telémetro, CLA) en la mayoría de los países. Antes de
-  enviar una cámara, pregunta claramente: qué piezas se sustituyen, si la
-  calibración está incluida, cuánto dura la garantía y si el precio total
-  incluye impuestos y envío.
-- Esta página no recomienda talleres concretos por ahora; la experiencia de
-  primera mano es bienvenida como contribución (indica ciudad, trabajo,
-  precio y fecha).
+  calibración del telémetro, CLA) en la mayoría de los países. Esta página
+  no recomienda talleres concretos; solo recoge dos directorios de
+  reparadores de larga trayectoria para que los verifiques tú:
+  - [Directorio de centros de reparación Leica de MrLeica](https://mrleica.com/leica-repair-centres/):
+    reparadores y talleres organizados por país/región; útil para encontrar
+    primero candidatos cerca de ti.
+  - [Lista de técnicos de reparación Leica 2023 de Johnny Martyr](https://johnnymartyr.wordpress.com/2023/01/08/the-2023-leica-repair-tech-list/):
+    lista personal, centrada en EE. UU. y escrita en 2023; confirma que la
+    persona sigue aceptando trabajos antes de enviar nada.
+- Antes de enviar una cámara, pregunta claramente: qué piezas se
+  sustituyen, si la recalibración del telémetro está incluida, cuánto dura
+  la garantía, si el precio total incluye impuestos y envío, y cuánto
+  tardará. Aparecer en un directorio es una pista, no un aval de este
+  repositorio.
+- En accesorios, acierta primero con el número de modelo antes de buscar
+  vendedor: batería BP-SCL1 (14464), cargador 14470; consulta
+  [batería y cargador](../04-guias/bateria-cargador.md). Los accesorios y
+  repuestos originales pueden buscarse con el localizador oficial de
+  distribuidores de arriba.
+- La experiencia de reparación de primera mano es bienvenida como
+  contribución (indica ciudad, trabajo, precio y fecha); consulta
+  [contribuir](../CONTRIBUTING.md).
 
 > Los archivos con copyright, como los manuales, no se alojan en este
-> repositorio; solo se dan enlaces oficiales.
+> repositorio; solo se dan enlaces oficiales. Los enlaces externos de esta
+> página se comprobaron uno a uno el 2026-12-11; si alguno deja de
+> funcionar, abre un issue, por favor.

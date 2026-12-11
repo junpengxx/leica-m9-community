@@ -1,27 +1,155 @@
-<p align="center"><a href="../../04-新手指南/镜头识别与6bit编码.md">🇨🇳 中文</a> | <a href="../../en/04-guides/lens-detection-6bit.md">🇬🇧 English</a> | 🇪🇸 Español</p>
+<p align="center"><a href="../../04-新手指南/镜头识别与6bit编码.md">🇨🇳 中文</a> | <a href="../../en/04-guides/lens-detection-6bit.md">🇬🇧 English</a> | 🇪🇸 Español</a></p>
 
 # Detección de objetivo y codificación 6-bit
 
 [Volver al inicio](../README.md) | Palabras clave: codificación 6-bit, detección de objetivo, selección manual, viñeteo, UV/IR
 
-**En resumen: objetivo codificado → Auto; objetivo antiguo sin código → selección manual; con un gran angular equivocado fallan viñeteo y color.**
+**En resumen: objetivo codificado → Auto; objetivo antiguo sin código →
+selección manual. Con un gran angular equivocado fallan viñeteo y color.**
 
-## Para qué sirve
+## Contexto: para qué sirve
 
-Los objetivos M actuales llevan seis marcas blanco/negro (código 6-bit) en la bayoneta. El cuerpo los lee para identificar el objetivo, corregir el viñeteo (más visible en gran angular a plena apertura), escribir EXIF y ajustar flashes dedicados. Los objetivos antiguos y de terceros no suelen tener código: hay que decirlo a mano.
+Los objetivos M actuales llevan seis marcas blanco/negro (código 6-bit)
+en la bayoneta. Un sensor en la montura de la cámara lee el patrón y,
+junto con los marcos luminosos que levanta el objetivo, lo identifica.
+El cuerpo usa esa información para tres cosas:
+
+1. **Corregir viñeteo y dominante de color en los bordes**, más
+   visible en gran angular a plena apertura. Ten en cuenta que el
+   cuerpo no sabe qué diafragma has puesto en realidad (en los
+   objetivos M es manual), así que la corrección es una aproximación
+   según el modelo, no una medición.
+2. **Datos EXIF**: la focal queda registrada y se muestra en la
+   pantalla INFO.
+3. **Control de flashes dedicados**, p. ej. el cabezal zoom del SF 58
+   sigue la focal automáticamente.
+
+Los objetivos antiguos (de antes de junio de 2006 aprox.) y la mayoría
+de los de terceros no tienen código: hay que decirlo a mano. Sin código
+no se resienten ni el enfoque ni la exposición; solo pierdes la
+corrección automática y el registro EXIF.
+
+## Qué aspecto tiene el código
+
+Quita el objetivo y mira la cara de la montura: una fila de seis
+pequeños hoyos rellenos de pintura negra o blanca es el código. No
+tiene mucho sentido leerlo tú mismo; basta saber que «fila de marcas
+blanco/negro = codificado». Algunos propietarios pintan códigos a mano
+en objetivos antiguos para engañar al cuerpo, pero la pintura se gasta
+y un patrón erróneo identifica mal el objetivo; la selección manual da
+el mismo resultado y es más segura para quien empieza (experiencia de
+la comunidad).
 
 ## Cómo ajustarlo
 
 1. Pulsa **MENU**: **Lens Detection** es la primera opción.
-2. Con código: **Auto**. Sin código: **Manual** y elige el objetivo de la lista (con números de artículo; muchos lo llevan grabado frente a la escala de profundidad). **Off** desactiva la corrección.
-3. Recuerda cambiarlo al cambiar de objetivo; la selección manual no sigue al objetivo.
+2. Con código: **Auto**.
+3. Sin código: **Manual** y elige el objetivo de la lista. La lista
+   muestra números de artículo; muchos objetivos lo llevan grabado
+   frente a la escala de profundidad de campo, así que ante la duda
+   empareja por número.
+4. **Off** desactiva la corrección por completo.
+5. Recuerda cambiarlo al cambiar de objetivo; la selección manual no
+   sigue al objetivo. Olvidarlo es el error más común.
+
+Dos notas del manual:
+
+- La lista manual solo contiene objetivos que se vendieron sin código.
+  Los lanzados después de junio de 2006 aprox. existen solo con código
+  y no están en la lista: esos ya llevan código, usa Auto.
+- No dejes un objetivo sin código en Auto: una montura cromada puede
+  reflejar señales falsas y el cuerpo puede identificarlo mal. Usa
+  Manual con el modelo correcto, u Off.
+
+Dos excepciones trifocales (manual): el Tri-Elmar-M 16-18-21mm no
+transmite su focal, así que selecciónala a mano si la quieres en el
+EXIF; el Tri-Elmar-M 28-35-50mm tiene acoplamiento mecánico y el
+cuerpo conoce la focal, y el menú muestra solo el número 11 625: las
+otras versiones (11 890, 11 894) quedan cubiertas por el mismo ajuste.
 
 ## Si te equivocas
 
-- Modelo más angular que el real: sobrecorrección, esquinas aclaradas y teñidas.
-- Modelo más cerrado u Off: queda el viñeteo y aparece dominante roja/cian en bordes (ver [borde rojo](../05-diagnostico/borde-rojo.md)).
-- 35 mm o más: efecto menor. 28 mm o menos (sobre todo 21/18 mm): debe ser exacto; en gran angulares de terceros prueba el modelo Leica más parecido (experiencia de la comunidad).
+- Modelo más angular que el real: sobrecorrección, esquinas aclaradas
+  y teñidas.
+- Modelo más cerrado u Off: queda el viñeteo y aparece dominante
+  roja/cian en los bordes (ver
+  [Borde rojo y dominante en gran angular](../05-diagnostico/borde-rojo.md)).
+- La focal del EXIF también queda mal, lo que lía la clasificación
+  posterior.
+
+## Qué focales lo necesitan más
+
+- **28mm o menos (sobre todo 21, 18, 16mm)**: viñeteo y dominante en
+  bordes son más fuertes; el ajuste debe ser exacto o se nota al
+  momento.
+- **35mm**: viñeteo visible a plena apertura; acertar ayuda.
+- **50mm o más**: efecto menor, sobre todo EXIF y flash; aun así,
+  acertar recorta un poco el viñeteo a plena apertura (pruebas de la
+  comunidad).
+
+## Objetivos de terceros
+
+Los objetivos de terceros no están en la lista manual; lo habitual es
+elegir el modelo Leica más parecido en focal y diseño y probar
+(experiencia de la comunidad). Emparejamientos comunes recopilados por
+la comunidad (de la tabla de códigos de La Vida Leica: solo como
+referencia, verifícalos con tus propias fotos de prueba):
+
+- Voigtländer 15mm f/4.5 → 16-18-21mm en el ajuste de 16mm;
+- Zeiss Distagon 18mm f/4 ZM → Super-Elmar-M 18mm f/3.8;
+- Zeiss Biogon 21mm f/2.8 ZM, Voigtländer 21mm f/4 →
+  Elmarit-M 21mm f/2.8 ASPH;
+- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH.
+
+Para verificar: fotografía una pared blanca o un cielo uniforme y mira
+el brillo y el color de las esquinas. Si sobrecorrige o se queda corto,
+prueba el modelo vecino. En objetivos de terceros de 35mm o más, el
+modelo Leica de la misma focal basta.
 
 ## Filtros UV/IR: en la M9 no, en la M8 sí
 
-El débil corte IR de la M8 volvía morados los tejidos negros y exigía filtro UV/IR en el objetivo. El nuevo cristal de la M9 corta mucho más el IR y Leica indica que ya no hacen falta; un filtro de la época M8 en una M9 puede causar dominante y viñeteo (experiencia de la comunidad): no los mezcles.
+El débil corte IR de la M8 volvía morados los tejidos negros y exigía
+filtro UV/IR en el objetivo, y sus correcciones suponen el filtro
+puesto. El nuevo cristal de la M9 corta mucho más el IR y Leica indica
+que ya no hacen falta filtros UV/IR externos; un filtro de la época M8
+en una M9 puede causar dominante y viñeteo (experiencia de la
+comunidad): no los mezcles. Un filtro UV protector normal es otra cosa;
+usarlo o no en la M9 es preferencia personal.
+
+## Notas
+
+- Hazte el hábito: cambiar de objetivo = revisar Lens Detection.
+- Al comprar un objetivo moderno de segunda mano, comprueba que la
+  pintura del código está intacta; si se pela, puede identificar mal.
+- El firmware más nuevo reconoce objetivos más nuevos (ver la tabla de
+  versiones en
+  [Pasos para actualizar el firmware](actualizar-firmware.md)). Si un
+  objetivo nuevo codificado no se reconoce en Auto, sospecha primero de
+  un firmware viejo.
+
+## Errores frecuentes
+
+- «Los objetivos sin código no funcionan» — funcionan bien; selecciona
+  a mano o usa Off. Enfoque y exposición no se ven afectados.
+- «El código dice el diafragma al cuerpo» — no; la corrección de
+  viñeteo es aproximada.
+- «Off da una imagen más original» — con gran angulares, Off deja
+  viñeteo y dominante en bordes que el procesado puede no arreglar del
+  todo. Elegir el modelo correcto suele ser mejor.
+- «Un filtro UV/IR de M8 es más seguro también en la M9» — al
+  contrario; puede introducir dominante y viñeteo.
+
+## Fuentes
+
+- Manual de M9/M9-P, sección de detección de objetivo (Auto/Manual/Off,
+  alcance de la lista manual, notas trifocales):
+  https://www.libble.eu/leica-m9p/online-manual-692091/?page=0128
+- La Vida Leica: Leica Lens Codes (tabla de códigos, emparejamientos de
+  terceros):
+  https://lavidaleica.com/content/leica-lens-codes
+- Ken Rockwell: Leica M9 Lens Compatibility (lista manual, qué hace el
+  código):
+  https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
+- Reseña M9/M9-P de Chuck Hawks (pruebas de viñeteo con selección
+  manual):
+  https://chuckhawks.com/leicaM9_camera.htm

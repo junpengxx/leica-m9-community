@@ -1,27 +1,146 @@
 <p align="center"><a href="../../04-新手指南/镜头识别与6bit编码.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/04-guias/deteccion-objetivo-6bit.md">🇪🇸 Español</a></p>
 
-# Lens detection and 6-bit coding
+# Lens Detection and 6-bit Coding
 
 [Back to home](../README.md) | Keywords: 6-bit coding, lens detection, manual lens selection, vignetting, UV/IR
 
-**In short: coded lens → Auto; uncoded older lens → select it manually; get a wide-angle wrong and vignetting and colour shift are both wrong.**
+**In short: coded lens → Auto; uncoded older lens → select it manually.
+Get a wide-angle wrong and vignetting and colour shift are both wrong.**
 
-## What it does
+## Background: what it does
 
-Current M lenses carry six black/white marks (6-bit coding) on the bayonet. The body reads them to identify the lens, correct vignetting (most visible with wide-angles wide open), write EXIF, and set dedicated flash reflectors. Older and third-party lenses usually have no coding, so you tell the body manually.
+Current M lenses carry six black/white marks (6-bit coding) on the
+bayonet. A sensor in the camera mount reads the pattern and, together
+with the framelines the lens brings up, identifies the lens. The body
+uses this for three things:
+
+1. **Vignetting and edge colour correction**, most visible with
+   wide-angles at large apertures. Note the body does not know the
+   aperture you actually set (M lens apertures are manual), so the
+   correction is an approximation based on the lens model, not a
+   measurement.
+2. **EXIF data**: the focal length is recorded and shown in the INFO
+   display.
+3. **Dedicated flash control**, e.g. the SF 58 zoom head follows the
+   focal length automatically.
+
+Older lenses (from before about June 2006) and most third-party lenses
+have no coding, so you tell the body manually. No coding does not
+affect focusing or shooting — you just lose automatic correction and
+EXIF records.
+
+## What the coding looks like
+
+Take the lens off and look at the mount face: a row of six small pits,
+filled with black or white paint, is the code. There is little point
+reading the code yourself; just knowing "row of black/white marks =
+coded" is enough. Some owners hand-paint codes onto old lenses to fool
+the body, but paint wears and a wrong pattern misidentifies the lens;
+manual selection gives the same result and is safer for beginners
+(community experience).
 
 ## Setting it
 
 1. Press **MENU** — **Lens Detection** is the first item.
-2. Coded lens: **Auto**. Uncoded: **Manual**, then pick the lens from the list (item numbers shown; many lenses have the number engraved opposite the depth-of-field scale). **Off** disables correction.
-3. Remember to change it when you swap lenses; a manual selection does not follow the lens.
+2. Coded lens: **Auto**.
+3. Uncoded: **Manual**, then pick the lens from the list. The list
+   shows item numbers; many lenses have the number engraved opposite
+   the depth-of-field scale, so match by number when unsure.
+4. **Off** disables correction entirely.
+5. Remember to change it when you swap lenses; a manual selection does
+   not follow the lens. Forgetting this is the most common mistake.
+
+Two notes from the manual:
+
+- The manual list only contains lenses that were sold uncoded.
+  Lenses launched after about June 2006 exist only in coded form and
+  are not in the list — those have coding anyway, so use Auto.
+- Do not leave an uncoded lens on Auto: a chrome mount can reflect
+  spurious signals and the body may misidentify the lens. Use Manual
+  with the right model, or Off.
+
+Two tri-focal exceptions (manual): the Tri-Elmar-M 16-18-21mm does
+not transmit its focal length, so select it manually if you want it in
+EXIF; the Tri-Elmar-M 28-35-50mm has mechanical coupling so the body
+knows the focal length, and the menu shows only item number 11 625 —
+the other versions (11 890, 11 894) are covered by the same setting.
 
 ## Getting it wrong
 
-- Wider model than reality: over-correction, brightened and tinted corners.
-- Narrower model or Off: wide-angle vignetting stays, red/cyan edge shift appears (see [red edge](../05-troubleshooting/red-edge.md)).
-- 35 mm and longer: minor effect. 28 mm and wider (especially 21/18 mm): must be right; for third-party wides, try the closest Leica model in focal length and design (community experience).
+- Wider model than reality: over-correction, brightened and tinted
+  corners.
+- Narrower model or Off: wide-angle vignetting stays and red/cyan
+  edge shift appears (see [Red Edge and Wide-Angle Colour Shift](../05-troubleshooting/red-edge.md)).
+- The EXIF focal length is wrong too, which muddles later sorting.
+
+## Which focal lengths need it most
+
+- **28mm and wider (especially 21, 18, 16mm)**: vignetting and edge
+  shift are strongest; the setting must be right or it shows at once.
+- **35mm**: visible vignetting wide open; correct selection helps.
+- **50mm and longer**: minor effect, mostly EXIF and flash; still,
+  correct selection trims a little vignetting wide open (community
+  tests).
+
+## Third-party lenses
+
+Third-party lenses are not in the manual list; the usual approach is
+to pick the Leica model closest in focal length and design and test
+(community experience). Common pairings collected by the community
+(from La Vida Leica's code table — reference only, verify with your
+own test shots):
+
+- Voigtländer 15mm f/4.5 → 16-18-21mm at the 16mm setting;
+- Zeiss Distagon 18mm f/4 ZM → Super-Elmar-M 18mm f/3.8;
+- Zeiss Biogon 21mm f/2.8 ZM, Voigtländer 21mm f/4 →
+  Elmarit-M 21mm f/2.8 ASPH;
+- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH.
+
+To verify: photograph a white wall or even sky and check corner
+brightness and colour. Over- or under-corrected, try the neighbouring
+model. For third-party 35mm and longer, the same-focal-length Leica
+model is close enough.
 
 ## UV/IR filters: not on the M9, required on the M8
 
-The M8's weak IR cut turned black fabrics purple, so a UV/IR filter on the lens was mandatory. The M9's new cover glass cuts IR much more strongly and Leica states external UV/IR filters are no longer needed; an M8-era filter on an M9 can itself cause colour shift and vignetting (community experience) — don't mix them up.
+The M8's weak IR cut turned black fabrics purple, so a UV/IR filter on
+the lens was mandatory and its corrections assume the filter is fitted.
+The M9's new cover glass cuts IR much more strongly and Leica states
+external UV/IR filters are no longer needed; an M8-era filter on an M9
+can itself cause colour shift and vignetting (community experience) —
+don't mix them up. A plain UV protection filter is a different thing;
+whether to use one on the M9 is personal preference.
+
+## Notes
+
+- Make "swap lens = check Lens Detection" a habit.
+- When buying a used modern lens, check the coding paint is intact;
+  flaking paint can cause misidentification.
+- Newer firmware recognises newer lenses (see the version table in
+  [Firmware Update Steps](firmware-update.md)). If a new coded lens is
+  not recognised on Auto, suspect old firmware first.
+
+## Common misconceptions
+
+- "Uncoded lenses don't work" — they work fine; select manually or use
+  Off. Focusing and exposure are unaffected.
+- "Coding tells the body the aperture" — it does not; vignetting
+  correction is approximate.
+- "Off gives a more original image" — with wide-angles, Off leaves
+  vignetting and edge shift that post-processing may not fully fix.
+  Selecting the right model is usually better.
+- "An M8 UV/IR filter is safer on the M9 too" — the opposite; it can
+  introduce colour shift and vignetting.
+
+## Sources
+
+- M9/M9-P manual, lens detection section (Auto/Manual/Off, manual list
+  scope, tri-focal notes):
+  https://www.libble.eu/leica-m9p/online-manual-692091/?page=0128
+- La Vida Leica: Leica Lens Codes (code table, third-party pairings):
+  https://lavidaleica.com/content/leica-lens-codes
+- Ken Rockwell: Leica M9 Lens Compatibility (manual list, what coding
+  does):
+  https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
+- Chuck Hawks M9/M9-P review (vignetting tests with manual selection):
+  https://chuckhawks.com/leicaM9_camera.htm

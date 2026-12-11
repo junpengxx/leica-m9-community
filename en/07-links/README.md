@@ -4,32 +4,95 @@
 
 [Back to home](../README.md) | Keywords: manual, official downloads, forum, repair, Leica Wiki
 
-## Official
+This page only lists external resources, one sentence each on what it is
+and what it is good for. This repository's own guides (firmware table,
+used-buying checks, corrosion check, etc.) start from the home page and
+are not repeated here. External pages change; for repair policy, prices
+and stock, the provider's latest answer is what counts.
 
-- [Leica downloads area (M9 & M9-P firmware/manuals)](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4)
-  (checked 2026-12-11: 1.202 / 1.210 / 1.216 firmware still downloadable)
+## Leica official: manuals, firmware, repair and customer care
+
+- [Leica downloads area (M9 & M9-P firmware/manuals)](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4):
+  the official download entry point — look here first for firmware files
+  and manuals (checked 2026-12-11: 1.202 / 1.210 / 1.216 firmware still
+  downloadable). This repository's version table is in
+  [01-firmware](../01-firmware/README.md).
 - 1.216 official release notes (English PDF):
   https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf
+  — what the latest firmware changed, per Leica itself.
 - Official firmware update instructions (Chinese PDF):
   https://leica-camera.com/sites/default/files/Instruction%20Firmware%20Update%20M8_M9_MM%20_ME_Chi.pdf
+  — Leica's own update procedure; a simplified walkthrough is in
+  [firmware update steps](../04-guides/firmware-update.md).
+- [Leica official repair and maintenance page](https://leica-camera.com/en-DK/repair-maintenance):
+  how to send a camera in, and how to contact Leica; the page states the
+  M9-generation CCD is discontinued, defective sensors can no longer be
+  replaced, a trade-in offer applies instead, and other repairs are
+  still accepted for now (read 2026-12-11; current policy is whatever
+  Leica confirms today).
+- [Leica official contact page](https://leica-camera.com/en-int/contact?page=1):
+  find local customer care, repair and store contacts by country; start
+  here to ask about the corrosion trade-in policy.
+- [Leica official dealer locator](https://leica-camera.com/en-int/dealer-locator):
+  find authorised dealers near you, for accessories, spare parts and
+  forwarding a camera for repair.
 
-## Community resources
+## Community knowledge: wiki, forum and long-running coverage
 
-- [Leica Wiki: M9 entry](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/M9)
-  (specifications, firmware history, serial numbers, etc.; in English)
-- The M9 / M-E section of the L-Camera-Forum: most discussion of used-buying
-  checks, corrosion and the hidden menu is there.
+- [Leica Wiki: M9 entry](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/M9):
+  the community-maintained English wiki; check specifications, production
+  years, firmware history and serial-number ranges here first.
+- [L-Camera-Forum M9 / M-E section](https://www.l-camera-forum.com/forum/73-leica-m9-m-e/):
+  one of the largest Leica user forums; most discussion of used-buying
+  checks, corrosion and the hidden menu is there. Posts are user
+  experience, not official conclusions — check dates and later replies
+  before following them.
+- [Red Dot Forum: corrosion trade-in policy update](https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/):
+  long-running English coverage of the M9 corrosion policy, good for the
+  policy's history and the self-check method; prices and options in the
+  article are as of its date — confirm with Leica customer care whether
+  they still apply.
+- [Ken Rockwell's M9 user's guide](https://KENROCKWELL.COM/leica/m9/users-guide/index.htm):
+  a personal English hands-on guide with detailed menu and exposure
+  habits; it is one person's experience — where it conflicts with the
+  manual, the manual wins.
 
-## Repairs
+## Serial-number lookup
 
-- Ask Leica customer service first: the current trade-in policy for
-  corroded bodies, and whether other repairs are still accepted.
+Sites for dating body and lens numbers are collected on this repository's
+[serial-number lookup](../04-guides/serial-number-lookup.md) page and are
+not repeated here. One reminder: a serial number only dates a production
+batch; it cannot prove authenticity or that a camera was never repaired.
+
+## Repairs and accessories: who to ask, what to ask
+
+- Ask Leica customer care first: the current trade-in policy for corroded
+  bodies, and whether other repairs are still accepted — entry points are
+  in the "Leica official" section above. For faults other than the sensor,
+  the official page says repairs are still possible for now.
 - Independent repairers (cover-glass replacement, rangefinder calibration,
-  CLA) exist in most countries. Before sending a camera in, ask clearly:
-  what parts are replaced, whether calibration is included, how long the
-  warranty is, and whether the total price includes tax and shipping.
-- This page does not recommend specific shops for now; first-hand experience
-  is welcome as a contribution (note city, job, price and date).
+  CLA) exist in most countries. This page does not recommend specific
+  shops; it only lists two long-standing repairer directories to check
+  yourself:
+  - [MrLeica's Leica repair centres directory](https://mrleica.com/leica-repair-centres/):
+    repairers and shops organised by country/region; good for finding
+    candidates near you first.
+  - [Johnny Martyr's 2023 Leica repair tech list](https://johnnymartyr.wordpress.com/2023/01/08/the-2023-leica-repair-tech-list/):
+    a personally compiled, US-focused list written in 2023; confirm the
+    person still takes work before sending anything.
+- Before sending a camera in, ask clearly: what parts are replaced,
+  whether rangefinder recalibration is included, how long the warranty
+  is, whether the total price includes tax and shipping, and how long it
+  will take. A directory listing is a lead, not this repository's
+  endorsement.
+- For accessories, get the model number right before looking for a seller:
+  battery BP-SCL1 (14464), charger 14470 — see
+  [battery and charger](../04-guides/battery-charger.md). Genuine
+  accessories and spare parts can be sourced through the official dealer
+  locator above.
+- First-hand repair experience is welcome as a contribution (note city,
+  job, price and date); see [contributing](../CONTRIBUTING.md).
 
-> Copyrighted files such as manuals are not hosted in this repository; only
-> official links are given.
+> Copyrighted files such as manuals are not hosted in this repository;
+> only official links are given. External links on this page were checked
+> one by one on 2026-12-11; if one stops working, please open an issue.
