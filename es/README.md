@@ -48,40 +48,23 @@ uso y comprobaciones de diagnóstico.
 
 ## Guías y comprobaciones
 
-### Compra y revisión
-
-| Nombre | Tipo | Autor |
+| Nombre | Categoría | Tipo |
 |---|---|---|
-| [Lista de comprobación de segunda mano](04-guias/comprar-de-segunda-mano.md) | [guía M9] | Mantenedores del archivo |
-| [M9 / M9-P / M-E: cuál elegir](04-guias/m9-m9p-me.md) | [guía M9] | Mantenedores del archivo |
-| [Consulta de número de serie (cuerpo y objetivo)](04-guias/numero-de-serie.md) | [guía M9] | Mantenedores del archivo |
-
-### Uso
-
-| Nombre | Tipo | Autor |
-|---|---|---|
-| [Pasos para actualizar el firmware](04-guias/actualizar-firmware.md) | [guía M9] | Mantenedores del archivo |
-| [Elegir tarjeta SD](04-guias/tarjetas-sd.md) | [guía M9] | Mantenedores del archivo |
-| [Batería y cargador](04-guias/bateria-cargador.md) | [guía M9] | Mantenedores del archivo |
-| [Detección de objetivo y codificación 6-bit](04-guias/deteccion-objetivo-6bit.md) | [guía M9] | Mantenedores del archivo |
-| [Limpieza del sensor](04-guias/limpieza-sensor.md) | [guía M9] | Mantenedores del archivo |
-
-### Diagnóstico
-
-| Nombre | Tipo | Autor |
-|---|---|---|
-| [Comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md) | [comprobación M9] | Mantenedores del archivo |
-| [Consultar el contador de disparos](05-diagnostico/contador-disparos.md) | [comprobación M9] | Mantenedores del archivo |
-| [Comprobación del parche telemétrico](05-diagnostico/comprobar-telemetro.md) | [comprobación M9] | Mantenedores del archivo |
-| [Borde rojo y dominante en gran angular](05-diagnostico/borde-rojo.md) | [comprobación M9] | Mantenedores del archivo |
-| [Errores comunes: primeras comprobaciones](05-diagnostico/errores-comunes.md) | [comprobación M9] | Mantenedores del archivo |
-
-### Enlaces y preguntas
-
-| Nombre | Tipo | Autor |
-|---|---|---|
-| [Enlaces (manuales / foros / reparaciones)](07-enlaces/README.md) | [Enlaces] | Mantenedores del archivo |
-| [Preguntas frecuentes](08-preguntas-frecuentes.md) | [FAQ] | Mantenedores del archivo |
+| [Lista de comprobación de segunda mano](04-guias/comprar-de-segunda-mano.md) | Compra y revisión | [guía M9] |
+| [M9 / M9-P / M-E: cuál elegir](04-guias/m9-m9p-me.md) | Compra y revisión | [guía M9] |
+| [Consulta de número de serie (cuerpo y objetivo)](04-guias/numero-de-serie.md) | Compra y revisión | [guía M9] |
+| [Pasos para actualizar el firmware](04-guias/actualizar-firmware.md) | Uso | [guía M9] |
+| [Elegir tarjeta SD](04-guias/tarjetas-sd.md) | Uso | [guía M9] |
+| [Batería y cargador](04-guias/bateria-cargador.md) | Uso | [guía M9] |
+| [Detección de objetivo y codificación 6-bit](04-guias/deteccion-objetivo-6bit.md) | Uso | [guía M9] |
+| [Limpieza del sensor](04-guias/limpieza-sensor.md) | Uso | [guía M9] |
+| [Comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md) | Diagnóstico | [comprobación M9] |
+| [Consultar el contador de disparos](05-diagnostico/contador-disparos.md) | Diagnóstico | [comprobación M9] |
+| [Comprobación del parche telemétrico](05-diagnostico/comprobar-telemetro.md) | Diagnóstico | [comprobación M9] |
+| [Borde rojo y dominante en gran angular](05-diagnostico/borde-rojo.md) | Diagnóstico | [comprobación M9] |
+| [Errores comunes: primeras comprobaciones](05-diagnostico/errores-comunes.md) | Diagnóstico | [comprobación M9] |
+| [Enlaces (manuales / foros / reparaciones)](07-enlaces/README.md) | Enlaces y preguntas | [Enlaces] |
+| [Preguntas frecuentes](08-preguntas-frecuentes.md) | Enlaces y preguntas | [FAQ] |
 
 ## Firmware
 

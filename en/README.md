@@ -47,40 +47,23 @@ guides, and troubleshooting checks.
 
 ## Guides & Checks
 
-### Buying & Checking
-
-| Name | Type | Author |
+| Name | Category | Type |
 |---|---|---|
-| [Used-buying checklist](04-guides/used-buying-checklist.md) | [M9 guide] | Archive maintainers |
-| [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) | [M9 guide] | Archive maintainers |
-| [Body and lens serial number lookup](04-guides/serial-number-lookup.md) | [M9 guide] | Archive maintainers |
-
-### Using Your M9
-
-| Name | Type | Author |
-|---|---|---|
-| [Firmware update steps](04-guides/firmware-update.md) | [M9 guide] | Archive maintainers |
-| [Choosing an SD card](04-guides/sd-cards.md) | [M9 guide] | Archive maintainers |
-| [Battery and charger](04-guides/battery-charger.md) | [M9 guide] | Archive maintainers |
-| [Lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) | [M9 guide] | Archive maintainers |
-| [Sensor cleaning](04-guides/sensor-cleaning.md) | [M9 guide] | Archive maintainers |
-
-### Troubleshooting
-
-| Name | Type | Author |
-|---|---|---|
-| [CCD cover-glass corrosion check](05-troubleshooting/ccd-corrosion.md) | [M9 check] | Archive maintainers |
-| [Checking the shutter count](05-troubleshooting/shutter-count.md) | [M9 check] | Archive maintainers |
-| [Rangefinder patch check](05-troubleshooting/rangefinder-check.md) | [M9 check] | Archive maintainers |
-| [Red edge and wide-angle colour shift](05-troubleshooting/red-edge.md) | [M9 check] | Archive maintainers |
-| [Common errors: first checks](05-troubleshooting/common-errors.md) | [M9 check] | Archive maintainers |
-
-### Links & FAQ
-
-| Name | Type | Author |
-|---|---|---|
-| [Links (manuals / forums / repairs)](07-links/README.md) | [Links] | Archive maintainers |
-| [FAQ](08-faq.md) | [FAQ] | Archive maintainers |
+| [Used-buying checklist](04-guides/used-buying-checklist.md) | Buying & Checking | [M9 guide] |
+| [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) | Buying & Checking | [M9 guide] |
+| [Body and lens serial number lookup](04-guides/serial-number-lookup.md) | Buying & Checking | [M9 guide] |
+| [Firmware update steps](04-guides/firmware-update.md) | Using Your M9 | [M9 guide] |
+| [Choosing an SD card](04-guides/sd-cards.md) | Using Your M9 | [M9 guide] |
+| [Battery and charger](04-guides/battery-charger.md) | Using Your M9 | [M9 guide] |
+| [Lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) | Using Your M9 | [M9 guide] |
+| [Sensor cleaning](04-guides/sensor-cleaning.md) | Using Your M9 | [M9 guide] |
+| [CCD cover-glass corrosion check](05-troubleshooting/ccd-corrosion.md) | Troubleshooting | [M9 check] |
+| [Checking the shutter count](05-troubleshooting/shutter-count.md) | Troubleshooting | [M9 check] |
+| [Rangefinder patch check](05-troubleshooting/rangefinder-check.md) | Troubleshooting | [M9 check] |
+| [Red edge and wide-angle colour shift](05-troubleshooting/red-edge.md) | Troubleshooting | [M9 check] |
+| [Common errors: first checks](05-troubleshooting/common-errors.md) | Troubleshooting | [M9 check] |
+| [Links (manuals / forums / repairs)](07-links/README.md) | Links & FAQ | [Links] |
+| [FAQ](08-faq.md) | Links & FAQ | [FAQ] |
 
 ## Firmware
 
