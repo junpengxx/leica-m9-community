@@ -92,6 +92,7 @@ guides, and troubleshooting checks.
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
 | [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
 | [m8raw2dng](06-research/m8raw2dng.md) | [M8 tool] | M8 diagnostic RAW to DNG, early implementation | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
@@ -114,7 +115,7 @@ guides, and troubleshooting checks.
 
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
-- **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes
+- **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes: [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) / [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md)
 - **[04-guides](04-guides/README.md)**: [firmware update steps](04-guides/firmware-update.md) / [choosing an SD card](04-guides/sd-cards.md) / [battery and charger](04-guides/battery-charger.md) / [used-buying checklist](04-guides/used-buying-checklist.md) / [M9 vs M9-P vs M-E](04-guides/m9-m9p-me.md) / [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md) / [sensor cleaning](04-guides/sensor-cleaning.md) / [serial number lookup](04-guides/serial-number-lookup.md) / [M8 or M9](04-guides/m8-vs-m9.md) / [exposure and metering](04-guides/exposure-metering.md) / [lens adapters and third-party lenses](04-guides/lens-adapters-third-party.md) / [storage and humidity](04-guides/storage-humidity.md) / [repair channels](04-guides/repair-service.md)
 - **[05-troubleshooting](05-troubleshooting/README.md)**: [CCD corrosion check](05-troubleshooting/ccd-corrosion.md) / [shutter count](05-troubleshooting/shutter-count.md) / [rangefinder check](05-troubleshooting/rangefinder-check.md) / [red edge](05-troubleshooting/red-edge.md) / [common errors](05-troubleshooting/common-errors.md)
 - **[06-research](06-research/README.md)**: M9 research projects (firmware reverse engineering, colour research, etc.): [leica-m9-firmware](06-research/leica-m9-firmware.md) / [leica-bedrock](06-research/leica-bedrock.md) / [leica-m9-research-public](06-research/leica-m9-research-public.md) / [LeicaHacks](06-research/leicahacks.md) / [AnyCam / OffLineM9](06-research/anycam-offlinem9.md) / [leica-m9-style-lut](06-research/leica-m9-style-lut.md) / [leica-m-darkroom](06-research/leica-m-darkroom.md) / [m9-simulation](06-research/m9-simulation.md) / [LeicaM8-mod](06-research/leicam8-mod.md) / [leica-m8-firmware](06-research/leica-m8-firmware.md) / [m8-firmware-refresh](06-research/m8-firmware-refresh.md) / [m8raw2dng2](06-research/m8raw2dng2.md) / [m8raw2dng](06-research/m8raw2dng.md)
@@ -129,6 +130,7 @@ Works and authors listed in this archive:
 
 - Film-look firmware Leica-M-FilmLab: @shanleiguang
 - M9 hot-pixel / bad-line repair tool: Dabuliuxiansen (Xiaohongshu)
+- FixBadPixels post-processing repair: Eric Chan
 - Firmware reverse-engineering research: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - M9 colour research: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
 - M8 sibling model: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive

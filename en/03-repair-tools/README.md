@@ -25,8 +25,8 @@ more like dead pixels / bad lines.
 
 | Tool | Author | Type | Systems | Download | Status |
 |---|---|---|---|---|---|
-| [M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md) | Dabuliuxiansen | In-camera masking (writes the defect table, high risk) | Runs locally in a browser on Win/macOS/Linux | Original release: Xiaohongshu link on the tool page; ZIP will be provided in this repo's Releases once redistribution permission is confirmed | Introduction listed, awaiting author's permission |
-| Dead-pixel repair | To add | To verify | To verify | To add | To be listed |
+| [M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md) | Dabuliuxiansen | In-camera masking (writes the defect table, high risk) | Runs locally in a browser on Win/macOS/Linux | Original release: Xiaohongshu link on the tool page; author has agreed to redistribution, ZIP provided in this repo's Releases | Listed |
+| [FixBadPixels post-processing repair](fixbadpixels.md) | Eric Chan | Post-processing repair (fixes already-shot DNG files, low risk) | Mac only (Intel 64-bit, tested in the old-system era; modern macOS to be verified) | Author's original links: [PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | Listed |
 
 ## Listing principles (copyright)
 

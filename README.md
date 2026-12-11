@@ -91,6 +91,7 @@
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
 | [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
 | [m8raw2dng](06-研究工具/m8raw2dng.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
@@ -113,7 +114,7 @@
 
 - **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
 - **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
-- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明
+- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：[M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) / [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md)
 - **[04-新手指南](04-新手指南/README.md)**：[固件升级步骤](04-新手指南/固件升级步骤.md) / [SD 卡怎么选](04-新手指南/SD卡怎么选.md) / [电池与充电器](04-新手指南/电池与充电器.md) / [二手验机清单](04-新手指南/二手验机清单.md) / [M9 / M9-P / M-E 怎么选](04-新手指南/M9-M9P-ME怎么选.md) / [镜头识别与 6-bit 编码](04-新手指南/镜头识别与6bit编码.md) / [传感器清洁](04-新手指南/传感器清洁.md) / [机身与镜头编号查询](04-新手指南/编号查询.md) / [M8 与 M9 怎么选](04-新手指南/M8与M9怎么选.md) / [曝光与测光](04-新手指南/曝光与测光.md) / [镜头转接与副厂镜头](04-新手指南/镜头转接与副厂镜头.md) / [长期存放与防潮](04-新手指南/长期存放与防潮.md) / [维修渠道与送修流程](04-新手指南/维修渠道与送修流程.md)
 - **[05-故障自查](05-故障自查/README.md)**：[CCD 脱膜自查](05-故障自查/CCD脱膜自查.md) / [快门数怎么看](05-故障自查/快门数怎么看.md) / [黄斑对焦自查](05-故障自查/黄斑对焦自查.md) / [红移与广角偏色](05-故障自查/红移与广角偏色.md) / [常见报错自查](05-故障自查/常见报错自查.md)
 - **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）：[leica-m9-firmware](06-研究工具/leica-m9-firmware.md) / [leica-bedrock](06-研究工具/leica-bedrock.md) / [leica-m9-research-public](06-研究工具/leica-m9-research-public.md) / [LeicaHacks](06-研究工具/leicahacks.md) / [AnyCam / OffLineM9](06-研究工具/anycam-offlinem9.md) / [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) / [leica-m-darkroom](06-研究工具/leica-m-darkroom.md) / [m9-simulation](06-研究工具/m9-simulation.md) / [LeicaM8-mod](06-研究工具/leicam8-mod.md) / [leica-m8-firmware](06-研究工具/leica-m8-firmware.md) / [m8-firmware-refresh](06-研究工具/m8-firmware-refresh.md) / [m8raw2dng2](06-研究工具/m8raw2dng2.md) / [m8raw2dng](06-研究工具/m8raw2dng.md)
@@ -128,6 +129,7 @@
 
 - 胶片风格固件 Leica-M-FilmLab：@shanleiguang
 - M9 亮点坏线简单修复工具：达不溜先森（小红书）
+- FixBadPixels 后期坏点修复：Eric Chan
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art、@DujDDx
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
 - M8 姊妹机型：@lukebaze、@gasdevmco、@WarsawYing、@botrx555、@BlackCursive
