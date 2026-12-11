@@ -1,3 +1,5 @@
+中文 | [English](../en/05-troubleshooting/README.md) | [Español](../es/05-diagnostico/README.md)
+
 # 05 · 故障自查
 
 [返回首页](../README.md) ｜ 关键词：脱膜、腐蚀、快门数、黄斑、跑焦、二手检查

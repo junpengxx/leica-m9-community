@@ -1,3 +1,5 @@
+中文 | [English](../en/07-links/README.md) | [Español](../es/07-enlaces/README.md)
+
 # 07 · 资料链接
 
 [返回首页](../README.md) ｜ 关键词：说明书、官网下载、论坛、维修、Leica Wiki

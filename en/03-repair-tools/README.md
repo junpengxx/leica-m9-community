@@ -1,3 +1,5 @@
+[中文](../../03-修复工具/README.md) | English | [Español](../../es/03-herramientas-reparacion/README.md)
+
 # 03 · Repair Tools (hot pixels / dead pixels / bad lines)
 
 [Back to home](../README.md) | Keywords: hot pixel repair, dead pixel, bad line, red dot, vertical line, masking

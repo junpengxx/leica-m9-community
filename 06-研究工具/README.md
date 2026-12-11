@@ -1,3 +1,5 @@
+中文 | [English](../en/06-research/README.md) | [Español](../es/06-investigacion/README.md)
+
 # 06 · 研究项目收录
 
 [返回首页](../README.md) ｜ 关键词：研究、逆向、固件结构、色彩科学、LUT、DCP、开源项目

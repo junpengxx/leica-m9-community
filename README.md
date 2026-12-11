@@ -1,4 +1,4 @@
-中文 | [English](en/README.md)
+中文 | [English](en/README.md) | [Español](es/README.md)
 
 # 徕卡 M9 中文社区存档
 
@@ -59,6 +59,6 @@
 感谢以上作者的公开工作，各项目请去原仓库点 Star 支持。
 发现错误、想补充实测经验、你是工具/固件作者想认领或下架：
 看 [CONTRIBUTING.md](CONTRIBUTING.md)。
-本仓中英文双版同步维护，改一处改两处；英文版在 [en/](en/README.md)。
+本仓中文 / English / Español 三语同步维护，改一处改三处；英文版在 [en/](en/README.md)，西班牙语版在 [es/](es/README.md)。
 
 关键词：徕卡 M9、M9-P、M-E、固件、1.216、胶片滤镜、亮点修复、坏点、坏线、CCD 脱膜、快门数、SD 卡、电池

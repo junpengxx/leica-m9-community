@@ -1,3 +1,5 @@
+[中文](../../04-新手指南/README.md) | English | [Español](../../es/04-guias/README.md)
+
 # 04 · User Guides
 
 [Back to home](../README.md) | Keywords: beginner, getting started, update, SD card, battery

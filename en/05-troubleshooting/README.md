@@ -1,3 +1,5 @@
+[中文](../../05-故障自查/README.md) | English | [Español](../../es/05-diagnostico/README.md)
+
 # 05 · Troubleshooting Checks
 
 [Back to home](../README.md) | Keywords: corrosion, delamination, shutter count, rangefinder patch, focus error, buying used

@@ -1,0 +1,101 @@
+[中文](../../03-修复工具/M9亮点坏线简单修复工具.md) | [English](../../en/03-repair-tools/M9-hot-pixel-repair.md) | Español
+
+# Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9
+
+[Volver a la lista de herramientas de reparación](README.md) | [Volver al inicio](../README.md)
+Palabras clave: reparación de píxeles calientes, línea defectuosa, tabla de defectos, fotograma oscuro, eeprom, enmascarado en cámara
+
+En una línea: fotografía DNG de fotograma oscuro (dark frame), la
+herramienta localiza píxeles calientes y líneas verticales en el navegador
+de tu propio ordenador, y genera un paquete que escribe los resultados en
+la tabla de defectos de tu propia cámara. **Es una herramienta de
+enmascarado en cámara, no de retoque fotográfico.**
+
+| Dato | Detalles |
+|---|---|
+| Autor | Dabuliuxiansen (Xiaohongshu) |
+| Publicación original | Publicación de Xiaohongshu «徕卡M9系列亮点坏线简易清除工具» (herramienta sencilla de eliminación de píxeles calientes / líneas defectuosas de la Leica M9) https://xhslink.com/o/JjZ9Ot4ayn ; Baidu Netdisk del autor https://pan.baidu.com/s/1NnBfCab1aNPdpNU_7U6c3A?pwd=iu6r (código de extracción iu6r) |
+| Copyright y permiso | El copyright pertenece al autor original; permiso de redistribución para este archivo: a la espera de la confirmación del autor. Hasta que se confirme, esta página es solo una presentación: descarga por los canales de la publicación original |
+| Tipo | Enmascarado en cámara (escribe la tabla de defectos EEPROM de la cámara) |
+| Cómo se ejecuta | HTML de un solo archivo; doble clic para abrirlo en un navegador en Windows / macOS / Linux; se ejecuta totalmente en local |
+| Archivos | LeicaM9HotPixelRepair.html (92.060 bytes); archivo comprimido LeicaM9HotPixelRepair.zip (31.481 bytes, contiene el mismo HTML) |
+| SHA-256 (medido por el mantenedor el 2026-12-11) | HTML: 79d5fc3c47912993b8c3bd08e11177e2a586b29eb3cb34e16ab938ee393a75d8 ; ZIP: 7c7b51c5c6c1be4203f227b0b51e2bc85fb51591d490e5a3092c2ed9cb182d8e |
+| Nivel de riesgo | **Alto**: sobrescribe toda la EEPROM. Debes hacer antes copia de seguridad del eeprom.bin de referencia de tu propia cámara y trabajar con la batería llena; método de vuelta atrás más abajo |
+
+> Comprobación del mantenedor (2026-12-11): este HTML no tiene referencias
+> a recursos externos ni código de peticiones de red, en consonancia con lo
+> que afirma el autor de que no sube datos y se ejecuta en local. Procesar
+> cuatro DNG de unos 36 MB cada uno necesita aproximadamente 1 GB de
+> memoria en el pico: hazlo en un ordenador.
+
+## El principio en una línea
+
+El firmware de la M9 tiene un canal de depuración: pon `M9DbgCmd.ini` en la
+raíz de la tarjeta SD y la cámara ejecuta sus comandos línea a línea al
+encenderse. La herramienta lo usa para exportar/escribir la tabla de
+defectos (eeprom.bin, 262.144 bytes); los píxeles calientes se añaden al
+segmento A, las líneas verticales se escriben en el segmento D (cada una
+con 4 sobrescrituras), y los registros de fábrica se conservan.
+
+## Pasos de uso (resumen de las instrucciones dentro de la herramienta del autor)
+
+Preparación: tapa del objetivo bien puesta, DNG sin comprimir, abertura
+F11, ISO 800, cámara bien firme; fotografía fotogramas oscuros de
+**2 × 1 segundo + 2 × 8 segundos**, en orden (primero los de 1 segundo,
+después los de 8 segundos, mientras el sensor aún está frío). Si el cuerpo
+ya está caliente, fotografía dos fotogramas extra de 8 segundos.
+
+1. **Exporta la referencia de tu propia cámara**: descarga `M9DbgCmd.ini`
+   desde la herramienta, ponlo en la raíz de la tarjeta SD, inserta la
+   tarjeta y enciende; cuando el zumbador toque «Popcorn» el comando se
+   habrá ejecutado: espera a que termine la melodía (unos 8 segundos),
+   luego 2 segundos más, apaga y retira la tarjeta. El `eeprom.bin`
+   adicional que ahora hay en la tarjeta es la referencia; **cópialo a tu
+   ordenador inmediatamente: es tu única base para volver atrás.** La tabla
+   de defectos de cada cámara es única; nunca uses el bin de otra persona
+   como base.
+2. **Importa la referencia y los DNG de fotograma oscuro**: en la página de
+   la herramienta, importa por turnos el eeprom.bin y los cuatro fotogramas
+   oscuros (DNG sin comprimir de la M9, 5216×3472, unos 36 MB cada uno).
+3. **Detecta**: haz clic en «开始检测» (Iniciar detección); el
+   desplazamiento y la sensibilidad a líneas verticales normalmente no
+   necesitan cambios.
+4. **Genera el paquete de escritura**: puedes renderizar primero una vista
+   previa simulada para ver qué queda tras la escritura; después de
+   generarlo, descarga los dos archivos a la raíz de la tarjeta y enciende
+   con la batería llena para realizar la escritura. La escritura sobrescribe
+   toda la tabla; perder la alimentación a mitad deja un estado a medio
+   escribir.
+5. **Segunda escritura**: usa como referencia el eeprom.bin del paquete que
+   escribiste por última vez en la cámara; no uses uno recién leído de la
+   cámara (la tabla leída ya está vacía con el CRC a cero, y perderías lo
+   que ya habías reparado).
+
+## Vuelta atrás
+
+Renombra la referencia archivada en el paso 1 a `eeprom.bin`, ponla en la
+raíz de la tarjeta, mantén el ini como `ep l 0 0`, y enciende para
+restaurar.
+
+## Precauciones conocidas
+
+- El ruido de corriente oscura en una cámara caliente ahoga los píxeles
+  calientes débiles; fotografía los fotogramas oscuros con la cámara fría.
+- Una sola pasada de interpolación elimina solo alrededor del 80 %; la
+  herramienta añade registros extra para los puntos que siguen detectándose
+  (hasta 4 veces).
+- El autor advierte de que es una versión de prueba: la captura de píxeles
+  calientes en la MM monocroma puede marcar puntos incorrectamente por falta
+  de muestras; los usuarios de la MM deben tener cuidado.
+- Los pasos de esta página son un resumen; lee las instrucciones completas
+  dentro de la página de la herramienta antes de operar.
+
+## Declaración de copyright
+
+Esta herramienta es obra de su autor, Dabuliuxiansen, y el copyright
+pertenece al autor; en la publicación original el autor afirma que es una
+herramienta gratuita, basada en información pública de GitHub y construida
+con ayuda de herramientas de IA, y no se encontró ninguna licencia de código
+abierto explícita. Esta página es una presentación comunitaria; los enlaces
+a la publicación original están en la tabla de arriba. Autores que quieran
+reclamar, actualizar o retirar su obra, contactad con el mantenedor.

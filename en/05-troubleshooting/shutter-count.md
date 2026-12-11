@@ -1,3 +1,5 @@
+[中文](../../05-故障自查/快门数怎么看.md) | English | [Español](../../es/05-diagnostico/contador-disparos.md)
+
 # How to Check the Shutter Count
 
 [Back to home](../README.md) | Keywords: shutter count, hidden menu, service menu, NumExposures, CCD ID

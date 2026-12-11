@@ -1,0 +1,9 @@
+[中文](../../05-故障自查/README.md) | [English](../../en/05-troubleshooting/README.md) | Español
+
+# 05 · Comprobaciones de diagnóstico
+
+[Volver al inicio](../README.md) | Palabras clave: corrosión, deslaminación, contador de disparos, parche telemétrico, error de enfoque, compra de segunda mano
+
+- [Comprobación de corrosión del CCD](corrosion-ccd.md): una foto del cielo da un primer juicio
+- [Contador de disparos](contador-disparos.md): NumExposures en el menú oculto
+- [Comprobación del telémetro](comprobar-telemetro.md): primero juzga si es preciso, luego decide entre reparación o ajuste propio

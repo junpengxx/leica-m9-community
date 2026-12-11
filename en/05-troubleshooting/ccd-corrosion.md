@@ -1,3 +1,5 @@
+[中文](../../05-故障自查/CCD脱膜自查.md) | English | [Español](../../es/05-diagnostico/corrosion-ccd.md)
+
 # CCD Corrosion Check
 
 [Back to home](../README.md) | Keywords: delamination, sensor corrosion, white spots, CCD ID, used M9

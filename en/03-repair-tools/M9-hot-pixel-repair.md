@@ -1,3 +1,5 @@
+[中文](../../03-修复工具/M9亮点坏线简单修复工具.md) | English | [Español](../../es/03-herramientas-reparacion/M9-reparacion-pixeles.md)
+
 # M9 Hot-Pixel / Bad-Line Repair Tool
 
 [Back to repair tools list](README.md) | [Back to home](../README.md)

@@ -1,3 +1,5 @@
+[中文](../../01-固件下载/README.md) | English | [Español](../../es/01-firmware/README.md)
+
 # 01 · Firmware Downloads
 
 [Back to home](../README.md) | Keywords: firmware download, 1.216, 1.210, 1.202, update, upd

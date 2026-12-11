@@ -1,3 +1,5 @@
+[中文](../../03-修复工具/模板-修复工具页.md) | English | [Español](../../es/03-herramientas-reparacion/plantilla-herramienta.md)
+
 # (Tool name)
 
 [Back to repair tools list](README.md) | [Back to home](../README.md)

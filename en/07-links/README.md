@@ -1,3 +1,5 @@
+[中文](../../07-资料链接/README.md) | English | [Español](../../es/07-enlaces/README.md)
+
 # 07 · Links and Resources
 
 [Back to home](../README.md) | Keywords: manual, official downloads, forum, repair, Leica Wiki

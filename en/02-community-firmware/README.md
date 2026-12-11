@@ -1,3 +1,5 @@
+[中文](../../02-社区固件/README.md) | English | [Español](../../es/02-firmware-comunitario/README.md)
+
 # 02 · Community Firmware (film-look and other modified firmware)
 
 [Back to home](../README.md) | Keywords: modified firmware, film simulation, film looks, straight-out-of-camera colour, flashing, rollback

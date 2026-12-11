@@ -1,3 +1,5 @@
+中文 | [English](../en/02-community-firmware/README.md) | [Español](../es/02-firmware-comunitario/README.md)
+
 # 02 · 社区固件（胶片滤镜等改版固件）
 
 [返回首页](../README.md) ｜ 关键词：改版固件、胶片滤镜、胶片模拟、直出色彩、刷机、回滚

@@ -1,3 +1,5 @@
+[中文](../../04-新手指南/SD卡怎么选.md) | English | [Español](../../es/04-guias/tarjetas-sd.md)
+
 # Choosing an SD Card
 
 [Back to home](../README.md) | Keywords: SD card, SDHC, SDXC, 32GB, SanDisk, photos won't save

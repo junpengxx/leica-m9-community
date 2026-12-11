@@ -1,3 +1,5 @@
+中文 | [English](../en/03-repair-tools/README.md) | [Español](../es/03-herramientas-reparacion/README.md)
+
 # 03 · 修复工具（亮点 / 坏点 / 坏线）
 
 [返回首页](../README.md) ｜ 关键词：亮点修复、坏点、坏线、热像素、红点、竖线、屏蔽

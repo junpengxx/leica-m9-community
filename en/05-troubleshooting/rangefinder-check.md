@@ -1,3 +1,5 @@
+[中文](../../05-故障自查/黄斑对焦自查.md) | English | [Español](../../es/05-diagnostico/comprobar-telemetro.md)
+
 # Rangefinder (Patch) Focus Check
 
 [Back to home](../README.md) | Keywords: rangefinder patch, rangefinding, focus error, infinity, calibration, CLA

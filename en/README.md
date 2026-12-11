@@ -1,4 +1,4 @@
-[中文](../README.md) | English
+[中文](../README.md) | English | [Español](../es/README.md)
 
 # Leica M9 Community Archive
 
@@ -62,7 +62,7 @@ in their own repositories to support them.
 Found an error, want to add first-hand experience, or are you a tool/firmware
 author who wants to claim or remove your work? See
 [CONTRIBUTING.md](CONTRIBUTING.md).
-This archive is maintained in Chinese and English in parallel; the two
-versions are kept in sync.
+This archive is maintained in Chinese, English and Spanish in parallel;
+the three versions are kept in sync.
 
 Keywords: Leica M9, M9-P, M-E, firmware, 1.216, film simulation, hot pixel repair, dead pixel, bad line, CCD corrosion, shutter count, SD card, battery

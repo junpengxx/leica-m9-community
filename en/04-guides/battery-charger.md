@@ -1,3 +1,5 @@
+[中文](../../04-新手指南/电池与充电器.md) | English | [Español](../../es/04-guias/bateria-cargador.md)
+
 # Battery and Charger
 
 [Back to home](../README.md) | Keywords: battery, BP-SCL1, 14464, charger, 14470

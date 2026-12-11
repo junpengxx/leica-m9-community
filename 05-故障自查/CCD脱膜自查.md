@@ -1,3 +1,5 @@
+中文 | [English](../en/05-troubleshooting/ccd-corrosion.md) | [Español](../es/05-diagnostico/corrosion-ccd.md)
+
 # CCD 脱膜自查
 
 [返回首页](../README.md) ｜ 关键词：脱膜、传感器腐蚀、白斑、CCD ID、二手 M9

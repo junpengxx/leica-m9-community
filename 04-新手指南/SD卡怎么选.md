@@ -1,3 +1,5 @@
+中文 | [English](../en/04-guides/sd-cards.md) | [Español](../es/04-guias/tarjetas-sd.md)
+
 # SD 卡怎么选
 
 [返回首页](../README.md) ｜ 关键词：SD 卡、SDHC、SDXC、32GB、闪迪、存不上照片

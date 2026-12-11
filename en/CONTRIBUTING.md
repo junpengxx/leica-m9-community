@@ -1,3 +1,5 @@
+[中文](../CONTRIBUTING.md) | English | [Español](../es/CONTRIBUTING.md)
+
 # Contributing and Corrections
 
 [Back to home](README.md)
@@ -23,10 +25,10 @@ A few rules:
    enough.
 5. Write with ordinary users in mind: use as little jargon as possible, and
    explain it in a sentence when you must.
-6. **Bilingual sync**: this archive is maintained in Chinese and English in
-   parallel. Any content change must update both versions — change one
-   place, change both. Contributions may be submitted in one language only;
-   the maintainer will add the other version.
+6. **Trilingual sync**: this archive is maintained in Chinese, English and
+   Spanish in parallel. Any content change must update all three versions —
+   change one place, change all three. Contributions may be submitted in one
+   language only; the maintainer will add the other two versions.
 
 ## Contributing a tool / community firmware
 

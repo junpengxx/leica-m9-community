@@ -1,3 +1,5 @@
+[中文](../../02-社区固件/模板-社区固件页.md) | English | [Español](../../es/02-firmware-comunitario/plantilla-firmware-comunitario.md)
+
 # (Firmware name)
 
 [Back to community firmware list](README.md) | [Back to home](../README.md)

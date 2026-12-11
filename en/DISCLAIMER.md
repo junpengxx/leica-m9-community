@@ -1,3 +1,5 @@
+[中文](../声明.md) | English | [Español](../es/AVISO.md)
+
 # Disclaimer
 
 [Back to home](README.md)

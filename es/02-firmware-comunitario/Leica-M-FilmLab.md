@@ -1,0 +1,71 @@
+[中文](../../02-社区固件/Leica-M-FilmLab-胶片固件.md) | [English](../../en/02-community-firmware/Leica-M-FilmLab.md) | Español
+
+# Firmware con aspecto de película Leica-M-FilmLab
+
+[Volver a la lista de firmware comunitario](README.md) | [Volver al inicio](../README.md)
+Palabras clave: simulación de película, aspectos de película, directo de cámara, blanco y negro, color, TMax, Tri-X, Portra, Ektar, Gold200
+
+En una línea: varios aspectos de película integrados en los menús de la
+M9 / M Monochrom: elige un ajuste y dispara, conservando el aspecto
+Standard oficial.
+
+| Dato | Detalles |
+|---|---|
+| Autor | shanleiguang |
+| Repositorio original (descarga allí) | https://github.com/shanleiguang/Leica-M-FilmLab |
+| Licencia | Al comprobarlo el 2026-12-11, el repositorio original no tenía archivo LICENSE; este archivo solo lo presenta y enlaza, y no realoja los archivos de firmware. Las condiciones de uso son las que indique el autor |
+| Firmware base | M9 basada en el oficial 1.216; MM (M Monochrom Typ 220) basada en el oficial 1.022 |
+| Nivel de riesgo | Flasheo. Conserva siempre el firmware oficial para poder volver atrás |
+
+## Versiones (tal como se publicaron en el repositorio del autor el 2026-12-11)
+
+| Modelo | Versión | Contenido | Archivo de instalación |
+|---|---|---|---|
+| M9 | v0.1_bw01 | 4 aspectos de película B/N, el color sigue siendo el oficial | m9-1_216_v01_bw01.upd |
+| M9 | v0.1_color01 | 4 aspectos de película en color | m9-1_216_v01_color01.upd |
+| M9 | v0.1_combined | 4 aspectos B/N + 4 en color + Vintage | m9-1_216_v01_combined.upd |
+| MM | v0.1_mm01 | 4 aspectos de película B/N | Mm-1_022_v01_mm01.upm |
+
+Para las sumas de comprobación, usa los valores SHA-256 publicados en el
+repositorio del autor y verifícalos tras la descarga.
+
+## Ajustes de película (versión combinada para M9)
+
+Se seleccionan en los ajustes de Contraste de la cámara; para color, pon
+Saturación con el mismo nombre; para blanco y negro, pon Saturación en
+B&W / Vintage.
+
+| Contraste | Color | Blanco y negro |
+|---|---|---|
+| Gold/TM | Gold200 | T-Max 100 |
+| Portra/3200 | Portra400 | Delta 3200 |
+| Standard | Oficial | Oficial |
+| Ektar/5222 | Ektar100 | Double-X 5222 |
+| VS/TriX | E100VS | Tri-X 400 |
+
+Ajustes B/N de la versión MM: FP4 Plus, Acros 100 II, Oficial,
+Double-X 5222, Tri-X 400. Las imágenes de ejemplo están en el repositorio
+del autor.
+
+## Instalación y vuelta atrás (resumen de las instrucciones del autor)
+
+1. Conserva primero el archivo de firmware oficial (M9: m9-1_216.upd;
+   MM: Mm-1_022.upm) para poder volver atrás.
+2. Descarga la versión que quieras desde el repositorio del autor y
+   renómbrala con el nombre de archivo oficial (M9: `m9-1_216.upd`;
+   MM: `Mm-1_022.upm`).
+3. Ponla en la raíz de la tarjeta SD (el nivel más externo, no en una
+   carpeta).
+4. En la cámara: SET → Firmware → Update.
+5. Vuelta atrás: vuelve a poner el archivo de firmware oficial en la raíz
+   de la tarjeta y pasa por SET → Firmware → Update de la misma manera.
+
+Usa la batería llena y confirma tu modelo y la versión de firmware base
+antes de flashear; el flasheo es bajo tu responsabilidad (el aviso del
+autor dice lo mismo).
+
+## Copyright
+
+Este firmware es obra de su autor, shanleiguang; esta página es solo una
+presentación y un enlace. Leica, M9, M Monochrom y los nombres de las
+películas son marcas de sus respectivos propietarios.

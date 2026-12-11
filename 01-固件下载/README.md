@@ -1,3 +1,5 @@
+中文 | [English](../en/01-firmware/README.md) | [Español](../es/01-firmware/README.md)
+
 # 01 · 固件下载
 
 [返回首页](../README.md) ｜ 关键词：固件下载、1.216、1.210、1.202、升级、upd

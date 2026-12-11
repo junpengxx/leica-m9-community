@@ -1,3 +1,5 @@
+[中文](../08-常见问题.md) | English | [Español](../es/08-preguntas-frecuentes.md)
+
 # 08 · Frequently Asked Questions
 
 [Back to home](README.md) | Keywords: FAQ, common questions, latest firmware, SDXC, corrosion

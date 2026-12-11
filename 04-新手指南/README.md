@@ -1,3 +1,5 @@
+中文 | [English](../en/04-guides/README.md) | [Español](../es/04-guias/README.md)
+
 # 04 · 新手指南
 
 [返回首页](../README.md) ｜ 关键词：新手、入门、升级、SD 卡、电池
