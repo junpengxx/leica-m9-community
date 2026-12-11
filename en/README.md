@@ -37,43 +37,13 @@ guides, and troubleshooting checks.
 
 ## Contents
 
+- [Guides & Checks](#guides--checks)
 - [Firmware](#firmware)
 - [Tools](#tools)
 - [Colour & Research](#colour--research)
-- [Guides & Checks](#guides--checks)
 - [Full directory](#full-directory)
 - [Authors and participation](#authors-and-participation)
 - [Keywords](#keywords)
-
-## Firmware
-
-| Name | Type | Author | Original / Download |
-|---|---|---|---|
-| [Official firmware 1.216 / 1.210 / 1.202](01-firmware/README.md) | [M9 firmware] | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| [LeicaM8-mod film looks](06-research/README.md) | [M8 firmware] | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
-| [leica-m8-firmware 14-bit DNG patches](06-research/README.md) | [M8 firmware] | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
-| [m8-firmware-refresh integrated patches](06-research/README.md) | [M8 firmware] | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
-
-## Tools
-
-| Name | Type | Author | Original / Download |
-|---|---|---|---|
-| [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
-| [Leica M Darkroom app](06-research/README.md) | [M9 colour tool] | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-research/README.md) | [M8 tool] | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-research/README.md) | [M8 tool] | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks firmware unpacking](06-research/README.md) | [M8/M9 tool] | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
-
-## Colour & Research
-
-| Name | Type | Author | Original |
-|---|---|---|---|
-| [leica-m9-firmware full reverse engineering](06-research/README.md) | [M9 research] | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-m9-research-public internals](06-research/README.md) | [M9 research] | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 colour porting](06-research/README.md) | [M9 colour] | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-research/README.md) | [M9 colour] | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation colour-simulation LUT](06-research/README.md) | [M9 colour] | @Starship111-dyx | [GitHub repository](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## Guides & Checks
 
@@ -87,6 +57,36 @@ guides, and troubleshooting checks.
 | [Rangefinder patch check](05-troubleshooting/rangefinder-check.md) | [M9 check] | Archive maintainers |
 | [Links (manuals / forums / repairs)](07-links/README.md) | [Links] | Archive maintainers |
 | [FAQ](08-faq.md) | [FAQ] | Archive maintainers |
+
+## Firmware
+
+| Name | Type | Highlights | Author | Original / Download |
+| --- | --- | --- | --- | --- |
+| [Official firmware 1.216 / 1.210 / 1.202](01-firmware/README.md) | [M9 firmware] | Latest is 1.216; all three versions archived, direct download | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | Film colours straight from camera, B&W and colour | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [LeicaM8-mod film looks](06-research/README.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware 14-bit DNG patches](06-research/README.md) | [M8 firmware] | Unlocks 14-bit DNG on the M8 | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh integrated patches](06-research/README.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
+
+## Tools
+
+| Name | Type | Highlights | Author | Original / Download |
+| --- | --- | --- | --- | --- |
+| [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [Leica M Darkroom app](06-research/README.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-research/README.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-research/README.md) | [M8 tool] | M8 diagnostic RAW to DNG, early implementation | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks firmware unpacking](06-research/README.md) | [M8/M9 tool] | Tools to unpack M8/M9 firmware | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
+
+## Colour & Research
+
+| Name | Type | Highlights | Author | Original |
+| --- | --- | --- | --- | --- |
+| [leica-m9-firmware full reverse engineering](06-research/README.md) | [M9 research] | ⭐ Full M9 reverse engineering: firmware structure, colour, lens tables | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-m9-research-public internals](06-research/README.md) | [M9 research] | M9 internals and service-interface research | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 colour porting](06-research/README.md) | [M9 colour] | Brings M9 colour to phones and computers | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-research/README.md) | [M9 colour] | M9 colour LUT extracted from original firmware | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation colour-simulation LUT](06-research/README.md) | [M9 colour] | M9 colour-simulation LUT with web demo | @Starship111-dyx | [GitHub repository](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## Full directory
 

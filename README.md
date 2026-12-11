@@ -36,43 +36,13 @@
 
 ## 目录
 
+- [指南与自查](#指南与自查)
 - [固件](#固件)
 - [工具](#工具)
 - [色彩与研究](#色彩与研究)
-- [指南与自查](#指南与自查)
 - [全部目录](#全部目录)
 - [作者与参与](#作者与参与)
 - [关键词](#关键词)
-
-## 固件
-
-| 名称 | 类型 | 作者 | 原网页 / 下载 |
-|---|---|---|---|
-| [官方固件 1.216 / 1.210 / 1.202](01-固件下载/README.md) | [M9 固件] | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| [LeicaM8-mod 胶片外观](06-研究工具/README.md) | [M8 固件] | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
-| [leica-m8-firmware 14-bit DNG 补丁](06-研究工具/README.md) | [M8 固件] | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
-| [m8-firmware-refresh 整合补丁](06-研究工具/README.md) | [M8 固件] | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
-
-## 工具
-
-| 名称 | 类型 | 作者 | 原网页 / 下载 |
-|---|---|---|---|
-| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
-| [Leica M Darkroom 暗房 App](06-研究工具/README.md) | [M9 色彩工具] | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-研究工具/README.md) | [M8 工具] | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-研究工具/README.md) | [M8 工具] | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks 固件解包](06-研究工具/README.md) | [M8/M9 工具] | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
-
-## 色彩与研究
-
-| 名称 | 类型 | 作者 | 原网页 |
-|---|---|---|---|
-| [leica-m9-firmware 完全逆向](06-研究工具/README.md) | [M9 研究] | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-m9-research-public 机身内部](06-研究工具/README.md) | [M9 研究] | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 色彩移植](06-研究工具/README.md) | [M9 色彩] | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-研究工具/README.md) | [M9 色彩] | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation 色彩模拟 LUT](06-研究工具/README.md) | [M9 色彩] | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## 指南与自查
 
@@ -86,6 +56,36 @@
 | [黄斑对焦自查](05-故障自查/黄斑对焦自查.md) | [M9 自查] | 本仓维护者 |
 | [资料链接（说明书/论坛/维修）](07-资料链接/README.md) | [资料] | 本仓维护者 |
 | [常见问题](08-常见问题.md) | [FAQ] | 本仓维护者 |
+
+## 固件
+
+| 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
+| --- | --- | --- | --- | --- |
+| [官方固件 1.216 / 1.210 / 1.202](01-固件下载/README.md) | [M9 固件] | 最新 1.216，三版存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [LeicaM8-mod 胶片外观](06-研究工具/README.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware 14-bit DNG 补丁](06-研究工具/README.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh 整合补丁](06-研究工具/README.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
+
+## 工具
+
+| 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
+| --- | --- | --- | --- | --- |
+| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [Leica M Darkroom 暗房 App](06-研究工具/README.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-研究工具/README.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-研究工具/README.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks 固件解包](06-研究工具/README.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
+
+## 色彩与研究
+
+| 名称 | 类型 | 特点 | 作者 | 原网页 |
+| --- | --- | --- | --- | --- |
+| [leica-m9-firmware 完全逆向](06-研究工具/README.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-m9-research-public 机身内部](06-研究工具/README.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 色彩移植](06-研究工具/README.md) | [M9 色彩] | 把 M9 色彩移植到手机和电脑 | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-研究工具/README.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation 色彩模拟 LUT](06-研究工具/README.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## 全部目录
 
