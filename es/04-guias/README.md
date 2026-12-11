@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../04-新手指南/README.md) | [🇬🇧 English](../../en/04-guides/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../04-新手指南/README.md">🇨🇳 中文</a> | <a href="../../en/04-guides/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 04 · Guías de uso
 

@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../06-研究工具/README.md) | [🇬🇧 English](../../en/06-research/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../06-研究工具/README.md">🇨🇳 中文</a> | <a href="../../en/06-research/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 06 · Proyectos de investigación
 

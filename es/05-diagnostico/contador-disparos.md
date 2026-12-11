@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../05-故障自查/快门数怎么看.md) | [🇬🇧 English](../../en/05-troubleshooting/shutter-count.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../05-故障自查/快门数怎么看.md">🇨🇳 中文</a> | <a href="../../en/05-troubleshooting/shutter-count.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # Cómo consultar el contador de disparos
 

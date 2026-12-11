@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../声明.md) | [🇬🇧 English](../en/DISCLAIMER.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../声明.md">🇨🇳 中文</a> | <a href="../en/DISCLAIMER.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # Aviso
 

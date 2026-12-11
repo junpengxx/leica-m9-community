@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../05-故障自查/README.md) | [🇬🇧 English](../../en/05-troubleshooting/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../05-故障自查/README.md">🇨🇳 中文</a> | <a href="../../en/05-troubleshooting/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 05 · Comprobaciones de diagnóstico
 

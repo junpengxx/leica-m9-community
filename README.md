@@ -1,4 +1,4 @@
-<p align="center">🇨🇳 中文 | [🇬🇧 English](en/README.md) | [🇪🇸 Español](es/README.md)</p>
+<p align="center">🇨🇳 中文 | <a href="en/README.md">🇬🇧 English</a> | <a href="es/README.md">🇪🇸 Español</a></p>
 
 <h1 align="center">徕卡 M9 社区存档</h1>
 

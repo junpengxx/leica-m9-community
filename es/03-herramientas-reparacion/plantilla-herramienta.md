@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../03-修复工具/模板-修复工具页.md) | [🇬🇧 English](../../en/03-repair-tools/template-repair-tool.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../03-修复工具/模板-修复工具页.md">🇨🇳 中文</a> | <a href="../../en/03-repair-tools/template-repair-tool.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # (Nombre de la herramienta)
 

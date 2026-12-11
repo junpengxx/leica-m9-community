@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../CONTRIBUTING.md) | [🇬🇧 English](../en/CONTRIBUTING.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../CONTRIBUTING.md">🇨🇳 中文</a> | <a href="../en/CONTRIBUTING.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # Contribuir y corregir
 

@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../08-常见问题.md) | [🇬🇧 English](../en/08-faq.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../08-常见问题.md">🇨🇳 中文</a> | <a href="../en/08-faq.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 08 · Preguntas frecuentes
 

@@ -1,4 +1,4 @@
-<p align="center">🇨🇳 中文 | [🇬🇧 English](../en/06-research/README.md) | [🇪🇸 Español](../es/06-investigacion/README.md)</p>
+<p align="center">🇨🇳 中文 | <a href="../en/06-research/README.md">🇬🇧 English</a> | <a href="../es/06-investigacion/README.md">🇪🇸 Español</a></p>
 
 # 06 · 研究项目收录
 

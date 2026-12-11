@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../03-修复工具/M9亮点坏线简单修复工具.md) | [🇬🇧 English](../../en/03-repair-tools/M9-hot-pixel-repair.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../03-修复工具/M9亮点坏线简单修复工具.md">🇨🇳 中文</a> | <a href="../../en/03-repair-tools/M9-hot-pixel-repair.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9
 

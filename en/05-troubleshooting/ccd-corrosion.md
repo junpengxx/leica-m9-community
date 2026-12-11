@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../05-故障自查/CCD脱膜自查.md) | 🇬🇧 English | [🇪🇸 Español](../../es/05-diagnostico/corrosion-ccd.md)</p>
+<p align="center"><a href="../../05-故障自查/CCD脱膜自查.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/05-diagnostico/corrosion-ccd.md">🇪🇸 Español</a></p>
 
 # CCD Corrosion Check
 

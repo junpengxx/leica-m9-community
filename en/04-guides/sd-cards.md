@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../04-新手指南/SD卡怎么选.md) | 🇬🇧 English | [🇪🇸 Español](../../es/04-guias/tarjetas-sd.md)</p>
+<p align="center"><a href="../../04-新手指南/SD卡怎么选.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/04-guias/tarjetas-sd.md">🇪🇸 Español</a></p>
 
 # Choosing an SD Card
 

@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../02-社区固件/模板-社区固件页.md) | 🇬🇧 English | [🇪🇸 Español](../../es/02-firmware-comunitario/plantilla-firmware-comunitario.md)</p>
+<p align="center"><a href="../../02-社区固件/模板-社区固件页.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/02-firmware-comunitario/plantilla-firmware-comunitario.md">🇪🇸 Español</a></p>
 
 # (Firmware name)
 

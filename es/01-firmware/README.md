@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../01-固件下载/README.md) | [🇬🇧 English](../../en/01-firmware/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../01-固件下载/README.md">🇨🇳 中文</a> | <a href="../../en/01-firmware/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 01 · Descargas de firmware
 

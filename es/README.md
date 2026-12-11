@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../README.md) | [🇬🇧 English](../en/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../README.md">🇨🇳 中文</a> | <a href="../en/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 <h1 align="center">Archivo comunitario Leica M9</h1>
 

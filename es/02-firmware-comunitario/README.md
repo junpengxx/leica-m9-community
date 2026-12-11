@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../02-社区固件/README.md) | [🇬🇧 English](../../en/02-community-firmware/README.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../02-社区固件/README.md">🇨🇳 中文</a> | <a href="../../en/02-community-firmware/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # 02 · Firmware comunitario (aspecto de película y otros firmware modificados)
 

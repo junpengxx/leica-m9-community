@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../04-新手指南/电池与充电器.md) | [🇬🇧 English](../../en/04-guides/battery-charger.md) | 🇪🇸 Español</p>
+<p align="center"><a href="../../04-新手指南/电池与充电器.md">🇨🇳 中文</a> | <a href="../../en/04-guides/battery-charger.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
 # Batería y cargador
 

@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../03-修复工具/README.md) | 🇬🇧 English | [🇪🇸 Español](../../es/03-herramientas-reparacion/README.md)</p>
+<p align="center"><a href="../../03-修复工具/README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-herramientas-reparacion/README.md">🇪🇸 Español</a></p>
 
 # 03 · Repair Tools (hot pixels / dead pixels / bad lines)
 

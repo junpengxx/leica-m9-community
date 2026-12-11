@@ -1,4 +1,4 @@
-<p align="center">[🇨🇳 中文](../../07-资料链接/README.md) | 🇬🇧 English | [🇪🇸 Español](../../es/07-enlaces/README.md)</p>
+<p align="center"><a href="../../07-资料链接/README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/07-enlaces/README.md">🇪🇸 Español</a></p>
 
 # 07 · Links and Resources
 
