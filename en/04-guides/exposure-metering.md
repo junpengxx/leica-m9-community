@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: centre-weighted metering, exposure compensation, histogram, metering lock, usable ISO range, DNG traits
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version) — but read it in two halves.** Metering principle, metering lock and exposure compensation apply to all four (all strongly centre-weighted). Differences: the usable-ISO tiers, RGB histogram, colour noise, white balance and the colour passages below apply only to the colour models (M9 / M9-P / M-E, ISO 160–2500, pull 80). The M Monochrom runs ISO 320–10000 (pull 160), has no colour or white-balance issues, and its histogram is luminance — do not copy the colour models' high-ISO tiers onto it.
+
 **In short: The M9 has only strongly centre-weighted metering — no modern multi-zone intelligence. Remember "bright subject: add; dark subject: subtract", meter on the subject first, then compose.**
 
 ## Background
@@ -79,3 +81,4 @@ Traits of the M9 file itself (community experience):
 - [GetDPI forum: M9 ISO 800 vs 640, underexpose-and-push discussion](https://www.getdpi.com/forum/index.php?threads/leica-m9-iso-800-vs-640.42690/)
 - [Jim Kasson: M9 progressive underexposure tests](https://blog.kasson.com/the-last-word/leica-m9-progressive-underexposure-examples/)
 - [L-Camera-Forum: M9 banding and noise tests](https://www.l-camera-forum.com/topic/188757-m9-banding-and-noise-issues-are-gone/page/5/)
+- M Monochrom manual, technical data (centre-weighted metering; ISO 320–10000, pull 160): https://www.libble.eu/leica-m-monochrom/online-manual-692089/?page=0166

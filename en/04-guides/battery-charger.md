@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: battery, BP-SCL1, 14464, charger, 14470, battery life
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version)** (battery BP-SCL1 / 14464 and charger 14470 fit all four, and the M8 / M8.2 as well). Differences: the "firmware 1.196 improved power management" note belongs only to the firmware shared by the M9 / M9-P / M-E — the M Monochrom runs different firmware with no such version number; none of the four charges over USB, and the M-E has no USB port at all.
+
 **In short: the battery is the BP-SCL1 (part 14464) and the charger
 is the 14470. A full charge is officially about 350 shots — carry a
 spare.**

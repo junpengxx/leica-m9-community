@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: borde rojo, red edge, Italian flag, dominante de color, sombreado de color
 
+> **Modelos aplicables: M9 / M9-P / M-E (los modelos en color). No aplicable a la M Monochrom (versión CCD)**: no tiene filtro Bayer/de color y solo registra luminancia, así que el borde rojo (rojo a un lado, cian al otro) no puede aparecer (ver Fuentes). Con gran angular la M Monochrom sigue teniendo viñeteo y la detección de objetivo sigue importando, pero solo corrige el viñeteo: no hay dominante que corregir. Si el brillo es claramente asimétrico entre izquierda y derecha, revisa la detección y el propio objetivo en vez de seguir el flujo de dominante de color de esta página.
+
 **En resumen: rojo a un lado y cian al otro suele ser el modelo de gran angular mal elegido; corrige la detección antes que el revelado.**
 
 ## El síntoma
@@ -123,3 +125,5 @@ detección de objetivo**.
 - Dominante izquierda–derecha de ultraangulares antiguos en la M9, con ejemplos: https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - Foro GetDPI, experiencia de la comunidad codificando angulares de terceros como modelos Leica cercanos y CornerFix: https://forum.getdpi.com/forum/index.php?threads/how-to-remove-color-shift-and-keep-vignetting.41259/
 - Incluido en este archivo: [CornerFix, corrección de color en gran angular](../03-herramientas-reparacion/cornerfix.md) (página de la herramienta de campo plano)
+- Pruebas de ultra gran angular de 3d-kraft (la M Monochrom no tiene filtro Bayer de color, así que la dominante no existe por defecto; el viñeteo permanece): https://www.3d-kraft.com/index.php?option=com_content&view=article&id=148&catid=40&Itemid=2
+- Manual/datos técnicos de la M Monochrom (sin filtros de color, solo registra luminancia): https://manualmachine.com/leica/10771/1339199-user-manual/

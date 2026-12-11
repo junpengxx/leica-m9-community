@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: rangefinder patch, rangefinding, focus error, infinity, calibration, CLA
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** All four share the same finder/rangefinder system; the three checks apply to all. Two differences: the M-E has no frameline preview lever (irrelevant to these checks), and the vertical-adjustment access differs — behind the red dot on the M9 / M-E, but behind the small decorative screw in that spot on the M9-P / M Monochrom, which have no red dot ("removing the red dot" below applies only to the M9 / M-E).
+
 **In short: judge accuracy first with three checks — infinity, close-range test shots, and vertical alignment — then decide on repair; don't start by turning screws.**
 
 ## Background: what "accurate" means
@@ -160,3 +162,4 @@ just the one success story in a tutorial.
 - L-Camera-Forum, the three M rangefinder adjustments and tool risks: https://www.l-camera-forum.com/topic/335096-m11-35mm-summilux-fle-wide-open-f14-infinity-focus-expectation-on-focus-point/page/3/
 - Used M buying checks (infinity coincidence test): https://elle-et-lui-photographie.fr/en/journal/leica-m-doccasion-les-points-a-verifier-avant-dacheter
 - 35mmc, the three M rangefinder adjustments (horizontal/vertical/linearity) and iterative calibration: https://www.35mmc.com/11/03/2018/leica-rangefinder-well-calibrated/
+- Thorsten Overgaard, M9-family rangefinder adjustment (vertical screw behind the logo; on the M9-P / M Monochrom, behind the small decorative screw where the logo would be): https://www.overgaard.dk/leica-M9-digital-rangefinder-camera-page-7.html

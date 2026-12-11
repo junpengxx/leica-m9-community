@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: batería, BP-SCL1, 14464, cargador, 14470, autonomía
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD)** (la batería BP-SCL1 / 14464 y el cargador 14470 sirven para las cuatro, y también para la M8 / M8.2). Diferencias: la nota sobre el firmware 1.196 y la gestión de energía pertenece solo al firmware compartido por la M9 / M9-P / M-E; la M Monochrom usa otro firmware sin ese número de versión. Ninguna de las cuatro carga por USB, y la M-E ni siquiera tiene puerto USB.
+
 **En resumen: la batería es la BP-SCL1 (referencia 14464) y el cargador
 es el 14470. Una carga completa da oficialmente unas 350 fotos: lleva
 una de repuesto.**

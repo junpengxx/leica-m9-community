@@ -72,6 +72,38 @@ Descarta primero el objetivo: prueba con el tuyo, que sabes que va bien, y cambi
 - **Montura del objetivo**: sin muescas profundas ni deformaciones, el objetivo bloquea sin holgura, ventana de codificación 6bit limpia; monta un objetivo codificado y comprueba que el menú lo reconoce: ver [detección de objetivo y codificación 6bit](deteccion-objetivo-6bit.md).
 - **Cuerpo**: golpes en esquinas, cuero levantado, marcas de destornillador. Que asome el latón en los bordes de la pintura negra es desgaste normal (experiencia de la comunidad), no un fallo, pero sugiere cuánto se ha usado. El número de serie debe coincidir con caja y papeles: ver [consulta de número de serie](numero-de-serie.md).
 
+## Comprobaciones específicas por modelo
+
+Las tres comprobaciones clave valen para todas; esto es lo que hay que mirar de más en cada modelo (los juicios estéticos son experiencia de la comunidad).
+
+### M9
+
+- Pantalla de cristal normal: los arañazos tras más de una década son normales. Mírala a contraluz: los superficiales son estéticos; los profundos y los píxeles muertos son argumento para negociar.
+- Prueba la palanca de previsualización de marcos y el puerto USB lateral: los marcos deben cambiar al mover la palanca y volver al soltarla; revisa holgura y oxidación en el conector USB (la conexión al ordenador importa poco, un conector dañado sí).
+- El latón a la vista en la negra y el desgaste de pintura en la gris acero son solo marcas de uso, pero sirven para contrastar el contador con la vida que ha tenido la cámara.
+- Una M9 con aspecto de M9-P (sin punto rojo, caligrafía arriba, pantalla casi sin marcas) puede venir del programa oficial de mejora de Leica de 2011: mira la zapata —solo número de serie, sin grabado «Leica M9-P», significa M9 mejorada—. No es una falsificación, pero no pagues por ella precio de M9-P de fábrica.
+
+### M9-P
+
+- El cristal de zafiro de la pantalla debería estar prácticamente sin arañazos: inspecciónalo a contraluz. Arañazos profundos evidentes hacen dudar de si el conjunto de pantalla fue sustituido o no es pieza original de M9-P: pregunta por su historia (experiencia de la comunidad).
+- Verifica los dos grabados: la caligrafía «Leica» en la tapa superior y «Leica M9-P» + serie en la zapata. Sin grabado de modelo en la zapata, trátala al negociar como M9 mejorada oficialmente. Los números de catálogo ayudan: M9-P de fábrica negra 10703 / cromo plata 10716; M9 negra 10704 / gris acero 10705.
+- Revisa la vulcanita: bordes levantados y pegamento suelto; en la cromo plata busca golpes en el cromado y en la negra valora el latón a la vista.
+- Marcos y visor idénticos a los de la M9: prueba igualmente el cambio y el retorno de la palanca.
+
+### M-E (Typ 220)
+
+- **Sin palanca de marcos y sin puerto USB es el diseño de fábrica: no es una avería ni falta una pieza.** Que no te lo usen para bajar el precio ni esperes poder instalarlos después. En su lugar: monta objetivos de distintas focales (28/35/50 mm) y confirma que los marcos cambian automáticamente a la pareja correcta; prueba una vez la descarga con lector de tarjetas.
+- Verifica la identidad: cuerpo gris antracita, revestimiento negro, detalles en cromo plata, «Leica M-E» + serie en la zapata, punto rojo pero sin letras de modelo en el frontal. Y sobre todo separa la Typ 220 (CCD) de la M-E Typ 240 de 2019 (CMOS): revisa marcas y menús y, ante la duda, haz una foto y lee el modelo en el EXIF.
+- El material del cristal de pantalla está en disputa entre fuentes, por verificar (ver [M9 / M9-P / M-E: cuál elegir](m9-m9p-me.md)). No pagues de más por una «pantalla de zafiro» ni des por hecho que no se araña; juzga los arañazos con el criterio del cristal normal.
+- Más nueva no significa sensor seguro: prueba del cielo y justificantes, igual que las demás.
+
+### M Monochrom (CCD, Typ 230) en breve
+
+- Solo blanco y negro (sin matriz de filtros de color), ISO nativo 320–10000 (más pull de 160), cristal de pantalla de zafiro; el firmware va por línea separada (último 1.022): no le pongas el 1.216 de la M9.
+- Mismo riesgo de corrosión que la familia M9 (el reconocimiento de Leica de 2014 incluía la M Monochrom); misma prueba del cielo.
+- Píxeles calientes y líneas, un paso más: además del fotograma oscuro habitual, haz fotogramas oscuros a ISO alto (p. ej. 2500 y 5000) y míralos ampliados: unos pocos píxeles brillantes a ISO alto son frecuentes, pero líneas o grupos fijos, o algo evidente ya a ISO bajo, es argumento para negociar (experiencia de la comunidad).
+- No la confundas con la M Monochrom (Typ 246, CMOS); verifica el número Typ.
+
 ## Revisar los accesorios
 
 El paquete original incluía aproximadamente: tapa del cuerpo, batería (14464), cargador (14470, con cables de red) y correa; la M9 / M9-P incluía además cable USB, mientras que la M-E no tiene puerto USB y su lista oficial de accesorios incluidos (batería, cargador con cables, cable de carga de 12 V, correa y tapa del cuerpo) no incluye cable USB. El contenido exacto varía según mercado y año. Repásalos uno a uno:
@@ -116,3 +148,6 @@ Además: usa una plataforma con protección al comprador y guarda la conversaci�
 - Red Dot Forum: la M-E comparada con la M9 / M9-P (palanca de marcos, USB y otras diferencias) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - Este sitio: [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md), [contador de disparos](../05-diagnostico/contador-disparos.md), [comprobación del telémetro](../05-diagnostico/comprobar-telemetro.md)
 - Hilo M9 de Chiphell (foolbirdcn, en chino): experiencia de compra y reparación, comprobación de CCD sustituidos de fábrica y puntos de revisión https://www.chiphell.com/thread-2379452-1-1.html
+- Red Dot Forum: programa oficial de mejora de la M9 (las mejoradas no llevan el grabado M9-P en la zapata; cómo distinguirlas de la M9-P de fábrica) https://www.reddotforum.com/content/2011/08/leica-m9-upgrade-program-578/
+- Notas oficiales de firmware de Leica: M9/M9-P/M-E comparten el 1.216, la M Monochrom va aparte con el 1.022 https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf
+- ePHOTOzine: especificaciones de la M Monochrom (CCD) (ISO 320–10000, cristal de pantalla de zafiro) https://www.ephotozine.com/article/leica-m-monochrom-review-23651

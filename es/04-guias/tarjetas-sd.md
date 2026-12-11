@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: tarjeta SD, SDHC, SDXC, 32GB, SanDisk, las fotos no se guardan
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** Las cuatro comparten la misma ranura: SD hasta 2 GB, SDHC hasta 32 GB y SDXC no soportada en ninguna. Diferencias: los números de la sección de compatibilidad y firmware (1.174–1.216) pertenecen solo al firmware compartido por la M9 / M9-P / M-E; la M Monochrom usa otro firmware. La tabla de fotos por tarjeta se estima con los tamaños de archivo de los modelos en color; en la M Monochrom guíate por tus tamaños reales.
+
 **En una línea: compra solo SD o SDHC, máximo 32 GB; no compres SDXC
 (64 GB o más): no está soportada y normalmente no la reconocerá.
 8–16 GB es el tamaño más
@@ -155,3 +157,4 @@ confiarle nada importante.
 - Resumen de especificaciones de la M9 (tamaños de archivo, límites
   de la ranura):
   https://www.capstan.at/Photography/R_Leicam9.html
+- Manual de la M Monochrom, datos técnicos (SD hasta 2 GB, SDHC hasta 32 GB): https://www.libble.eu/leica-m-monochrom/online-manual-692089/?page=0166

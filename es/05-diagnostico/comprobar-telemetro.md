@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: parche telemétrico, telemetría, error de enfoque, infinito, calibración, CLA
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** Las cuatro comparten el mismo sistema de visor/telémetro; las tres comprobaciones valen para todas. Dos diferencias: la M-E no tiene palanca de previsualización de marcos (no afecta a estas comprobaciones) y el acceso al ajuste vertical cambia: tras el punto rojo en la M9 / M-E, pero tras el pequeño tornillo decorativo en ese lugar en la M9-P / M Monochrom, que no tienen punto rojo («retirar el punto rojo» abajo solo vale para la M9 / M-E).
+
 **En resumen: juzga primero la precisión con tres comprobaciones — infinito, fotos a corta distancia y alineación vertical — y luego decide la reparación; no empieces girando tornillos.**
 
 ## Contexto: qué significa «preciso»
@@ -162,3 +164,4 @@ no solo la historia de éxito de un tutorial.
 - L-Camera-Forum, los tres ajustes telemétricos de la serie M y riesgos de herramientas: https://www.l-camera-forum.com/topic/335096-m11-35mm-summilux-fle-wide-open-f14-infinity-focus-expectation-on-focus-point/page/3/
 - Comprobaciones de compra de una M usada (prueba de coincidencia a infinito): https://elle-et-lui-photographie.fr/en/journal/leica-m-doccasion-les-points-a-verifier-avant-dacheter
 - 35mmc, los tres ajustes telemétricos de la serie M (horizontal/vertical/linealidad) y calibración iterativa: https://www.35mmc.com/11/03/2018/leica-rangefinder-well-calibrated/
+- Thorsten Overgaard, ajuste del telémetro en la familia M9 (tornillo vertical tras el logotipo; en la M9-P / M Monochrom, tras el pequeño tornillo decorativo donde iría el logotipo): https://www.overgaard.dk/leica-M9-digital-rangefinder-camera-page-7.html

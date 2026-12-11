@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: delamination, sensor corrosion, white spots, CCD ID, used M9
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** All four corrode — the M Monochrom has the same cover-glass corrosion (Leica's 2014 statement named exactly these four models; see Sources). The only difference is the test setting: "lowest ISO (160)" below is the colour models' base ISO; the M Monochrom's base is ISO 320 (160 is a pull setting) — shoot the test at 320, the reading method is identical.
+
 **In short: shoot a defocused blue sky or pale wall at a small aperture and view it at 100% — spots with a white halo that survive cleaning mean corrosion; plain dark dots are usually just dust.**
 
 ## Background: what this problem is
@@ -146,3 +148,5 @@ Three cautions:
 - Kolari Vision, CCD ID 15/16 and cover-glass corrosion mechanism: https://kolarivision.com/product/leica_m9_repair/
 - August 2020 CCD discontinuation report: https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
 - 8 Camera (London): M9 sensor corrosion teardown and pre-purchase checks (2026-11-30): https://8camera.com/stories/leica-m9-sensor-corrosion
+- Leica's official December 2014 statement (names M9 / M9-P / M Monochrom / M-E as all affected by sensor-glass corrosion): https://leicarumors.com/2014/12/10/leica-cameras-official-response-on-the-m9-sensor-white-spotscorrosion-issue.aspx/
+- Imaging Resource, Leica acknowledges M-series sensor corrosion (affected models include the M Monochrom): https://www.imaging-resource.com/news/leica-acknowledges-m-series-sensor-corrosion-issues-will-replace-affected-s/

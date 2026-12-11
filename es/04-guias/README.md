@@ -13,7 +13,9 @@
 - [Limpieza del sensor](limpieza-sensor.md): pera primero; nunca húmedo con corrosión
 - [Consulta de número de serie](numero-de-serie.md): fechar cuerpo u objetivo por lote, con sitios de consulta
 - [M8 o M9: cuál elegir](m8-o-m9.md): recorte, filtros UV/IR y corrosión comparados
+- [Comparativa de los cinco modelos CCD](comparativa-cinco-modelos-ccd.md): M9/M9-P/M-E/MM/M8 en paralelo y tecnología CCD común
 - [Exposición y medición](exposicion-medicion.md): ponderada al centro, claro suma / oscuro resta, bloqueo
+- [Guía de la M Monochrom](guia-m-monochrom.md): sin matriz Bayer, filtros B/N, altas luces quemadas sin vuelta atrás
 - [Adaptadores y objetivos de terceros](adaptadores-objetivos-terceros.md): tipos de anillo LTM, selección manual
 - [Almacenamiento y humedad](almacenamiento-humedad.md): batería fuera, humedad 40–50 %, revisión de hongos
 - [Canales y proceso de reparación](reparacion-servicio.md): sin cambio oficial de CCD; cristal por terceros

@@ -12,11 +12,11 @@
 |---|---|
 | 作者 | shanleiguang |
 | 原仓库（下载去这里） | https://github.com/shanleiguang/Leica-M-FilmLab |
-| 许可证 | 2026-12-11 核查时原仓库未见 LICENSE 文件；本仓只做介绍与链接，不转存固件文件，使用条款以作者说明为准 |
-| 基础固件 | M9 基于官方 1.216；MM（M Monochrom Typ 220）基于官方 1.022 |
+| 许可证 | 2026-12-12 核查时原仓库未见 LICENSE 文件；本仓只做介绍与链接，不转存固件文件，使用条款以作者说明为准 |
+| 基础固件 | M9 基于官方 1.216；MM（M Monochrom CCD 一代，作者 README 标注 Typ 220）基于官方 1.022。MM 只有黑白版，没有彩色版 |
 | 风险等级 | 刷机类。务必保留官方固件用于回滚 |
 
-## 版本（作者原仓库 2026-12-11 公布）
+## 版本（作者原仓库 2026-12-12 核对）
 
 | 机型 | 版本 | 内容 | 安装文件 |
 |---|---|---|---|
@@ -40,7 +40,16 @@
 | Ektar/5222 | Ektar100 | Double-X 5222 |
 | VS/TriX | E100VS | Tri-X 400 |
 
-MM 版黑白档位：FP4 Plus、Acros 100 II、官方、Double-X 5222、Tri-X 400。
+MM 版在 Contrast 档位里选（作者 README 菜单表）：
+
+| Contrast | 胶片 |
+|---|---|
+| Low | FP4 Plus |
+| Med-low | Acros 100 II |
+| Standard | 官方 |
+| Med-high | Double-X 5222 |
+| High | Tri-X 400 |
+
 效果样片见作者原仓库。
 
 ## 安装与回滚（作者说明摘要）
@@ -56,7 +65,8 @@ MM 版黑白档位：FP4 Plus、Acros 100 II、官方、Double-X 5222、Tri-X 40
 
 ## 相关项目
 
-- [官方固件下载](../01-固件下载/README.md)：刷机前先备好官方固件，回滚要用
+- [官方固件下载](../01-固件下载/README.md)：刷机前先备好官方固件，回滚要用（MM 官方 1.022 在官网下载区，本仓不转存 .upm）
+- [M Monochrom 使用要点](../04-新手指南/M-Monochrom使用要点.md)：MM 与 M9 不同的地方
 - [leica-m9-firmware 完全逆向](../06-研究工具/leica-m9-firmware.md)：改色彩的理论基础：固件里的色彩矩阵与曲线
 - [LeicaHacks 固件解包](../06-研究工具/leicahacks.md)：解包原厂固件的早期工具
 

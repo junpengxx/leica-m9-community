@@ -4,6 +4,8 @@
 
 [返回首页](../README.md) ｜ 关键词：6-bit 编码、镜头识别、手动选镜头、暗角、UV/IR
 
+> **适用机型：M9 / M9-P / M-E / M Monochrom（CCD 版）。** 四台都有 6-bit 识别和 Auto / Manual / Off 设置，选法相同。差异：M Monochrom 没有彩色滤镜，识别信息只用来修正暗角（另加 EXIF 记录和闪光灯联动），没有边缘偏色可修——下文凡讲偏色、红移、UV/IR 滤镜致偏色的段落，只适用于彩色三台（M9 / M9-P / M-E）；M Monochrom 不要为了偏色去装 UV/IR 滤镜。
+
 **一句话结论：有编码的镜头设 Auto；没编码的老镜头手动选型号，
 广角选错会暗角和偏色一起错。**
 
@@ -140,3 +142,4 @@ M9 换了更厚的盖板玻璃、内置红外截止更强，官方说法是不�
 - yukosteel：6-bit 编码 3D 打印模板（STL）与原理综述：
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - 本站收录：[uncoded 镜头元数据修正](../03-修复工具/uncoded镜头元数据修正.md)（改回借码写错的 DNG 镜头型号）
+- M Monochrom 说明书（菜单含 Lens detection、6-bit 编码识别）：https://manualmachine.com/leica/10771/1339199-user-manual/

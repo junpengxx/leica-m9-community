@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: error de tarjeta SD, error de obturador, bloqueo, archivos corruptos, batería
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** El orden tarjeta → batería → reinicio y la tabla de mensajes valen para las cuatro. Diferencias: los números de firmware del final (1.174 / 1.176 / 1.196, etc.) pertenecen solo al firmware compartido por la M9 / M9-P / M-E; la M Monochrom usa otro firmware con otra numeración, no actualices guiándote por estos números. La M-E no tiene puerto USB, así que las comprobaciones relacionadas con USB no le aplican.
+
 **En resumen: cambia tarjeta, cambia batería, reinicia; la mayoría de «averías» son tarjeta o energía, no el cuerpo.**
 
 ## Regla general: respeta el orden

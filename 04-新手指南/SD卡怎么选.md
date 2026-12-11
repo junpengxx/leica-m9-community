@@ -4,6 +4,8 @@
 
 [返回首页](../README.md) ｜ 关键词：SD 卡、SDHC、SDXC、32GB、闪迪、存不上照片
 
+> **适用机型：M9 / M9-P / M-E / M Monochrom（CCD 版）。** 四台卡槽规格相同：SD 最大 2 GB、SDHC 最大 32 GB，SDXC 都不支持。差异：「兼容与固件版本」一节的版本号（1.174–1.216）只属于 M9 / M9-P / M-E 共用的固件，M Monochrom 是另一套固件；每卡张数表按彩色机的文件大小粗算，M Monochrom 以自己实际文件大小为准。
+
 **一句话结论：只买 SD 或 SDHC，最大 32 GB；不要买 SDXC
 （64 GB 及以上），官方不支持、通常不认。容量买 8–16 GB 最顺手，多备几张。**
 
@@ -120,3 +122,4 @@ UHS-I 和 Extreme HD Video SDHC I（当时测试有异常）；
   https://www.kenrockwell.com/tech/sd-speed-test-2009-10.htm
 - M9 规格汇总（文件大小、卡槽上限）：
   https://www.capstan.at/Photography/R_Leicam9.html
+- M Monochrom 说明书技术数据（SD 最大 2 GB、SDHC 最大 32 GB）：https://www.libble.eu/leica-m-monochrom/online-manual-692089/?page=0166

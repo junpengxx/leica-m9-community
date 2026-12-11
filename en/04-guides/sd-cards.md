@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: SD card, SDHC, SDXC, 32GB, SanDisk, photos won't save
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** All four share the same slot spec: SD up to 2 GB, SDHC up to 32 GB, SDXC unsupported on all of them. Differences: the version numbers in "Compatibility and firmware" (1.174–1.216) belong only to the firmware shared by the M9 / M9-P / M-E — the M Monochrom runs different firmware; the shots-per-card table is estimated from the colour models' file sizes, so for the M Monochrom go by your actual file sizes.
+
 **In short: buy only SD or SDHC, 32 GB maximum; do not buy SDXC
 (64 GB and up) — unsupported, and usually not recognised. 8–16 GB is the most
 practical size; carry several cards.**
@@ -141,3 +143,4 @@ important again.
   https://www.kenrockwell.com/tech/sd-speed-test-2009-10.htm
 - M9 specification summary (file sizes, slot limits):
   https://www.capstan.at/Photography/R_Leicam9.html
+- M Monochrom manual, technical data (SD up to 2 GB, SDHC up to 32 GB): https://www.libble.eu/leica-m-monochrom/online-manual-692089/?page=0166

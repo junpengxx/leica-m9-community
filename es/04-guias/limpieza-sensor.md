@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: limpieza del sensor, pera de aire, limpieza húmeda, corrosión, Sensor cleaning
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** El cristal protector puede corroerse en las cuatro, y el orden de limpieza y las advertencias sobre corrosión valen para todas, sin diferencias entre modelos.
+
 **En resumen: primero pera de aire, luego métodos secos, y húmedo solo
 si hace falta. Con corrosión nunca limpies en húmedo ni frotes.**
 

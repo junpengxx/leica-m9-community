@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: sensor cleaning, blower, wet cleaning, corrosion warning, Sensor cleaning
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** The cover glass can corrode on all four, and the cleaning order and corrosion warnings apply to all of them — no model differences.
+
 **In short: blower first, then dry methods, wet cleaning only if
 needed. On a corroded sensor never wet-wipe and never rub.**
 

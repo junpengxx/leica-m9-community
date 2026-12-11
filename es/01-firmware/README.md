@@ -2,11 +2,14 @@
 
 # 01 · Descargas de firmware
 
-[Volver al inicio](../README.md) | Palabras clave: descarga de firmware, 1.216, 1.210, 1.202, actualización, upd
+[Volver al inicio](../README.md) | Palabras clave: descarga de firmware, 1.216, 1.210, 1.202, M Monochrom, 1.022, actualización, upd, upm
 
 ## Empieza aquí
 
 - La versión más reciente es la **1.216** (2017-11-29), para la M9 / M9-P / M-E.
+- La M Monochrom (CCD original) usa un firmware aparte, última versión
+  **1.022** (2017-11-29), con archivos .upm no intercambiables con los .upd
+  de la M9; ver «Firmware de la M Monochrom» más abajo.
 - Para el procedimiento de actualización, consulta
   [Pasos para actualizar el firmware](../04-guias/actualizar-firmware.md)
   y síguelos tal cual.
@@ -37,6 +40,39 @@
 | 1.210 | 2016-11 | Detección del objetivo Summaron-M 28 f/5.6 | [m9-1_210.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) 9.377.664 bytes<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
 | **1.216** | **2017-11-29** | **Detección de los objetivos Thambar-M 90 f/2.2 y Noctilux-M 75 f/1.25 ASPH (versión más reciente)** | [m9-1_216.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) 9.407.124 bytes<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
+## Firmware de la M Monochrom (CCD original)
+
+La versión más reciente es la **1.022** (2017-11-29, publicada el mismo día
+que la 1.216 de la M9); solo añade la detección de los objetivos Thambar-M
+90 f/2.2 y Noctilux-M 75 f/1.25 ASPH. Comprobado el 2026-12-12: la zona
+oficial de descargas de Leica sigue ofreciendo los archivos .upm 1.008,
+1.016 y 1.022 (indicados como 5,72 MB):
+[Zona de descargas de Leica (sistema M)](https://leica-camera.com/en-GB/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_language=984&page=3)
+Busca en esa página la entrada «Firmware Leica M Monochrom (Firmware
+1.022)». Mientras la web oficial los siga teniendo, descarga primero desde
+Leica; este archivo solo enlaza a Leica y **no realoja archivos .upm**.
+
+| Versión | Fecha | Qué cambió (en una línea) | Archivo |
+|---|---|---|---|
+| 1.002 | 2013-06 | Estabilidad del modo Discreet, correcciones de menús en francés/italiano, estabilidad de la conexión USB | Ninguno |
+| 1.008 | 2014-11-15 | Detección de los objetivos Summarit-M 35/50/75/90 f/2.4 (misma tanda que la 1.202 de la M9) | Zona de descargas de Leica |
+| 1.016 | 2016-11 | Detección del objetivo Summaron-M 28 f/5.6 (misma tanda que la 1.210 de la M9) | Zona de descargas de Leica |
+| **1.022** | **2017-11-29** | **Detección de los objetivos Thambar-M 90 f/2.2 y Noctilux-M 75 f/1.25 ASPH (versión más reciente)** | Zona de descargas de Leica, archivo `Mm-1_022.upm` |
+
+Tres cosas a tener en cuenta:
+
+1. Los archivos de firmware de la MM terminan en **.upm** y los de la M9 en
+   .upd: no son intercambiables, comprueba el modelo antes de descargar;
+   tampoco flashees nunca firmware de la M Monochrom (Typ 246)
+   (1.0.x.x / 1.1.0.0) en el cuerpo CCD.
+2. El procedimiento de actualización es el mismo que el de la M9, ver
+   [Pasos para actualizar el firmware](../04-guias/actualizar-firmware.md);
+   para usar la cámara, ver [Guía de la M Monochrom](../04-guias/guia-m-monochrom.md).
+3. La versión MM del firmware comunitario FilmLab se basa en el oficial
+   1.022: descarga primero el 1.022 oficial desde Leica y consérvalo para
+   poder volver atrás, ver
+   [Leica-M-FilmLab](../02-firmware-comunitario/Leica-M-FilmLab.md).
+
 ## Dos confusiones frecuentes
 
 1. Varios informes en foros dicen que la **1.204** mencionada en línea la
@@ -53,3 +89,15 @@
 - Las fechas y notas de la 1.002 a la 1.196 proceden de la Leica Wiki
   (L-Camera-Forum).
 - Fecha de la 1.202: Red Dot Forum y Leica Rumors la anunciaron el 2014-11-15.
+- MM 1.022: notas oficiales de Leica (un solo PDF para 1.216/1.022;
+  Thambar-M 90 f/2.2, Noctilux-M 75 f/1.25 ASPH)
+  https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf ;
+  fecha de publicación 2017-11-29 según la lista maestra de firmware de Red
+  Dot Forum y la noticia de Leica Rumors de ese día; las entradas
+  1.008/1.016/1.022 en la zona de descargas de Leica se comprobaron el
+  2026-12-12.
+- Fecha de la MM 1.002: Leica Rumors dice 2013-06-04; ePHOTOzine y
+  Photography Blog dicen 2013-06-06; el día exacto está por verificar, así
+  que la tabla da solo el mes. La 1.008/1.016 salieron en las mismas tandas
+  que las versiones equivalentes de la M9, según las notas de Leica y las
+  noticias de Leica Rumors.

@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: medición ponderada al centro, compensación de exposición, histograma, bloqueo de medición, rango ISO utilizable, rasgos del DNG
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD), pero léela en dos mitades.** El principio de medición, el bloqueo de medición y la compensación valen para las cuatro (todas con medición ponderada al centro muy marcada). Diferencias: los tramos de ISO utilizable, el histograma RGB, el ruido de color, el balance de blancos y los pasajes sobre color de abajo valen solo para los modelos en color (M9 / M9-P / M-E, ISO 160–2500, pull 80). La M Monochrom va de ISO 320 a 10000 (pull 160), no tiene color ni balance de blancos y su histograma es de luminancia: no copies sus tramos de ISO alto de los modelos en color.
+
 **En resumen: La M9 solo tiene medición ponderada al centro, muy marcada; nada de medición inteligente moderna. Recuerda: «sujeto claro, suma; sujeto oscuro, resta», mide primero sobre el sujeto y luego encuadra.**
 
 ## Antecedentes
@@ -79,3 +81,4 @@ Rasgos del archivo M9 en sí (experiencia de la comunidad):
 - [Foro GetDPI: ISO 800 frente a 640 en la M9, discusión de subexponer y empujar](https://www.getdpi.com/forum/index.php?threads/leica-m9-iso-800-vs-640.42690/)
 - [Jim Kasson: pruebas de subexposición progresiva en la M9](https://blog.kasson.com/the-last-word/leica-m9-progressive-underexposure-examples/)
 - [L-Camera-Forum: pruebas de bandas y ruido en la M9](https://www.l-camera-forum.com/topic/188757-m9-banding-and-noise-issues-are-gone/page/5/)
+- Manual de la M Monochrom, datos técnicos (medición ponderada al centro; ISO 320–10000, pull 160): https://www.libble.eu/leica-m-monochrom/online-manual-692089/?page=0166

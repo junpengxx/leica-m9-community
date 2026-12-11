@@ -12,11 +12,11 @@ pick a setting and shoot, with the official Standard look kept.
 |---|---|
 | Author | shanleiguang |
 | Original repository (download there) | https://github.com/shanleiguang/Leica-M-FilmLab |
-| Licence | When checked on 2026-12-11, the original repository had no LICENSE file; this archive only introduces and links it, and does not re-host the firmware files. Terms of use are as stated by the author |
-| Base firmware | M9 based on official 1.216; MM (M Monochrom Typ 220) based on official 1.022 |
+| Licence | When checked on 2026-12-12, the original repository had no LICENSE file; this archive only introduces and links it, and does not re-host the firmware files. Terms of use are as stated by the author |
+| Base firmware | M9 based on official 1.216; MM (M Monochrom CCD original, labelled Typ 220 in the author's README) based on official 1.022. The MM version is black-and-white only; there is no colour version |
 | Risk level | Flashing. Always keep the official firmware for rollback |
 
-## Versions (as published in the author's repository on 2026-12-11)
+## Versions (checked against the author's repository on 2026-12-12)
 
 | Model | Version | Contents | Install file |
 |---|---|---|---|
@@ -41,8 +41,18 @@ same name; for black and white, set Saturation to B&W / Vintage.
 | Ektar/5222 | Ektar100 | Double-X 5222 |
 | VS/TriX | E100VS | Tri-X 400 |
 
-MM version B&W settings: FP4 Plus, Acros 100 II, Official, Double-X 5222,
-Tri-X 400. Sample images are in the author's repository.
+MM version, selected in the Contrast settings (menu table from the author's
+README):
+
+| Contrast | Film look |
+|---|---|
+| Low | FP4 Plus |
+| Med-low | Acros 100 II |
+| Standard | Official |
+| Med-high | Double-X 5222 |
+| High | Tri-X 400 |
+
+Sample images are in the author's repository.
 
 ## Install and rollback (summary of the author's instructions)
 
@@ -60,7 +70,8 @@ flashing; flashing is at your own risk (the author's disclaimer says the same).
 
 ## Related projects
 
-- [Official firmware downloads](../01-firmware/README.md): Keep the official firmware ready before flashing — you need it to roll back
+- [Official firmware downloads](../01-firmware/README.md): Keep the official firmware ready before flashing — you need it to roll back (official MM 1.022 is in Leica's downloads area; this archive does not re-host .upm files)
+- [M Monochrom guide](../04-guides/m-monochrom-guide.md): How the MM differs from the M9
 - [leica-m9-firmware full reverse engineering](../06-research/leica-m9-firmware.md): The theory behind changing the colour: matrices and curves inside the firmware
 - [LeicaHacks firmware unpacking](../06-research/leicahacks.md): The early tool for unpacking the stock firmware
 

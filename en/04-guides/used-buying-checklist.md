@@ -72,6 +72,38 @@ Rule out the lens first: test with your own known-good lens, and swap lenses if 
 - **Lens mount**: no deep gouges or deformation, lens locks without play, 6-bit coding window clean; mount a coded lens and confirm the menu recognises it — see [lens detection and 6-bit coding](lens-detection-6bit.md).
 - **Body**: corner dings, lifting leatherette, screwdriver marks. Brass showing on black-paint edges is normal wear (community experience), not a fault, but it does hint at how hard the camera was used. Serial number should match box and paperwork — see [serial number lookup](serial-number-lookup.md).
 
+## Model-specific checks
+
+The three must-checks apply to all of them; below is what to look at extra on each model (cosmetic judgements are community experience).
+
+### M9
+
+- Plain-glass screen: scratches after a decade-plus are normal. Angle it to the light — light scratches are cosmetic, deep ones and dead pixels are negotiating points.
+- Test the frameline preview lever and the side USB port: framelines should switch as you move the lever and spring back on release; check the USB socket for looseness and oxidation (tethering hardly matters, a damaged socket does).
+- Brassing on black paint and paint wear on steel grey are just use marks, but they cross-check the shutter count against how hard the camera has lived.
+- An M9 that looks like an M9-P (no red dot, script top plate, near-unmarked screen) may be a product of Leica's 2011 official upgrade programme: check the hot shoe — serial number only, no "Leica M9-P" engraving, means upgraded M9. Not a fake, but do not pay factory-M9-P money for it.
+
+### M9-P
+
+- The sapphire screen cover should be virtually scratch-free: inspect at an angle to the light. Obvious deep scratches raise the question whether the screen assembly was replaced or is not a factory M9-P part — ask about its history (community experience).
+- Verify both engravings: the Leica script on the top plate and "Leica M9-P" + serial on the hot shoe. No model engraving on the hot shoe means treat it as an officially upgraded M9 when negotiating. Catalogue numbers help too: factory M9-P black paint 10703 / silver chrome 10716, M9 black paint 10704 / steel grey 10705.
+- Check the vulcanite covering for lifting edges and loose glue; on silver chrome look for dings in the chrome, on black paint judge the brassing.
+- Framelines and viewfinder are identical to the M9 — still test the lever's switching and spring-back.
+
+### M-E (Typ 220)
+
+- **No frameline preview lever and no USB port is the factory design — not a fault and not a missing part.** Do not let it be used to knock the price down, and do not expect to retrofit either. Instead: mount lenses of different focal lengths (28/35/50mm) and confirm the framelines switch automatically to the right pair; test card-reader offload once.
+- Verify identity: anthracite-grey body, black covering, silver-chrome accents, "Leica M-E" + serial on the hot shoe, red dot but no model lettering on the front. Above all, separate the Typ 220 (CCD) from the 2019 M-E Typ 240 (CMOS): check the markings and menus, and if in doubt take a frame and read the EXIF model.
+- Screen-cover material is disputed between sources — to verify (see [M9 vs M9-P vs M-E](m9-m9p-me.md)). Do not pay extra for a "sapphire screen" and do not assume it cannot scratch; judge scratches by plain-glass standards.
+- Newer does not mean a safe sensor: sky test and paperwork, same as the others.
+
+### M Monochrom (CCD, Typ 230) in brief
+
+- Black-and-white only (no colour filter array), native ISO 320–10000 (plus ISO 160 pull), sapphire screen cover; firmware is a separate line (latest 1.022) — do not flash the M9's 1.216.
+- Same corrosion risk as the M9 family (Leica's 2014 acknowledgement included the M Monochrom); sky-test it the same way.
+- Check hot pixels/lines one step further: besides the usual dark frame, take dark frames at high ISO (e.g. 2500 and 5000) and inspect enlarged — a few bright pixels at high ISO are common, but fixed lines or clusters, or anything obvious at low ISO, is a negotiating point (community experience).
+- Do not confuse it with the M Monochrom (Typ 246, CMOS); verify the Typ number.
+
 ## Accessories check
 
 The original package roughly included: body cap, battery (14464), charger (14470, with mains cables) and carrying strap; the M9 / M9-P also included a USB cable, while the M-E has no USB port and its official included-accessories list (battery, charger with power cables, 12V charging cable, strap, body cap) has no USB cable. Exact contents vary by market and year. Go through them one by one:
@@ -116,3 +148,6 @@ Also: use a platform with buyer protection and keep the chat history; be very wa
 - Red Dot Forum: M-E compared with M9 / M9-P (frameline lever, USB and other differences) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - This site: [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md), [shutter count](../05-troubleshooting/shutter-count.md), [rangefinder check](../05-troubleshooting/rangefinder-check.md)
 - Chiphell M9 thread (foolbirdcn, in Chinese): buying and repair experience, checking factory-replaced CCDs, inspection points https://www.chiphell.com/thread-2379452-1-1.html
+- Red Dot Forum: Leica's official M9 upgrade programme (upgraded bodies lack the M9-P hot-shoe engraving; telling them from factory M9-Ps) https://www.reddotforum.com/content/2011/08/leica-m9-upgrade-program-578/
+- Leica firmware release notes: M9/M9-P/M-E share 1.216, M Monochrom separate at 1.022 https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf
+- ePHOTOzine: M Monochrom (CCD) specifications (ISO 320–10000, sapphire screen cover) https://www.ephotozine.com/article/leica-m-monochrom-review-23651

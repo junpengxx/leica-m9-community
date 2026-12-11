@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: SD card error, shutter error, freeze, corrupt files, battery
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** The card → battery → restart order and the error-message table apply to all four. Differences: the firmware version numbers at the end (1.174 / 1.176 / 1.196 etc.) belong only to the firmware shared by the M9 / M9-P / M-E — the M Monochrom runs different firmware with different version numbers, do not flash by these numbers; the M-E has no USB port, so USB-related checks do not apply to it.
+
 **In short: swap card, swap battery, restart — most "faults" are card or power, not a dead body.**
 
 ## General rule: keep the order

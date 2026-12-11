@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: corrosion, delamination, shutter count, rangefinder patch, focus error, buying used
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version)** (the red-edge page covers only the colour models M9 / M9-P / M-E — the M Monochrom has no colour and cannot show red edge; each page is labelled at the top).
+
 - [CCD corrosion check](ccd-corrosion.md): one sky photo gives a first judgement
 - [Shutter count](shutter-count.md): NumExposures in the hidden menu
 - [Rangefinder check](rangefinder-check.md): first judge whether it's accurate, then decide on repair vs. adjusting it yourself

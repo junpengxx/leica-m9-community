@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: 6-bit coding, lens detection, manual lens selection, vignetting, UV/IR
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** All four have 6-bit detection with Auto / Manual / Off, set the same way. Difference: the M Monochrom has no colour filter array, so the lens data only corrects vignetting (plus EXIF recording and flash linkage) — there is no edge colour shift to fix. Every passage below about colour shift, red edge, or UV/IR filters causing a cast applies only to the colour models (M9 / M9-P / M-E); do not fit a UV/IR filter on the M Monochrom to chase a colour cast.
+
 **In short: coded lens → Auto; uncoded older lens → select it manually.
 Get a wide-angle wrong and vignetting and colour shift are both wrong.**
 
@@ -157,3 +159,4 @@ Most M-mount lenses fit, but the manual lists exceptions: the Hologon 15mm f/8, 
 - yukosteel: 3D-printable 6-bit coding template (STL) and coding overview:
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - Listed in this archive: [uncoded lens-metadata fixer](../03-repair-tools/uncoded.md) (rewrites borrowed-code lens names in DNG files)
+- M Monochrom manual (menu includes Lens detection, 6-bit coding recognition): https://manualmachine.com/leica/10771/1339199-user-manual/

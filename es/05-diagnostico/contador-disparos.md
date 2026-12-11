@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: contador de disparos, menú oculto, menú de servicio, NumExposures, CCD ID
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** Hay registro de acceso al menú oculto y lectura de NumExposures en las cuatro; el método es el mismo. Diferencia: los ajustes de calibración internos (p. ej. Colour Shading en los modelos en color) varían según modelo y firmware: en cualquiera de ellas, mira solo el contador y no cambies nada.
+
 **En resumen: los menús normales de la M9 no muestran contador; lee NumExposures en Body Debug Data dentro del menú oculto — solo mirar, no cambiar nada, y apagar.**
 
 ## Contexto: por qué está escondido

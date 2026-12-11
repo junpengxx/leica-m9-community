@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: codificación 6-bit, detección de objetivo, selección manual, viñeteo, UV/IR
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** Las cuatro tienen detección 6-bit con Auto / Manual / Off, que se ajusta igual. Diferencia: la M Monochrom no tiene filtro de color, así que los datos del objetivo solo corrigen el viñeteo (más el registro EXIF y el enlace con el flash); no hay dominante de borde que corregir. Todo lo que abajo habla de dominante de color, borde rojo o filtros UV/IR que tiñen vale solo para los modelos en color (M9 / M9-P / M-E); no pongas un filtro UV/IR en la M Monochrom buscando corregir un tinte.
+
 **En resumen: objetivo codificado → Auto; objetivo antiguo sin código →
 selección manual. Con un gran angular equivocado fallan viñeteo y color.**
 
@@ -166,3 +168,4 @@ La mayoría de objetivos M encajan, pero el manual lista excepciones: el Hologon
 - yukosteel: plantilla de codificación 6-bit imprimible en 3D (STL) y resumen del sistema:
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - Incluido en este archivo: [uncoded, corrección de metadatos de objetivo](../03-herramientas-reparacion/uncoded.md) (reescribe el nombre de objetivo prestado en los DNG)
+- Manual de la M Monochrom (el menú incluye Lens detection, reconocimiento por codificación 6-bit): https://manualmachine.com/leica/10771/1339199-user-manual/

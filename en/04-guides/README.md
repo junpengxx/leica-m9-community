@@ -13,7 +13,9 @@
 - [Sensor cleaning](sensor-cleaning.md): blower first; never wet-wipe a corroded sensor
 - [Body and lens serial number lookup](serial-number-lookup.md): date a body or lens by batch, with lookup sites
 - [M8 or M9: which to choose](m8-vs-m9.md): crop, UV/IR filters and corrosion compared
+- [Five CCD models compared](five-ccd-models-compared.md): M9/M9-P/M-E/MM/M8 side by side, shared CCD technology
 - [Exposure and metering](exposure-metering.md): centre-weighted metering, bright add / dark subtract, metering lock
+- [M Monochrom guide](m-monochrom-guide.md): no Bayer array, B&W filters, blown highlights are gone
 - [Lens adapters and third-party lenses](lens-adapters-third-party.md): LTM ring frameline types, manual lens selection
 - [Long-term storage and humidity](storage-humidity.md): battery out, 40–50% humidity, fungus checks
 - [Repair channels and process](repair-service.md): no official CCD swaps; third-party cover glass

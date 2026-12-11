@@ -4,6 +4,8 @@
 
 [返回首页](../README.md) ｜ 关键词：脱膜、传感器腐蚀、白斑、CCD ID、二手 M9
 
+> **适用机型：M9 / M9-P / M-E / M Monochrom（CCD 版）。** 四台都会脱膜——M Monochrom 同样有盖板玻璃腐蚀问题（徕卡 2014 年官方声明点名的就是这四台，见文末来源），不是只有彩色机才有。差异只在自查参数：下文「ISO 设为最低（160）」是彩色三台的基准 ISO；M Monochrom 基准 ISO 是 320（160 是下拉档），用 320 拍即可，判读方法相同。
+
 **一句话结论：小光圈拍一张虚焦的蓝天或浅色墙，放大到 100% 看到带白色光晕、清洁后也不消失的斑点，基本就是脱膜；只有深色小点多半是灰尘。**
 
 ## 背景：这是什么问题
@@ -122,3 +124,5 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
 - Kolari Vision，CCD ID 15/16 说明与盖板玻璃腐蚀机理：https://kolarivision.com/product/leica_m9_repair/
 - 2020 年 8 月 CCD 停产报道：https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
 - 8 Camera（伦敦）：M9 传感器腐蚀拆解实录与买前自查（2026-11-30）：https://8camera.com/stories/leica-m9-sensor-corrosion
+- 徕卡 2014 年 12 月官方声明原文（点名 M9 / M9-P / M Monochrom / M-E 四台均有传感器玻璃腐蚀）：https://leicarumors.com/2014/12/10/leica-cameras-official-response-on-the-m9-sensor-white-spotscorrosion-issue.aspx/
+- Imaging Resource，徕卡承认 M 系传感器腐蚀（受影响机型含 M Monochrom）：https://www.imaging-resource.com/news/leica-acknowledges-m-series-sensor-corrosion-issues-will-replace-affected-s/

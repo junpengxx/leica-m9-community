@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: dry cabinet, humidity, lens fungus, battery storage
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** Storage and humidity practice is the same for all four; every one's cover glass dislikes damp and can corrode, with no model differences.
+
 **In short: Three things for storage: battery out and stored separately, humidity held at 40–50%, and power it up every few months. A camera bag is not storage.**
 
 ## Background

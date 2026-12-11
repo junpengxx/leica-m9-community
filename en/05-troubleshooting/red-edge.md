@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: red edge, Italian flag, colour shading, wide-angle cast
 
+> **Applies to: M9 / M9-P / M-E (the colour models). Not applicable to the M Monochrom (CCD version)**: it has no Bayer/colour filter array and records luminance only, so the red-one-side, cyan-the-other red edge cannot occur (see Sources). Wide-angles on the M Monochrom still vignette and lens detection still matters — but it corrects vignetting only, there is no colour shift to fix; if brightness is clearly asymmetric left-to-right, check lens detection and the lens itself instead of following this page's colour-shift flow.
+
 **In short: red on one side, cyan on the other usually means the wide-angle lens model is set wrong — fix lens detection before post-processing.**
 
 ## The symptom
@@ -115,3 +117,5 @@ that matter are **focal length, lens design, and the lens-detection setting**.
 - Older ultra-wides' left–right cast on the M9, with examples: https://www.kenrockwell.com/leica/m9/lens-compatibility.htm
 - GetDPI forum, community experience on coding third-party wides as nearby Leica models and CornerFix: https://forum.getdpi.com/forum/index.php?threads/how-to-remove-color-shift-and-keep-vignetting.41259/
 - Listed in this archive: [CornerFix wide-angle colour-shift correction](../03-repair-tools/cornerfix.md) (flat-field correction tool page)
+- 3d-kraft ultra-wide tests (M Monochrom has no Bayer colour filter array, so colour shift is absent by default; vignetting remains): https://www.3d-kraft.com/index.php?option=com_content&view=article&id=148&catid=40&Itemid=2
+- M Monochrom manual/technical data (no colour filters, records luminance only): https://manualmachine.com/leica/10771/1339199-user-manual/

@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: armario seco, humedad, hongos en objetivos, batería
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD).** El almacenamiento y el control de humedad son iguales para las cuatro; el cristal protector de todas teme la humedad y puede corroerse, sin diferencias entre modelos.
+
 **En resumen: Tres cosas para guardar: batería fuera y aparte, humedad entre 40–50 % y encenderla cada pocos meses. La bolsa de cámara no es un almacén.**
 
 ## Antecedentes

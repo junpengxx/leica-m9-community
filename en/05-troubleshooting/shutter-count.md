@@ -4,6 +4,8 @@
 
 [Back to home](../README.md) | Keywords: shutter count, hidden menu, service menu, NumExposures, CCD ID
 
+> **Applies to: M9 / M9-P / M-E / M Monochrom (CCD version).** Entry to the hidden menu and reading NumExposures are recorded on all four; the method is the same. Difference: the calibration items inside (e.g. Colour Shading on the colour models) vary by model and firmware — on any of them, look at the count only and change nothing.
+
 **In short: the M9's normal menus show no shutter count; read NumExposures under Body Debug Data in the hidden menu — look only, change nothing, then power off.**
 
 ## Background: why it is hidden

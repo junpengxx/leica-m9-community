@@ -4,6 +4,8 @@
 
 [Volver al inicio](../README.md) | Palabras clave: corrosión, deslaminación, contador de disparos, parche telemétrico, error de enfoque, compra de segunda mano
 
+> **Modelos aplicables: M9 / M9-P / M-E / M Monochrom (versión CCD)** (la página del borde rojo cubre solo los modelos en color M9 / M9-P / M-E; la M Monochrom no tiene color y no puede mostrar borde rojo; cada página lleva su nota al principio).
+
 - [Comprobación de corrosión del CCD](corrosion-ccd.md): una foto del cielo da un primer juicio
 - [Contador de disparos](contador-disparos.md): NumExposures en el menú oculto
 - [Comprobación del telémetro](comprobar-telemetro.md): primero juzga si es preciso, luego decide entre reparación o ajuste propio

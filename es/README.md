@@ -49,16 +49,18 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 <table>
 <tr><th>Categoría</th><th>Nombre</th><th>Descripción</th></tr>
-<tr><td rowspan="4" valign="middle">Compra y revisión</td><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
+<tr><td rowspan="5" valign="middle">Compra y revisión</td><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
 <tr><td><a href="04-guias/m9-m9p-me.md">M9 / M9-P / M-E: cuál elegir</a></td><td>Diferencias entre los tres cuerpos y cuál comprar</td></tr>
 <tr><td><a href="04-guias/m8-o-m9.md">M8 o M9: cuál elegir</a></td><td>Recorte, filtros y corrosión: las tres diferencias clave</td></tr>
+<tr><td><a href="04-guias/comparativa-cinco-modelos-ccd.md">Comparativa de los cinco modelos CCD</a></td><td>M9/M9-P/M-E/MM/M8 en paralelo y tecnología CCD común</td></tr>
 <tr><td><a href="04-guias/numero-de-serie.md">Consulta de número de serie (cuerpo y objetivo)</a></td><td>Introduce el número de serie para ver año y modelo; 6 sitios de consulta</td></tr>
-<tr><td rowspan="8" valign="middle">Uso</td><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
+<tr><td rowspan="9" valign="middle">Uso</td><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
 <tr><td><a href="04-guias/tarjetas-sd.md">Elegir tarjeta SD</a></td><td>Solo SDHC, 32 GB o menos</td></tr>
 <tr><td><a href="04-guias/bateria-cargador.md">Batería y cargador</a></td><td>Batería BP-SCL1, cargador 14470</td></tr>
 <tr><td><a href="04-guias/deteccion-objetivo-6bit.md">Detección de objetivo y codificación 6-bit</a></td><td>Elige el modelo a mano en objetivos antiguos; evita borde rojo y viñeteo</td></tr>
 <tr><td><a href="04-guias/limpieza-sensor.md">Limpieza del sensor</a></td><td>Del soplador a la limpieza húmeda; precauciones con sensores corroídos</td></tr>
 <tr><td><a href="04-guias/exposicion-medicion.md">Exposición y medición</a></td><td>Medición ponderada al centro; claro suma, oscuro resta</td></tr>
+<tr><td><a href="04-guias/guia-m-monochrom.md">Guía de la M Monochrom</a></td><td>Sin matriz Bayer, filtros B/N, protege las altas luces</td></tr>
 <tr><td><a href="04-guias/adaptadores-objetivos-terceros.md">Adaptadores y objetivos de terceros</a></td><td>Anillos LTM, codificación y acoplamiento</td></tr>
 <tr><td><a href="04-guias/almacenamiento-humedad.md">Almacenamiento y humedad</a></td><td>Batería fuera, humedad 40–50 %</td></tr>
 <tr><td rowspan="6" valign="middle">Diagnóstico</td><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
@@ -119,7 +121,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 - **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
 - **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
 - **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos: Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9 / FixBadPixels, reparación en posproducción / libgphoto2, biblioteca de conexión / M9 USB-Tethertool / CornerFix, corrección de color en gran angular / uncoded, corrección de metadatos de objetivo
-- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / lista de segunda mano / M9 / M9-P / M-E / detección de objetivo 6-bit / limpieza del sensor / número de serie / M8 o M9 / exposición y medición / adaptadores y objetivos de terceros / almacenamiento y humedad / canales de reparación
+- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / lista de segunda mano / M9 / M9-P / M-E / detección de objetivo 6-bit / limpieza del sensor / número de serie / M8 o M9 / exposición y medición / guía de la M Monochrom / adaptadores y objetivos de terceros / almacenamiento y humedad / canales de reparación
 - **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro / borde rojo / errores comunes
 - **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.): leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
 - **[07-enlaces](07-enlaces/README.md)**: páginas oficiales de descarga, manuales, foros, reparaciones

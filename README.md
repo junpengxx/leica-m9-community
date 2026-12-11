@@ -49,16 +49,18 @@
 
 <table>
 <tr><th>分类</th><th>名称</th><th>简短描述</th></tr>
-<tr><td rowspan="4" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
+<tr><td rowspan="5" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
 <tr><td><a href="04-新手指南/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>三机区别对比，买哪台</td></tr>
 <tr><td><a href="04-新手指南/M8与M9怎么选.md">M8 与 M9 怎么选</a></td><td>裁切/滤镜/脱膜三项核心区别</td></tr>
+<tr><td><a href="04-新手指南/五机型总对比.md">五机型总对比</a></td><td>M9/M9-P/M-E/MM/M8 五台 CCD 并列对比与共通技术</td></tr>
 <tr><td><a href="04-新手指南/编号查询.md">机身与镜头编号查询</a></td><td>输编号查年份型号，6 个站点</td></tr>
-<tr><td rowspan="8" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
+<tr><td rowspan="9" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
 <tr><td><a href="04-新手指南/SD卡怎么选.md">SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
 <tr><td><a href="04-新手指南/电池与充电器.md">电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
 <tr><td><a href="04-新手指南/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
 <tr><td><a href="04-新手指南/传感器清洁.md">传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
 <tr><td><a href="04-新手指南/曝光与测光.md">曝光与测光</a></td><td>中央重点测光，白加黑减</td></tr>
+<tr><td><a href="04-新手指南/M-Monochrom使用要点.md">M Monochrom 使用要点</a></td><td>无拜耳阵列，黑白滤镜，高光保命</td></tr>
 <tr><td><a href="04-新手指南/镜头转接与副厂镜头.md">镜头转接与副厂镜头</a></td><td>LTM 转接环、副厂编码与联动</td></tr>
 <tr><td><a href="04-新手指南/长期存放与防潮.md">长期存放与防潮</a></td><td>电池取出，湿度 40–50%</td></tr>
 <tr><td rowspan="6" valign="middle">故障自查</td><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
@@ -119,7 +121,7 @@
 - **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
 - **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
 - **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：M9 亮点坏线简单修复工具 / FixBadPixels 后期坏点修复 / libgphoto2 联机库 / M9 USB-Tethertool 联机工具 / CornerFix 广角偏色校正 / uncoded 镜头元数据修正
-- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器 / 二手验机清单 / M9 / M9-P / M-E 怎么选 / 镜头识别与 6-bit 编码 / 传感器清洁 / 机身与镜头编号查询 / M8 与 M9 怎么选 / 曝光与测光 / 镜头转接与副厂镜头 / 长期存放与防潮 / 维修渠道与送修流程
+- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器 / 二手验机清单 / M9 / M9-P / M-E 怎么选 / 镜头识别与 6-bit 编码 / 传感器清洁 / 机身与镜头编号查询 / M8 与 M9 怎么选 / 五机型总对比 / 曝光与测光 / M Monochrom 使用要点 / 镜头转接与副厂镜头 / 长期存放与防潮 / 维修渠道与送修流程
 - **[05-故障自查](05-故障自查/README.md)**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查 / 红移与广角偏色 / 常见报错自查
 - **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）：leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
 - **[07-资料链接](07-资料链接/README.md)**：官方下载页、说明书、论坛、维修
