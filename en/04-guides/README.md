@@ -1,0 +1,7 @@
+# 04 · User Guides
+
+[Back to home](../README.md) | Keywords: beginner, getting started, update, SD card, battery
+
+- [Firmware update steps](firmware-update.md): follow them step by step, about 3 minutes
+- [Choosing an SD card](sd-cards.md): SD / SDHC only, 32 GB maximum
+- [Battery and charger](battery-charger.md): BP-SCL1 (14464) + 14470 — don't buy the wrong one

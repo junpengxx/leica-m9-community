@@ -1,0 +1,52 @@
+# Contributing and Corrections
+
+[Back to home](README.md)
+
+You don't need to know programming to contribute: on the GitHub repository
+page, click **Issues** → **New issue**, write it down and post it. The
+maintainer will work it into the text.
+
+Welcome: corrections, first-hand experience (SD card models, repair shops,
+prices), additional resource links, and firmware information (version, date,
+file size, checksum, source).
+
+A few rules:
+
+1. **Facts need sources**: official documents, forum posts, or your own test
+   records. Mark anything unverified as "unverified".
+2. **Never guess numbers**: checksums, dates and part numbers — better to
+   write "to add" than to guess.
+3. **Firmware files**: the upload method is still to be confirmed by the
+   maintainer; until then, don't attach .upd files to issues. Firmware
+   information and official links are always welcome.
+4. **Don't upload copyrighted files such as manuals**; an official link is
+   enough.
+5. Write with ordinary users in mind: use as little jargon as possible, and
+   explain it in a sentence when you must.
+6. **Bilingual sync**: this archive is maintained in Chinese and English in
+   parallel. Any content change must update both versions — change one
+   place, change both. Contributions may be submitted in one language only;
+   the maintainer will add the other version.
+
+## Contributing a tool / community firmware
+
+Each tool and each firmware gets its own page; templates are in the
+respective directories: `02-community-firmware/template-community-firmware.md`
+and `03-repair-tools/template-repair-tool.md` (Chinese templates:
+`02-社区固件/模板-社区固件页.md`, `03-修复工具/模板-修复工具页.md`).
+When contributing, please provide everything: author, original release link,
+version, supported models/systems, usage steps, sample images, known issues.
+
+Copyright is handled in three tiers:
+
+1. **Open source with a licence**: this archive introduces it and links to
+   the original repository, following its licence.
+2. **Author explicitly agrees to redistribution**: the file may be archived
+   here, with the author's copyright stated on the page and the original
+   link kept; the permission record (private messages/email) is kept by the
+   maintainer and no personal information is published.
+3. **Author unreachable or has not agreed**: introduction and original link
+   only; no files are copied. Stating copyright without granting permission
+   does not count as permission to redistribute.
+
+Authors claiming, updating or removing their own work are handled first.

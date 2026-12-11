@@ -1,0 +1,45 @@
+# 03 · Repair Tools (hot pixels / dead pixels / bad lines)
+
+[Back to home](../README.md) | Keywords: hot pixel repair, dead pixel, bad line, red dot, vertical line, masking
+
+Bright spots, red dots or vertical lines at fixed positions in your photos
+are usually CCD dead pixels / bad lines. This section lists small tools by
+community authors that help with these problems.
+
+## First, tell the two kinds of tool apart
+
+| Type | What it does | Risk |
+|---|---|---|
+| Post-processing repair tools | Fix dead pixels / bad lines in already-shot DNG/JPEG files on a computer | Low: doesn't touch the camera; back up originals first |
+| In-camera masking tools | Write the dead-pixel coordinates into the camera/firmware so future photos avoid them automatically | High: modifies internal camera data; read the instructions and rollback method carefully first |
+
+Not sure which problem you have? First see the
+[CCD corrosion check](../05-troubleshooting/ccd-corrosion.md) to tell
+corrosion spots from dead pixels; bright red/white spots at fixed positions,
+more obvious at high ISO and sometimes trailing into a vertical line, look
+more like dead pixels / bad lines.
+
+## Listed
+
+| Tool | Author | Type | Systems | Download | Status |
+|---|---|---|---|---|---|
+| [M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md) | Dabuliuxiansen | In-camera masking (writes the defect table, high risk) | Runs locally in a browser on Win/macOS/Linux | Original release: Xiaohongshu link on the tool page; ZIP will be provided in this repo's Releases once redistribution permission is confirmed | Introduction listed, awaiting author's permission |
+| Dead-pixel repair | To add | To verify | To verify | To add | To be listed |
+
+## Listing principles (copyright)
+
+- One page per tool: author, original release link, copyright statement,
+  version, file size, checksum, usage steps (with images), before/after
+  comparison, known issues.
+- **Stating copyright is not the same as granting redistribution rights.**
+  Before a file is re-hosted in this repository, the author's explicit
+  agreement must be obtained; if the author can't be reached or hasn't
+  agreed, only an introduction and the author's original links (including
+  the original Baidu Netdisk link) are given, and no files are copied.
+- Authors who want to claim, update or remove their own tool: open an issue
+  to contact the maintainer; these are handled first.
+
+## Want to contribute your tool?
+
+See [Contributing](../CONTRIBUTING.md), or send the maintainer your details
+following the [repair tool page template](template-repair-tool.md).

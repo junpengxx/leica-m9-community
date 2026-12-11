@@ -1,0 +1,89 @@
+# M9 Hot-Pixel / Bad-Line Repair Tool
+
+[Back to repair tools list](README.md) | [Back to home](../README.md)
+Keywords: hot pixel repair, bad line, defect table, dark frame, eeprom, in-camera masking
+
+In one line: shoot dark-frame DNGs, the tool locates hot pixels and vertical
+lines in the browser on your own computer, and generates a package that
+writes the results back into your own camera's defect table. **This is an
+in-camera masking tool, not photo retouching.**
+
+| Item | Details |
+|---|---|
+| Author | Dabuliuxiansen (Xiaohongshu) |
+| Original release | Xiaohongshu post "徕卡M9系列亮点坏线简易清除工具" (Leica M9 hot-pixel / bad-line simple removal tool) https://xhslink.com/o/JjZ9Ot4ayn ; author's Baidu Netdisk https://pan.baidu.com/s/1NnBfCab1aNPdpNU_7U6c3A?pwd=iu6r (extraction code iu6r) |
+| Copyright and permission | Copyright belongs to the original author; redistribution permission for this archive: awaiting the author's confirmation. Until confirmed, this page is an introduction only — download via the original release channels |
+| Type | In-camera masking (writes the camera's EEPROM defect table) |
+| How it runs | Single-file HTML; double-click to open in a browser on Windows / macOS / Linux; runs entirely locally |
+| Files | LeicaM9HotPixelRepair.html (92,060 bytes); archive LeicaM9HotPixelRepair.zip (31,481 bytes, containing the same HTML) |
+| SHA-256 (measured by the maintainer on 2026-12-11) | HTML: 79d5fc3c47912993b8c3bd08e11177e2a586b29eb3cb34e16ab938ee393a75d8 ; ZIP: 7c7b51c5c6c1be4203f227b0b51e2bc85fb51591d490e5a3092c2ed9cb182d8e |
+| Risk level | **High**: overwrites the whole EEPROM. You must first back up your own camera's baseline eeprom.bin and work with a full battery; rollback method below |
+
+> Maintainer's check (2026-12-11): this HTML has no external resource
+> references and no network-request code, consistent with the author's
+> statement that it uploads no data and runs locally. Processing four DNGs
+> of about 36 MB each needs roughly 1 GB of memory at peak — do it on a
+> computer.
+
+## The principle in one line
+
+The M9 firmware has a debug channel: put `M9DbgCmd.ini` in the SD card root
+and the camera executes its commands line by line at power-on. The tool uses
+this to export/write back the defect table (eeprom.bin, 262,144 bytes); hot
+pixels are appended to segment A, vertical lines are written into segment D
+(each with 4 overwrites), and the factory records are kept.
+
+## Usage steps (summary of the instructions inside the author's tool)
+
+Preparation: lens cap on tight, uncompressed DNG, aperture F11, ISO 800,
+camera held steady; shoot dark frames of **2 × 1 second + 2 × 8 seconds**,
+in order (1-second ones first, then 8-second ones, while the sensor is
+still cool). If the body is already warm, shoot two extra 8-second frames.
+
+1. **Export your own camera's baseline**: download `M9DbgCmd.ini` from the
+   tool, put it in the SD card root, insert the card and power on; when the
+   buzzer plays "Popcorn" the command has run — wait for the tune to finish
+   (about 8 seconds), then 2 more seconds, power off and remove the card.
+   The extra `eeprom.bin` now on the card is the baseline; **copy it to your
+   computer immediately — it is your only rollback basis.** Every camera's
+   defect table is unique; never use someone else's bin as a base.
+2. **Import the baseline and dark-frame DNGs**: in the tool page, import
+   eeprom.bin and the four dark frames in turn (M9 uncompressed DNG,
+   5216×3472, about 36 MB each).
+3. **Detect**: click "开始检测" (Start detection); the offset and
+   vertical-line sensitivity normally don't need changing.
+4. **Generate the write package**: you can render a simulated preview first
+   to see what remains after writing; after generating, download the two
+   files to the card root and power on with a full battery to perform the
+   write. The write overwrites the whole table; losing power halfway leaves
+   a half-written state.
+5. **Second write**: use as the baseline the eeprom.bin from the package you
+   last wrote into the camera — do not use one freshly read back from the
+   camera (the read-back table is already empty with CRC zeroed, and would
+   lose what you already fixed).
+
+## Rollback
+
+Rename the baseline archived in step 1 to `eeprom.bin`, put it in the card
+root, keep the ini as `ep l 0 0`, and power on to restore.
+
+## Known cautions
+
+- Dark-current noise in a warm camera drowns out weak hot pixels; shoot
+  dark frames with a cold camera.
+- A single interpolation pass removes only about 80%; the tool adds extra
+  records for points still detected (up to 4 times).
+- The author warns this is a test version: hot-pixel capture on the
+  monochrome MM may mark points incorrectly for lack of samples; MM users
+  should be careful.
+- The steps on this page are a summary; read the full instructions inside
+  the tool page before operating.
+
+## Copyright statement
+
+This tool is the work of its author, Dabuliuxiansen, and copyright belongs
+to the author; in the original release the author states it is a free tool,
+drawing on public GitHub information and built with the help of AI tools,
+and no explicit open-source licence was found. This page is a community
+introduction; original release links are in the table above. Authors who
+want to claim, update or remove their work, please contact the maintainer.
