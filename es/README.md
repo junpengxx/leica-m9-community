@@ -1,18 +1,55 @@
 [中文](../README.md) | [English](../en/README.md) | Español
 
-# Archivo comunitario Leica M9
+<h1 align="center">Archivo comunitario Leica M9</h1>
+
+<p align="center">
+  <strong>Leica M9 / M9-P / M-E / M Monochrom — todo en un solo sitio</strong><br>
+  Firmware oficial · firmware de película comunitario · reparación de píxeles calientes · corrosión CCD · contador de disparos · guías
+</p>
+
+<p align="center">
+  <img src="../assets/banner.svg" alt="Archivo comunitario Leica M9 — Leica M9 firmware download, actualizar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/firmware-1.216-red" alt="Firmware oficial más reciente 1.216">
+  <img src="https://img.shields.io/badge/models-M9%20%7C%20M9--P%20%7C%20M--E%20%7C%20M%20Monochrom-black" alt="Leica M9, M9-P, M-E, M Monochrom">
+  <img src="https://img.shields.io/badge/languages-%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20Espa%C3%B1ol-blue" alt="中文 English Español">
+  <img src="https://img.shields.io/badge/community-unofficial-grey" alt="Archivo comunitario no oficial">
+</p>
+
+<p align="center">
+  <a href="01-firmware/README.md"><strong>Firmware</strong></a> ·
+  <a href="02-firmware-comunitario/README.md"><strong>Firmware de película</strong></a> ·
+  <a href="03-herramientas-reparacion/README.md"><strong>Herramientas</strong></a> ·
+  <a href="04-guias/README.md"><strong>Guías</strong></a> ·
+  <a href="05-diagnostico/README.md"><strong>Diagnóstico</strong></a> ·
+  <a href="06-investigacion/README.md"><strong>Investigación</strong></a> ·
+  <a href="08-preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
+</p>
 
 Biblioteca de recursos para usuarios de la M9 / M9-P / M-E: firmware
 oficial, firmware comunitario con aspecto de película, herramientas de
 reparación de píxeles calientes / muertos / líneas defectuosas, guías de
 uso y comprobaciones de diagnóstico.
 
+> [!IMPORTANT]
 > Antes de nada: este es un archivo comunitario no oficial, no una página
 > de Leica. El firmware oficial más reciente es el **1.216**. La batería es
 > la **BP-SCL1 (14464)** y el cargador el **14470**: no compres por error
 > la BP-SCL2 de la M240.
 
+## Contenido
+
+- [Quiero... (empieza aquí)](#quiero-empieza-aquí)
+- [Directorio completo](#directorio-completo)
+- [Autores y participación](#autores-y-participación)
+- [Palabras clave](#palabras-clave)
+
 ## Quiero... (empieza aquí)
+
+Sin rebuscar en carpetas: encuentra lo que quieres hacer y entra directo;
+el autor y el enlace original están en la misma fila.
 
 | Quiero... | Página | Autor | Original |
 |---|---|---|---|
@@ -37,16 +74,16 @@ uso y comprobaciones de diagnóstico.
 
 ## Directorio completo
 
-- **01-firmware**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
-- **02-firmware-comunitario**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
-- **03-herramientas-reparacion**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos
-- **04-guias**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador
-- **05-diagnostico**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro
-- **06-investigacion**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.)
-- **07-enlaces**: páginas oficiales de descarga, manuales, foros, reparaciones
-- **08-preguntas-frecuentes**: preguntas frecuentes en una página
-- **CONTRIBUTING.md**: cómo contribuir, corregir o reclamar tu obra
-- **AVISO.md**: aviso de copyright y responsabilidad
+- **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
+- **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
+- **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos
+- **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador
+- **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro
+- **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.)
+- **[07-enlaces](07-enlaces/README.md)**: páginas oficiales de descarga, manuales, foros, reparaciones
+- **[08-preguntas-frecuentes](08-preguntas-frecuentes.md)**: preguntas frecuentes en una página
+- **[CONTRIBUTING.md](CONTRIBUTING.md)**: cómo contribuir, corregir o reclamar tu obra
+- **[AVISO.md](AVISO.md)**: aviso de copyright y responsabilidad
 
 ## Autores y participación
 
@@ -64,6 +101,23 @@ proyectos en sus propios repositorios para apoyarlos.
 autor de una herramienta/firmware y quieres reclamar o retirar tu obra?
 Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
 Este archivo se mantiene en chino, inglés y español en paralelo; las tres
-versiones se mantienen sincronizadas.
+versiones se mantienen sincronizadas. Versión en chino: [../README.md](../README.md),
+versión en inglés: [../en/README.md](../en/README.md).
 
-Palabras clave: Leica M9, M9-P, M-E, firmware, 1.216, simulación de película, reparación de píxeles calientes, píxel muerto, línea defectuosa, corrosión CCD, contador de disparos, tarjeta SD, batería
+## Palabras clave
+
+Leica M9, M9-P, M-E, M Monochrom, firmware, 1.216, actualizar firmware Leica M9,
+descargar firmware Leica M9, simulación de película, firmware de película,
+reparación píxeles calientes, píxel muerto, línea defectuosa, corrosión CCD,
+deslaminación CCD, contador de disparos, tarjeta SD, batería Leica M9,
+cargador Leica M9, BP-SCL1, 14470, calibración del telémetro;
+Leica M9 firmware download, Leica M9 firmware update, hot pixel repair,
+CCD corrosion, shutter count;
+徕卡 M9 固件下载、胶片固件、亮点修复、CCD 脱膜、快门数
+
+---
+
+<p align="center">
+  ⭐ Si te ha servido, dale una <strong>estrella (Star)</strong> para que más usuarios de la M9 lo encuentren ·
+  <a href="CONTRIBUTING.md">Contribuir / corregir / reclamar tu obra</a>
+</p>

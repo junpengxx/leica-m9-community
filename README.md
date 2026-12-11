@@ -1,16 +1,51 @@
 中文 | [English](en/README.md) | [Español](es/README.md)
 
-# 徕卡 M9 中文社区存档
+<h1 align="center">徕卡 M9 社区存档</h1>
+
+<p align="center">
+  <strong>Leica M9 / M9-P / M-E / M Monochrom 一站式资料库</strong><br>
+  官方固件 firmware · 社区胶片固件 · 亮点修复 · CCD 脱膜/腐蚀自查 · 快门数 · 新手指南
+</p>
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/firmware-1.216-red" alt="Latest official firmware 1.216">
+  <img src="https://img.shields.io/badge/models-M9%20%7C%20M9--P%20%7C%20M--E%20%7C%20M%20Monochrom-black" alt="Leica M9, M9-P, M-E, M Monochrom">
+  <img src="https://img.shields.io/badge/languages-%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20Espa%C3%B1ol-blue" alt="中文 English Español">
+  <img src="https://img.shields.io/badge/community-unofficial-grey" alt="Unofficial community archive">
+</p>
+
+<p align="center">
+  <a href="01-固件下载/README.md"><strong>固件下载</strong></a> ·
+  <a href="02-社区固件/README.md"><strong>胶片固件</strong></a> ·
+  <a href="03-修复工具/README.md"><strong>修复工具</strong></a> ·
+  <a href="04-新手指南/README.md"><strong>新手指南</strong></a> ·
+  <a href="05-故障自查/README.md"><strong>故障自查</strong></a> ·
+  <a href="06-研究工具/README.md"><strong>研究项目</strong></a> ·
+  <a href="08-常见问题.md"><strong>常见问题</strong></a>
+</p>
 
 给 M9 / M9-P / M-E 用户用的中文资料库：官方固件、社区胶片滤镜固件、
 亮点/坏点/坏线修复工具、使用指南、故障自查。
 
-
+> [!IMPORTANT]
 > 先说清：这是民间社区存档，不是徕卡官方网站。
 > 官方最新固件是 **1.216**。电池是 **BP-SCL1（14464）**，充电器是 **14470**，
 > 不要买成 M240 的 BP-SCL2。
 
+## 目录
+
+- [我想……（点这里）](#我想点这里)
+- [全部目录](#全部目录)
+- [作者与参与](#作者与参与)
+- [关键词](#关键词)
+
 ## 我想……（点这里）
+
+不用翻目录：找到你想做的事，点「去哪一页」直达；作者和原网页都在同一行。
 
 | 我想做什么 | 去哪一页 | 作者 | 原网页 |
 |---|---|---|---|
@@ -35,16 +70,16 @@
 
 ## 全部目录
 
-- **01-固件下载**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
-- **02-社区固件**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
-- **03-修复工具**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明
-- **04-新手指南**：固件升级步骤 / SD 卡怎么选 / 电池与充电器
-- **05-故障自查**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查
-- **06-研究工具**：M9 研究项目收录（固件逆向、色彩研究等）
-- **07-资料链接**：官方下载页、说明书、论坛、维修
-- **08-常见问题**：一页查完常见问题
-- **CONTRIBUTING.md**：投稿、纠错、作者认领怎么发
-- **声明.md**：版权与免责声明
+- **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
+- **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
+- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明
+- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器
+- **[05-故障自查](05-故障自查/README.md)**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查
+- **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）
+- **[07-资料链接](07-资料链接/README.md)**：官方下载页、说明书、论坛、维修
+- **[08-常见问题](08-常见问题.md)**：一页查完常见问题
+- **[CONTRIBUTING.md](CONTRIBUTING.md)**：投稿、纠错、作者认领怎么发
+- **[声明.md](声明.md)**：版权与免责声明
 
 ## 作者与参与
 
@@ -61,4 +96,15 @@
 看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 本仓中文 / English / Español 三语同步维护，改一处改三处；英文版在 [en/](en/README.md)，西班牙语版在 [es/](es/README.md)。
 
-关键词：徕卡 M9、M9-P、M-E、固件、1.216、胶片滤镜、亮点修复、坏点、坏线、CCD 脱膜、快门数、SD 卡、电池
+## 关键词
+
+徕卡 M9、M9-P、M-E、M Monochrom、固件、1.216、胶片滤镜、胶片固件、亮点修复、坏点、坏线、CCD 脱膜、CCD 腐蚀、快门数、SD 卡、电池、BP-SCL1、14470、黄斑对焦；
+Leica M9 firmware download, Leica M9 firmware update, film simulation firmware, hot pixel repair, dead pixel, bad line, CCD corrosion, CCD delamination, shutter count, rangefinder calibration, Leica M9 battery, Leica M9 charger;
+actualizar firmware Leica M9, descargar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos, batería Leica M9, cargador Leica M9
+
+---
+
+<p align="center">
+  ⭐ 觉得有用请点 <strong>Star</strong> 支持，让更多 M9 用户搜到这里 ·
+  <a href="CONTRIBUTING.md">参与贡献 / 纠错 / 作者认领</a>
+</p>
