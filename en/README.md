@@ -48,22 +48,22 @@ guides, and troubleshooting checks.
 ## Guides & Checks
 
 <table>
-<tr><th>Category</th><th>Name</th><th>Type</th></tr>
-<tr><td rowspan="3" valign="middle">Buying &amp; Checking</td><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/m9-m9p-me.md">M9 vs M9-P vs M-E</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/serial-number-lookup.md">Body and lens serial number lookup</a></td><td>[M9 guide]</td></tr>
-<tr><td rowspan="5" valign="middle">Using Your M9</td><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/sd-cards.md">Choosing an SD card</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/battery-charger.md">Battery and charger</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/lens-detection-6bit.md">Lens detection and 6-bit coding</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/sensor-cleaning.md">Sensor cleaning</a></td><td>[M9 guide]</td></tr>
-<tr><td rowspan="5" valign="middle">Troubleshooting</td><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>[M9 check]</td></tr>
-<tr><td><a href="05-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>[M9 check]</td></tr>
-<tr><td><a href="05-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>[M9 check]</td></tr>
-<tr><td><a href="05-troubleshooting/red-edge.md">Red edge and wide-angle colour shift</a></td><td>[M9 check]</td></tr>
-<tr><td><a href="05-troubleshooting/common-errors.md">Common errors: first checks</a></td><td>[M9 check]</td></tr>
-<tr><td rowspan="2" valign="middle">Links &amp; FAQ</td><td><a href="07-links/README.md">Links (manuals / forums / repairs)</a></td><td>[Links]</td></tr>
-<tr><td><a href="08-faq.md">FAQ</a></td><td>[FAQ]</td></tr>
+<tr><th>Category</th><th>Name</th><th>Description</th></tr>
+<tr><td rowspan="3" valign="middle">Buying &amp; Checking</td><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td>Check item by item before buying; corrosion, shutter and rangefinder are musts</td></tr>
+<tr><td><a href="04-guides/m9-m9p-me.md">M9 vs M9-P vs M-E</a></td><td>How the three bodies differ, and which to buy</td></tr>
+<tr><td><a href="04-guides/serial-number-lookup.md">Body and lens serial number lookup</a></td><td>Enter a serial to find year and model; 6 lookup sites</td></tr>
+<tr><td rowspan="5" valign="middle">Using Your M9</td><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td>Step by step to 1.216, without bricking it</td></tr>
+<tr><td><a href="04-guides/sd-cards.md">Choosing an SD card</a></td><td>SDHC only, 32 GB or smaller</td></tr>
+<tr><td><a href="04-guides/battery-charger.md">Battery and charger</a></td><td>BP-SCL1 battery, 14470 charger</td></tr>
+<tr><td><a href="04-guides/lens-detection-6bit.md">Lens detection and 6-bit coding</a></td><td>Pick the model manually for old lenses; avoid red edge and vignetting</td></tr>
+<tr><td><a href="04-guides/sensor-cleaning.md">Sensor cleaning</a></td><td>From blower to wet cleaning; cautions for corroded sensors</td></tr>
+<tr><td rowspan="5" valign="middle">Troubleshooting</td><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>Shoot a white wall stopped down and judge for yourself</td></tr>
+<tr><td><a href="05-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>See the shot count in the hidden menu</td></tr>
+<tr><td><a href="05-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>Check at infinity and at close distance</td></tr>
+<tr><td><a href="05-troubleshooting/red-edge.md">Red edge and wide-angle colour shift</a></td><td>Why edges turn red, and how to fix it</td></tr>
+<tr><td><a href="05-troubleshooting/common-errors.md">Common errors: first checks</a></td><td>SD card, shutter or freeze: what to check first</td></tr>
+<tr><td rowspan="2" valign="middle">Links &amp; FAQ</td><td><a href="07-links/README.md">Links (manuals / forums / repairs)</a></td><td>Manuals, forums and repair resources in one place</td></tr>
+<tr><td><a href="08-faq.md">FAQ</a></td><td>The questions every new owner asks</td></tr>
 </table>
 
 ## Firmware

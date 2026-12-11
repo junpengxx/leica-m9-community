@@ -47,22 +47,22 @@
 ## 指南与自查
 
 <table>
-<tr><th>分类</th><th>名称</th><th>类型</th></tr>
-<tr><td rowspan="3" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/编号查询.md">机身与镜头编号查询</a></td><td>[M9 指南]</td></tr>
-<tr><td rowspan="5" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/SD卡怎么选.md">SD 卡怎么选</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/电池与充电器.md">电池与充电器</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/传感器清洁.md">传感器清洁</a></td><td>[M9 指南]</td></tr>
-<tr><td rowspan="5" valign="middle">故障自查</td><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>[M9 自查]</td></tr>
-<tr><td><a href="05-故障自查/快门数怎么看.md">快门数怎么看</a></td><td>[M9 自查]</td></tr>
-<tr><td><a href="05-故障自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>[M9 自查]</td></tr>
-<tr><td><a href="05-故障自查/红移与广角偏色.md">红移与广角偏色</a></td><td>[M9 自查]</td></tr>
-<tr><td><a href="05-故障自查/常见报错自查.md">常见报错自查</a></td><td>[M9 自查]</td></tr>
-<tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="07-资料链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>[资料]</td></tr>
-<tr><td><a href="08-常见问题.md">常见问题</a></td><td>[FAQ]</td></tr>
+<tr><th>分类</th><th>名称</th><th>简短描述</th></tr>
+<tr><td rowspan="3" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
+<tr><td><a href="04-新手指南/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>三机区别对比，买哪台</td></tr>
+<tr><td><a href="04-新手指南/编号查询.md">机身与镜头编号查询</a></td><td>输编号查年份型号，6 个站点</td></tr>
+<tr><td rowspan="5" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
+<tr><td><a href="04-新手指南/SD卡怎么选.md">SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
+<tr><td><a href="04-新手指南/电池与充电器.md">电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
+<tr><td><a href="04-新手指南/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
+<tr><td><a href="04-新手指南/传感器清洁.md">传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
+<tr><td rowspan="5" valign="middle">故障自查</td><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
+<tr><td><a href="05-故障自查/快门数怎么看.md">快门数怎么看</a></td><td>隐藏菜单看拍摄张数</td></tr>
+<tr><td><a href="05-故障自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>无穷远和近距各验一次</td></tr>
+<tr><td><a href="05-故障自查/红移与广角偏色.md">红移与广角偏色</a></td><td>边缘发红的原因和救法</td></tr>
+<tr><td><a href="05-故障自查/常见报错自查.md">常见报错自查</a></td><td>SD 卡/快门/死机先查什么</td></tr>
+<tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="07-资料链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>说明书、论坛、维修资源汇总</td></tr>
+<tr><td><a href="08-常见问题.md">常见问题</a></td><td>新手最常问的都在这</td></tr>
 </table>
 
 ## 固件
