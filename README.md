@@ -114,10 +114,10 @@
 
 - **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
 - **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
-- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：[M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) / [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md)
-- **[04-新手指南](04-新手指南/README.md)**：[固件升级步骤](04-新手指南/固件升级步骤.md) / [SD 卡怎么选](04-新手指南/SD卡怎么选.md) / [电池与充电器](04-新手指南/电池与充电器.md) / [二手验机清单](04-新手指南/二手验机清单.md) / [M9 / M9-P / M-E 怎么选](04-新手指南/M9-M9P-ME怎么选.md) / [镜头识别与 6-bit 编码](04-新手指南/镜头识别与6bit编码.md) / [传感器清洁](04-新手指南/传感器清洁.md) / [机身与镜头编号查询](04-新手指南/编号查询.md) / [M8 与 M9 怎么选](04-新手指南/M8与M9怎么选.md) / [曝光与测光](04-新手指南/曝光与测光.md) / [镜头转接与副厂镜头](04-新手指南/镜头转接与副厂镜头.md) / [长期存放与防潮](04-新手指南/长期存放与防潮.md) / [维修渠道与送修流程](04-新手指南/维修渠道与送修流程.md)
-- **[05-故障自查](05-故障自查/README.md)**：[CCD 脱膜自查](05-故障自查/CCD脱膜自查.md) / [快门数怎么看](05-故障自查/快门数怎么看.md) / [黄斑对焦自查](05-故障自查/黄斑对焦自查.md) / [红移与广角偏色](05-故障自查/红移与广角偏色.md) / [常见报错自查](05-故障自查/常见报错自查.md)
-- **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）：[leica-m9-firmware](06-研究工具/leica-m9-firmware.md) / [leica-bedrock](06-研究工具/leica-bedrock.md) / [leica-m9-research-public](06-研究工具/leica-m9-research-public.md) / [LeicaHacks](06-研究工具/leicahacks.md) / [AnyCam / OffLineM9](06-研究工具/anycam-offlinem9.md) / [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) / [leica-m-darkroom](06-研究工具/leica-m-darkroom.md) / [m9-simulation](06-研究工具/m9-simulation.md) / [LeicaM8-mod](06-研究工具/leicam8-mod.md) / [leica-m8-firmware](06-研究工具/leica-m8-firmware.md) / [m8-firmware-refresh](06-研究工具/m8-firmware-refresh.md) / [m8raw2dng2](06-研究工具/m8raw2dng2.md) / [m8raw2dng](06-研究工具/m8raw2dng.md)
+- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：M9 亮点坏线简单修复工具 / FixBadPixels 后期坏点修复
+- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器 / 二手验机清单 / M9 / M9-P / M-E 怎么选 / 镜头识别与 6-bit 编码 / 传感器清洁 / 机身与镜头编号查询 / M8 与 M9 怎么选 / 曝光与测光 / 镜头转接与副厂镜头 / 长期存放与防潮 / 维修渠道与送修流程
+- **[05-故障自查](05-故障自查/README.md)**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查 / 红移与广角偏色 / 常见报错自查
+- **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）：leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
 - **[07-资料链接](07-资料链接/README.md)**：官方下载页、说明书、论坛、维修
 - **[08-常见问题](08-常见问题.md)**：一页查完常见问题
 - **[CONTRIBUTING.md](CONTRIBUTING.md)**：投稿、纠错、作者认领怎么发
