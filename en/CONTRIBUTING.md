@@ -29,6 +29,10 @@ A few rules:
    Spanish in parallel. Any content change must update all three versions —
    change one place, change all three. Contributions may be submitted in one
    language only; the maintainer will add the other two versions.
+7. **Guides cover only what makes the M9 different from other cameras**:
+   metering behaviour, CCD traits, menu and handling differences. General
+   photography and post-processing knowledge (composition, basic Lightroom
+   workflow, etc.) is assumed known by M9 users and stays out of this archive.
 
 ## Contributing a tool / community firmware
 

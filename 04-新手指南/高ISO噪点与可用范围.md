@@ -1,5 +1,7 @@
 <p align="center">🇨🇳 中文 | <a href="../en/04-guides/high-iso-noise.md">🇬🇧 English</a> | <a href="../es/04-guias/iso-alto-ruido.md">🇪🇸 Español</a></p>
 
+> **本页已并入[曝光与测光](曝光与测光.md)，不再更新。** M9 相关的 ISO/DNG 特点见该页「ISO 可用范围与 DNG 特点」一节。
+
 # 高 ISO 噪点与可用范围
 
 [返回首页](../README.md) ｜ 关键词：ISO、噪点、条纹、可用上限、欠曝拉回

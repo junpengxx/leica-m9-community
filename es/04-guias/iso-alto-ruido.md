@@ -1,5 +1,7 @@
 <p align="center"><a href="../../04-新手指南/高ISO噪点与可用范围.md">🇨🇳 中文</a> | <a href="../../en/04-guides/high-iso-noise.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
+> **Esta página se ha fusionado en [Exposición y medición](exposicion-medicion.md) y ya no se actualiza.** Para los rasgos ISO/DNG propios de la M9, ver «Rango ISO utilizable y rasgos del DNG» allí.
+
 # Ruido a ISO alto y rango utilizable
 
 [Volver al inicio](../README.md) | Palabras clave: ISO, ruido, bandas, límite utilizable, forzar subexposición

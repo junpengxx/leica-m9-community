@@ -1,5 +1,7 @@
 <p align="center"><a href="../../04-新手指南/DNG后期入门.md">🇨🇳 中文</a> | <a href="../../en/04-guides/dng-processing.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
+> **Esta página se ha fusionado en [Exposición y medición](exposicion-medicion.md) y ya no se actualiza.** Para los rasgos ISO/DNG propios de la M9, ver «Rango ISO utilizable y rasgos del DNG» allí.
+
 # Revelado DNG para principiantes
 
 [Volver al inicio](../README.md) | Palabras clave: DNG, Lightroom, Capture One, balance de blancos, color CCD
@@ -16,7 +18,7 @@ Sin filtro antialiasing: detalle muy nítido, pero los patrones finos (tejidos, 
 
 Carácter de color CCD (experiencia de la comunidad): colores densos, rojos y azules con presencia, piel que tiende al rojo con luz cálida. Ese aspecto es el motivo de compra de mucha gente. Revela con suavidad: poca o ninguna saturación añadida; mejor Intensidad (Vibrance) que Saturación.
 
-El rango dinámico queda por detrás del CMOS moderno: las altas luces quemadas apenas se recuperan y levantar sombras con fuerza trae ruido y bandas (ver [ruido a ISO alto](iso-alto-ruido.md)). Expón algo por debajo y no cuentes con grandes levantados después.
+El rango dinámico queda por detrás del CMOS moderno: las altas luces quemadas apenas se recuperan y levantar sombras con fuerza trae ruido y bandas (ver [ruido a ISO alto](exposicion-medicion.md)). Expón algo por debajo y no cuentes con grandes levantados después.
 
 ## Flujo básico (Lightroom / Capture One)
 

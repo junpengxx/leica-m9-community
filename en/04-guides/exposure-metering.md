@@ -2,7 +2,7 @@
 
 # M9 exposure and metering
 
-[Back to home](../README.md) | Keywords: centre-weighted metering, exposure compensation, histogram, metering lock
+[Back to home](../README.md) | Keywords: centre-weighted metering, exposure compensation, histogram, metering lock, usable ISO range, DNG traits
 
 **In short: The M9 has only strongly centre-weighted metering — no modern multi-zone intelligence. Remember "bright subject: add; dark subject: subtract", meter on the subject first, then compose.**
 
@@ -36,9 +36,33 @@ Modern cameras use multi-zone/evaluative metering with scene and face detection 
 
 The upside is total predictability: the same centre brightness always gives the same exposure. Once "aim the centre at X, add/subtract Y" becomes habit, exposure is steadier than with smart metering (community experience).
 
+## Usable ISO range (community discussion, collected)
+
+No general post-processing workflow here; what follows is the community's long-running consensus, gathered in one place. Individual bodies, temperature and software versions all affect how noise looks — these tiers are a rough consensus, not official figures.
+
+- **ISO is only 160–2500** in 1/3-stop steps (plus pull 80, with less highlight headroom; only for wide apertures in bright light).
+- **160–320**: cleanest, best colour and detail, the everyday choice. **640**: still clean, the ceiling most people leave on. **800**: noise becomes visible, colour noise in the shadows first; usable when exposure is accurate. **1250–1600**: noise and colour fade are both obvious; some stop at 800, others shoot to 1600 — it depends on output size and tolerance. **2500**: heavy colour noise and banding, emergency-only; converting to black-and-white looks far better and is the community's usual rescue (community experience).
+- **Auto ISO setup**: ceiling 640 or 800 with a minimum shutter speed by focal length (e.g. 1/60 for 35mm) is most people's everyday configuration (community experience). In low light, open the aperture first and use the rangefinder's lack of mirror slap to hand-hold slower speeds, then raise ISO; don't stop down for depth of field at high ISO and end up with noise plus blur.
+- **What really decides noise is how much light you let in**: less light from aperture and shutter means more noise; the ISO number cannot create light. Accurate exposure matters more than keeping ISO low.
+- **Underexpose-and-push ≈ high ISO**: tests suggest that above ISO 640, underexposing at a lower ISO and pushing in post gives similar quality to shooting at high ISO directly, while protecting highlights; the cost is a near-black preview, no usable histogram, and rising banding/colour-shift risk at 3–4 stops of push (community experience). The safe approach: expose correctly first and raise ISO to 800–1250 as needed; deliberately underexpose by about a stop only to protect highlights or in emergencies, not as a routine.
+- **Lifting shadows hard brings banding**: CCD dynamic range trails modern CMOS — blown highlights are essentially unrecoverable, and big shadow lifts bring noise and horizontal/vertical stripes. Forum tests: reviewing while the card is still writing, some SD cards and battery state can make banding worse; shooting single frames and waiting for the write to finish helps (community experience, not an official finding). Exposures of 2 seconds or longer trigger automatic dark-frame noise reduction and take twice as long; that is normal. If banding appears consistently at low ISO with correct exposure, it is not a high-ISO issue — see [common errors](../05-troubleshooting/common-errors.md).
+- **Noise-reduction order**: high-ISO noise is mostly colour noise — deal with colour noise first, then luminance noise, and don't smear detail away in one pass (community experience).
+
+## DNG versus ordinary RAW
+
+DNG is Adobe's open RAW format, and the M9 writes DNG straight from the camera (5212×3472, ~18 MP) — unlike proprietary RAW formats it does not depend on the maker's software and needs no conversion first. Choose uncompressed (~36 MB) or lightly compressed (~18 MB, non-linear); opinions differ on the quality cost of compression — use uncompressed for important work. Shooting DNG+JPEG, treat the JPEG as preview and quick share; for serious work keep the DNG, since white balance and exposure are adjusted from the raw data, where JPEG loses far more.
+
+One line on editors: Lightroom, Capture One and others open M9 DNG directly (Lightroom was bundled with the camera); pick whichever suits you and keep one consistent workflow per set (community experience). Note that Adobe .dcp camera profiles cannot be read by Capture One — check which software a downloaded M9 colour profile is for. How to actually edit is not taught here.
+
+Traits of the M9 file itself (community experience):
+
+- **No AA filter, saturated colour**: detail is crisp but high-contrast textures (fabric, architecture) can moiré; reds and blues are assertive and skin tones go red under warm light — part of why people buy the M9. Add little or no saturation in post, use vibrance instead of saturation, tame reds separately if they clip, and skip heavy filters or modern-camera presets if you want to keep the M9 look; small adjustments are enough.
+- **Auto white balance drifts under tungsten/mixed light**, but white balance can be changed losslessly on DNG afterwards, so don't fuss over it while shooting.
+- **Coded Leica lenses are already corrected in-camera** for vignetting and colour shift; third-party or adapted lenses need the closest lens profile chosen manually in software (see [lens adapters and third-party lenses](lens-adapters-third-party.md)).
+
 ## Notes
 
-- In A mode the camera picks the shutter speed — watch for speeds too slow to hand-hold; an Auto ISO ceiling can backstop you (see [high ISO noise](high-iso-noise.md)).
+- In A mode the camera picks the shutter speed — watch for speeds too slow to hand-hold; an Auto ISO ceiling can backstop you (see "Usable ISO range" above).
 - Backlight, stage light and snow: check the histogram on the first frame, not after the set.
 
 ## Common mistakes
@@ -52,3 +76,6 @@ The upside is total predictability: the same centre brightness always gives the 
 
 - [Leica M9/M9-P technical data (official PDF)](https://leica-camera.com/sites/default/files/pm-29341-Leica-M-9--M-9-P_Technical-Data_en.pdf)
 - [M9 instruction manual (metering lock / compensation)](https://manualzilla.com/doc/7016181/leica-m9-instruction-manual)
+- [GetDPI forum: M9 ISO 800 vs 640, underexpose-and-push discussion](https://www.getdpi.com/forum/index.php?threads/leica-m9-iso-800-vs-640.42690/)
+- [Jim Kasson: M9 progressive underexposure tests](https://blog.kasson.com/the-last-word/leica-m9-progressive-underexposure-examples/)
+- [L-Camera-Forum: M9 banding and noise tests](https://www.l-camera-forum.com/topic/188757-m9-banding-and-noise-issues-are-gone/page/5/)

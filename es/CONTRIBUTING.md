@@ -32,6 +32,11 @@ Algunas reglas:
    tres versiones: cambia un sitio, cambia los tres. Las contribuciones
    pueden enviarse en un solo idioma; el mantenedor añadirá las otras dos
    versiones.
+7. **Las guías cubren solo lo que hace distinta a la M9 de otras cámaras**:
+   comportamiento de la medición, rasgos del CCD, diferencias de menú y
+   manejo. El conocimiento general de fotografía y posproducción
+   (composición, flujo básico de Lightroom, etc.) se da por sabido entre
+   usuarios de M9 y queda fuera de este archivo.
 
 ## Aportar una herramienta / firmware comunitario
 

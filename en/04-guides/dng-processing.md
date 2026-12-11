@@ -1,5 +1,7 @@
 <p align="center"><a href="../../04-新手指南/DNG后期入门.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/04-guias/revelado-dng.md">🇪🇸 Español</a></p>
 
+> **This page has been merged into [Exposure and metering](exposure-metering.md) and is no longer updated.** For the M9-specific ISO/DNG traits, see "Usable ISO range and DNG traits" there.
+
 # DNG processing basics
 
 [Back to home](../README.md) | Keywords: DNG, Lightroom, Capture One, white balance, CCD colour
@@ -16,7 +18,7 @@ No anti-aliasing filter: detail is crisp, but fine patterns (fabrics, buildings)
 
 CCD colour character (community experience): colours run rich, reds and blues are assertive, and skin can go red under warm light. That look is why many people buy an M9. Process gently: little or no added saturation, prefer Vibrance over Saturation.
 
-Dynamic range trails modern CMOS: blown highlights are essentially unrecoverable, and hard shadow lifting brings noise and banding (see [high ISO noise](high-iso-noise.md)). Expose slightly under rather than over, and don't plan on big lifts later.
+Dynamic range trails modern CMOS: blown highlights are essentially unrecoverable, and hard shadow lifting brings noise and banding (see [high ISO noise](exposure-metering.md)). Expose slightly under rather than over, and don't plan on big lifts later.
 
 ## Basic workflow (Lightroom / Capture One)
 

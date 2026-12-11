@@ -14,8 +14,6 @@
 - [Body and lens serial number lookup](serial-number-lookup.md): date a body or lens by batch, with lookup sites
 - [M8 or M9: which to choose](m8-vs-m9.md): crop, UV/IR filters and corrosion compared
 - [Exposure and metering](exposure-metering.md): centre-weighted metering, bright add / dark subtract, metering lock
-- [DNG processing basics](dng-processing.md): white balance, exposure, curve; gentle CCD colour
-- [High ISO noise and usable range](high-iso-noise.md): clean to 640, 1250–1600 scene-dependent, 2500 emergency
 - [Lens adapters and third-party lenses](lens-adapters-third-party.md): LTM ring frameline types, manual lens selection
 - [Long-term storage and humidity](storage-humidity.md): battery out, 40–50% humidity, fungus checks
 - [Repair channels and process](repair-service.md): no official CCD swaps; third-party cover glass

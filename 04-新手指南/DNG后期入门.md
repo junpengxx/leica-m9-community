@@ -1,5 +1,7 @@
 <p align="center">🇨🇳 中文 | <a href="../en/04-guides/dng-processing.md">🇬🇧 English</a> | <a href="../es/04-guias/revelado-dng.md">🇪🇸 Español</a></p>
 
+> **本页已并入[曝光与测光](曝光与测光.md)，不再更新。** M9 相关的 ISO/DNG 特点见该页「ISO 可用范围与 DNG 特点」一节。
+
 # DNG 后期入门
 
 [返回首页](../README.md) ｜ 关键词：DNG、Lightroom、Capture One、白平衡、CCD 色彩
@@ -16,7 +18,7 @@ M9 记录的是 Adobe DNG 格式的 RAW 文件（5212×3472，约 18 MP），可
 
 CCD 色彩取向（社区经验）：颜色偏浓、红和蓝比较抢眼，肤色在暖光下容易偏红；这也是很多人买 M9 的原因。后期宜克制：饱和度少加甚至略减，用自然饱和度（Vibrance）代替饱和度。
 
-动态范围不如现代 CMOS：高光一旦溢出基本救不回，暗部硬拉会出噪点和条纹（见[高 ISO 噪点与可用范围](高ISO噪点与可用范围.md)）。前期曝光宁欠勿过，后期也别指望大拉。
+动态范围不如现代 CMOS：高光一旦溢出基本救不回，暗部硬拉会出噪点和条纹（见[曝光与测光](曝光与测光.md)）。前期曝光宁欠勿过，后期也别指望大拉。
 
 ## 基础流程（Lightroom / Capture One 通用）
 

@@ -1,5 +1,7 @@
 <p align="center"><a href="../../04-新手指南/高ISO噪点与可用范围.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/04-guias/iso-alto-ruido.md">🇪🇸 Español</a></p>
 
+> **This page has been merged into [Exposure and metering](exposure-metering.md) and is no longer updated.** For the M9-specific ISO/DNG traits, see "Usable ISO range and DNG traits" there.
+
 # High ISO noise and usable range
 
 [Back to home](../README.md) | Keywords: ISO, noise, banding, usable limit, pushing underexposure
