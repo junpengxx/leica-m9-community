@@ -27,7 +27,7 @@ líneas defectuosas.
 
 | Herramienta | Autor | Tipo | Sistemas | Descarga | Estado |
 |---|---|---|---|---|---|
-| [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](M9-reparacion-pixeles.md) | Dabuliuxiansen | Enmascarado en cámara (escribe la tabla de defectos, riesgo alto) | Se ejecuta localmente en un navegador en Win/macOS/Linux | Publicación original: enlace de Xiaohongshu en la página de la herramienta; el autor ha aceptado la redistribución, ZIP en las Releases de este repositorio | Incluida |
+| [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](M9-reparacion-pixeles.md) | Dabuliuxiansen | Enmascarado en cámara (escribe la tabla de defectos, riesgo alto) | Se ejecuta localmente en un navegador en Win/macOS/Linux | [Publicación original en Xiaohongshu](https://xhslink.com/o/JjZ9Ot4ayn) · [Descargar ZIP desde las Releases de este repositorio](https://github.com/junpengxx/leica-m9-community/releases/download/hot-pixel-tool/LeicaM9HotPixelRepair.zip) | Incluida |
 | [FixBadPixels, reparación en posproducción](fixbadpixels.md) | Eric Chan | Reparación en posproducción (corrige DNG ya fotografiados, riesgo bajo) | Solo Mac (Intel de 64 bits, probado en la época de sistemas antiguos; macOS moderno por verificar) | Enlaces originales del autor: [PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Descargar ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | Incluida |
 
 ## Principios de inclusión (copyright)

@@ -22,7 +22,7 @@
 
 | 工具 | 作者 | 类型 | 适用系统 | 下载 | 状态 |
 |---|---|---|---|---|---|
-| [M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | 达不溜先森 | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | 原发布：小红书链接见工具页；作者已同意转载，本仓 Releases 提供 ZIP | 已收录 |
+| [M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | 达不溜先森 | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) · [本仓 Releases 下载 ZIP](https://github.com/junpengxx/leica-m9-community/releases/download/hot-pixel-tool/LeicaM9HotPixelRepair.zip) | 已收录 |
 | [FixBadPixels 后期坏点修复](FixBadPixels后期修复.md) | Eric Chan | 后期修复（修已拍 DNG，低风险） | 仅 Mac（Intel 64 位，老系统时代测试，现代 macOS 待核） | 作者原链接：[文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | 已收录 |
 
 ## 收录原则（版权）
