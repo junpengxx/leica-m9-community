@@ -29,6 +29,11 @@ How to start: read "Findings at a glance" in the original README and the notes u
 - What it cannot do: no tool writes a firmware image, connects to a camera, or downloads anything, and none emulates a camera (per the original repository). So this is not a flashing tool or repair software, and there is no situation where an everyday user needs to run it.
 - Cautions: the notes explicitly mark several points as still uncertain (for example, the actual state and timing of some findings on real hardware are unconfirmed). Be careful before applying these findings to a real camera — do not treat research notes as a verified service manual.
 
+## Related projects
+
+- [leica-bedrock M9 emulator](leica-bedrock.md): Safely verify service-interface findings in the emulator
+- [leica-m9-firmware full reverse engineering](leica-m9-firmware.md): The firmware teardown — the other side of the internals research
+
 ---
 
 Go to the original repository and star it to support the author: https://github.com/saramhs5-art/leica-m9-research-public

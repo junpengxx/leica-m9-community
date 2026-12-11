@@ -35,6 +35,12 @@
 - OffLineM9 有已知取舍：多帧降噪、去紫边、畸变校正等小米镜头专属步骤不做，主摄版的 AI 类别矩阵混合未复刻；细节见原仓库节点核对表。
 - 这两个项目只处理照片文件，不改相机、不刷固件，对 M9 机身没有任何影响。
 
+## 相关项目
+
+- [leica-m9-style-lut](leica-m9-style-lut.md)：另一条拿 M9 色彩的路：从固件提取的 LUT
+- [m9-simulation 色彩模拟 LUT](m9-simulation.md)：色彩模拟 LUT，带网页演示先看效果
+- [Leica M Darkroom 暗房 App](leica-m-darkroom.md)：在安卓手机上用 M9 色彩显影 RAW
+
 ---
 
 去原仓库点个 Star 支持作者：[OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) ｜ [AnyCam](https://github.com/benbaobaoshigemi/AnyCam)

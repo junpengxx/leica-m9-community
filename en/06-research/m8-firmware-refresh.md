@@ -42,6 +42,11 @@ Flashing risk and rollback (important):
 - The original repo does not describe a rollback procedure. The prudent approach is the same as the other projects: before flashing, prepare a separate card holding only the stock `m8-2_014.upd` so you can flash back to stock; flash on a full battery and do not touch the switch, battery or card while it runs.
 - The generated update has a published SHA-256 checksum — compare it before flashing to be sure the file is intact and the right one.
 
+## Related projects
+
+- [leica-m8-firmware 14-bit DNG patch](leica-m8-firmware.md): The upstream patch: source of 14-bit DNG and more
+- [LeicaM8-mod film look](leicam8-mod.md): The upstream film look behind the combined patch’s A/B looks
+
 ## Support the author
 
 If you find it useful, star the original repo: [WarsawYing/m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) (and the upstream authors @gasdevmco and @lukebaze)

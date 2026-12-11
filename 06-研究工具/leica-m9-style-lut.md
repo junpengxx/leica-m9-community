@@ -35,6 +35,12 @@ M9 机身里有几种现成的出片风格（黑白、老照片那种暖褐色�
 - ICC 与 XMP 都是由 `.cube` 转换而来的，作者说如果碰到问题，建议直接使用 `.cube` 文件。
 - 文件名含空格，在命令行/脚本里引用时需要加引号。
 
+## 相关项目
+
+- [m9-simulation 色彩模拟 LUT](m9-simulation.md)：另一套 M9 色彩模拟 LUT，可对比效果
+- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：把 M9 色彩移植到手机和任意 RAW
+- [Leica M Darkroom 暗房 App](leica-m-darkroom.md)：手机上直接用 M9 色彩显影
+
 ---
 
 去原仓库点个 Star 支持作者：[LaowuENT/leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut)

@@ -38,6 +38,10 @@ En el ordenador es un droplet de Mac; no necesita Python. Si macOS dice que no s
 
 La conversión crea archivos nuevos en el ordenador; no se flashea nada y la cámara no se toca. El riesgo principal es el propio modo de servicio: no documentado, se entra bajo tu propio riesgo y sus elementos de diagnóstico deben dejarse tranquilos.
 
+## Proyectos relacionados
+
+- [m8raw2dng2](m8raw2dng2.md): La reescritura desde cero: prefiere esta
+
 ## Apoya al autor
 
 Si te resulta útil, dale una estrella al repositorio original: [BlackCursive/m8raw2dng](https://github.com/BlackCursive/m8raw2dng)

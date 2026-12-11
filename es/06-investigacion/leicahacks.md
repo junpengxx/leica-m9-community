@@ -31,6 +31,11 @@ Cómo empezar: mira el directorio `Tools/` del repositorio original; su README e
 - ⚠️ Riesgo: son herramientas de investigación. Si desempaquetas y modificas un paquete y luego flasheas el firmware modificado en una cámara, la M9 no tiene un modo de recuperación documentado (si una actualización sale mal no hay vía oficial de vuelta) y la cámara puede quedar inutilizable (que no arranque). No flashees firmware modificado en una cámara real.
 - Precauciones: el proyecto es antiguo y las herramientas pueden necesitar un entorno viejo para compilarse y ejecutarse; los requisitos exactos no están indicados en el repositorio original.
 
+## Proyectos relacionados
+
+- [leica-m9-firmware, ingeniería inversa completa](leica-m9-firmware.md): El despiece completo del firmware: qué mirar después de desempaquetar
+- [Leica-M-FilmLab, firmware con aspecto de película](../02-firmware-comunitario/Leica-M-FilmLab.md): Desempaquetar es el primer paso hacia el firmware con aspecto de película
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: https://github.com/alexhude/LeicaHacks

@@ -38,6 +38,10 @@
 
 转换在电脑上生成新文件，不动相机、不刷机，风险主要在维修模式本身：这是未公开功能，进入风险自担，里面的诊断项别乱动。
 
+## 相关项目
+
+- [m8raw2dng2](m8raw2dng2.md)：净室重写版，优先用这个
+
 ## 支持作者
 
 觉得有用，去原仓库给作者点个 Star：[BlackCursive/m8raw2dng](https://github.com/BlackCursive/m8raw2dng)

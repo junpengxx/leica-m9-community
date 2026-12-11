@@ -34,6 +34,11 @@ One thing to be clear about: the original repository has no README, only the LUT
 - Since it is labelled Rec.709, it fits video or Rec.709-exported images best. You can try it on ordinary sRGB photos too, but the result may differ from what the author intended — the input requirements are not stated in the original repository, so try it on a copy of one photo and compare with the original before deciding.
 - Licence and supported platforms are not stated in the original repository; before commercial use or redistribution, check with the author there first.
 
+## Related projects
+
+- [leica-m9-style-lut](leica-m9-style-lut.md): A LUT extracted from the stock firmware — a different source to compare
+- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Bring M9 colour to phones and computers
+
 ---
 
 Go to the original repository and star it to support the author: [Starship111-dyx/m9-simulation](https://github.com/Starship111-dyx/m9-simulation)

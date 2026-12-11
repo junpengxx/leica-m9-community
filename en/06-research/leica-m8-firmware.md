@@ -45,6 +45,11 @@ Flashing risk and rollback (important):
 - If the camera freezes or misbehaves while shooting: pull the battery first (not the power switch, not the card), power on, set Compression to JPG fine, then reflash stock.
 - Worst case: a build that failed to start would also block SD-card recovery and need Leica service. That is why every build is emulator-tested before release, but the risk cannot be reduced to zero.
 
+## Related projects
+
+- [m8-firmware-refresh combined patch](m8-firmware-refresh.md): The combined patch includes this patch’s features and keeps evolving
+- [LeicaM8-mod film look](leicam8-mod.md): The M8 film look, mergeable with 14-bit DNG
+
 ## Support the author
 
 If you find it useful, star the original repo: [gasdevmco/leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware)

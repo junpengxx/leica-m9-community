@@ -31,6 +31,12 @@ How to start: read the README in the original repository, then `docs/TEARDOWN.md
 - ⚠️ Risk: the M9 has no documented recovery mode (if a flash goes wrong there is no official way back), and the update package carries only a CRC check and no signature, so the camera may accept a modified file — flashing modified firmware can brick the camera (leave it unable to start). The author says plainly: nothing here should be flashed to a camera, and the project itself has not flashed any camera.
 - The service consoles contain dangerous commands: some erase the calibration data in EEPROM (shutter timing, metering reference, viewfinder alignment — unique to each camera and not recoverable from the firmware), and some write flash memory. Do not try these commands on a real camera.
 
+## Related projects
+
+- [leica-bedrock M9 emulator](leica-bedrock.md): After tearing the firmware down, verify the understanding in the emulator
+- [Leica-M-FilmLab film-look firmware](../02-community-firmware/Leica-M-FilmLab.md): The theory behind film-look firmware: where the colour matrices and curves live and how to change them
+- [LeicaHacks firmware unpacking](leicahacks.md): The earlier firmware-unpacking toolkit — a way into the teardown
+
 ---
 
 Go to the original repository and star it to support the author: https://github.com/jacobjuul/leica-m9-firmware

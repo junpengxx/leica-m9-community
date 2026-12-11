@@ -35,6 +35,12 @@ Si ya disparas en DNG con una M9, no necesitas ninguno de los dos: tus fotos ya 
 - OffLineM9 tiene concesiones conocidas: no hace pasos propios del objetivo Xiaomi como la reducción de ruido multifotograma, la eliminación de franjas púrpura o la corrección de distorsión, y la mezcla de matrices por categoría con IA de la cámara principal no está recreada; los detalles están en la lista de comprobación de nodos del repositorio original.
 - Ambos proyectos solo procesan archivos de fotos. No modifican ninguna cámara ni flashean firmware, y no tienen ningún efecto sobre un cuerpo M9.
 
+## Proyectos relacionados
+
+- [leica-m9-style-lut](leica-m9-style-lut.md): Otra vía al color M9: un LUT extraído del firmware
+- [m9-simulation, LUT de simulación del color](m9-simulation.md): Un LUT de simulación del color con demo web para ver el resultado
+- [Leica M Darkroom, app de cuarto oscuro](leica-m-darkroom.md): Revela RAW con color M9 en un móvil Android
+
 ---
 
 Ve a los repositorios originales y dales una estrella para apoyar al autor: [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam)

@@ -31,6 +31,11 @@ How to start: look in the `Tools/` directory of the original repository; its REA
 - ⚠️ Risk: these are research tools. If you unpack and modify a package and then flash the modified firmware into a camera, the M9 has no documented recovery mode (if a flash goes wrong there is no official way back) and the camera can be bricked (left unable to start). Do not flash modified firmware into a real camera.
 - Cautions: the project is old, and the tools may need an older environment to build and run; the exact requirements are not stated in the original repository.
 
+## Related projects
+
+- [leica-m9-firmware full reverse engineering](leica-m9-firmware.md): The complete firmware teardown: what to look at after unpacking
+- [Leica-M-FilmLab film-look firmware](../02-community-firmware/Leica-M-FilmLab.md): Unpacking is the first step towards film-look firmware
+
 ---
 
 Go to the original repository and star it to support the author: https://github.com/alexhude/LeicaHacks

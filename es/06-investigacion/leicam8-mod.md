@@ -42,6 +42,12 @@ Riesgo de flasheo y vuelta atrás (importante):
 - El flasheo reinicia todos los ajustes, así que los perfiles de usuario hay que guardarlos de nuevo.
 - Si algo sale mal: saca primero la batería (no el interruptor, no la tarjeta), enciende, pon la compresión en JPG fine y flashea el archivo original desde la tarjeta de rescate.
 
+## Proyectos relacionados
+
+- [m8-firmware-refresh, parche combinado](m8-firmware-refresh.md): El parche combinado ya reúne el aspecto de película con otras funciones
+- [leica-m8-firmware, parche DNG de 14 bits](leica-m8-firmware.md): El parche DNG de 14 bits, que puede combinarse con el aspecto de película
+- [Leica-M-FilmLab, firmware con aspecto de película](../02-firmware-comunitario/Leica-M-FilmLab.md): El firmware con aspecto de película equivalente para la M9
+
 ## Apoya al autor
 
 Si te resulta útil, dale una estrella al repositorio original: [lukebaze/LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod)

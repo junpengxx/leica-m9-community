@@ -40,6 +40,10 @@ En el ordenador hay dos formas de ejecutarlo:
 
 La conversión crea archivos DNG nuevos en el ordenador y no modifica tus originales, así que probarla es de bajo riesgo: convierte uno o dos fotogramas primero, ábrelos en Lightroom para confirmar y luego procesa el resto en lote.
 
+## Proyectos relacionados
+
+- [m8raw2dng](m8raw2dng.md): La implementación temprana; esta herramienta es la reescritura desde cero
+
 ## Apoya al autor
 
 Si te resulta útil, dale una estrella al repositorio original: [botrx555/m8raw2dng2](https://github.com/botrx555/m8raw2dng2)

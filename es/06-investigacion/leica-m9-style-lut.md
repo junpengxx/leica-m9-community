@@ -35,6 +35,12 @@ Para quién: para quien dispara en DNG (el archivo original de la cámara) con l
 - Los archivos ICC y XMP se convirtieron desde los `.cube`; el autor dice que si tienes problemas, uses directamente los archivos `.cube`.
 - Los nombres de archivo contienen espacios, así que ponlos entre comillas al citarlos desde la línea de comandos o un script.
 
+## Proyectos relacionados
+
+- [m9-simulation, LUT de simulación del color](m9-simulation.md): Otro LUT de simulación del color M9: compara los resultados
+- [AnyCam / OffLineM9, traslado del color](anycam-offlinem9.md): Traslada el color M9 al móvil y a cualquier RAW
+- [Leica M Darkroom, app de cuarto oscuro](leica-m-darkroom.md): Revela con color M9 directamente en el móvil
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: [LaowuENT/leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut)

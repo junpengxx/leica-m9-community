@@ -94,6 +94,10 @@ programar, pero sí encontrar coordenadas de píxel (pasos abajo) y tener un Mac
   línea defectuosa y cada lote necesitará procesamiento. Para una solución
   permanente hace falta el enmascarado en cámara o un servicio de reparación.
 
+## Proyectos relacionados
+
+- [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](M9-reparacion-pixeles.md): Arreglar la foto o la cámara: esta cubre las fotos ya hechas, aquella las futuras
+
 ## Copyright
 
 Esta herramienta es obra de Eric Chan; el copyright es del autor, que la

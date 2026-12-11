@@ -40,6 +40,10 @@ On the computer, two ways to run it:
 
 Conversion creates new DNG files on the computer and does not modify your originals, so trying it is low-risk: convert one or two frames first, open them in Lightroom to confirm, then batch the rest.
 
+## Related projects
+
+- [m8raw2dng](m8raw2dng.md): The early implementation; this tool is the clean-room rewrite
+
 ## Support the author
 
 If you find it useful, star the original repo: [botrx555/m8raw2dng2](https://github.com/botrx555/m8raw2dng2)

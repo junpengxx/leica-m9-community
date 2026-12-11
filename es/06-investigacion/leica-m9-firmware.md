@@ -31,6 +31,12 @@ Cómo empezar: lee el README del repositorio original y después `docs/TEARDOWN.
 - ⚠️ Riesgo: la M9 no tiene un modo de recuperación documentado (si una actualización sale mal no hay vía oficial de vuelta) y el paquete solo lleva comprobación CRC, sin firma, así que la cámara podría aceptar un archivo modificado: flashear firmware modificado puede dejar la cámara inutilizable (que no arranque). El autor lo dice claro: nada de esto debe flashearse en una cámara, y el proyecto en sí no ha flasheado ninguna.
 - Las consolas de servicio contienen comandos peligrosos: algunos borran los datos de calibración de la EEPROM (tiempos del obturador, referencia de medición, alineación del visor: únicos en cada cámara e irrecuperables desde el firmware) y otros escriben en la memoria flash. No pruebes estos comandos en una cámara real.
 
+## Proyectos relacionados
+
+- [leica-bedrock, emulador de la M9](leica-bedrock.md): Tras despiezar el firmware, verifica lo entendido en el emulador
+- [Leica-M-FilmLab, firmware con aspecto de película](../02-firmware-comunitario/Leica-M-FilmLab.md): La base teórica del firmware con aspecto de película: dónde están las matrices y curvas de color y cómo cambiarlas
+- [LeicaHacks, desempaquetado de firmware](leicahacks.md): El kit anterior para desempaquetar firmware: una puerta de entrada al despiece
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: https://github.com/jacobjuul/leica-m9-firmware

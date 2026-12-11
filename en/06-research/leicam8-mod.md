@@ -42,6 +42,12 @@ Flashing risk and rollback (important):
 - Flashing resets every setting, so user profiles must be saved again afterwards.
 - If something goes wrong: pull the battery first (not the power switch, not the card), power on, set Compression to JPG fine, then flash the stock file from the rescue card.
 
+## Related projects
+
+- [m8-firmware-refresh combined patch](m8-firmware-refresh.md): The combined patch already bundles the film look with other features
+- [leica-m8-firmware 14-bit DNG patch](leica-m8-firmware.md): The 14-bit DNG patch, which can be merged with the film look
+- [Leica-M-FilmLab film-look firmware](../02-community-firmware/Leica-M-FilmLab.md): The equivalent film-look firmware for the M9
+
 ## Support the author
 
 If you find it useful, star the original repo: [lukebaze/LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod)

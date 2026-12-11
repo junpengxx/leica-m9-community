@@ -42,6 +42,11 @@ Riesgo de flasheo y vuelta atrás (importante):
 - El repositorio original no describe un procedimiento de vuelta atrás. Lo prudente es lo mismo que en los otros proyectos: antes de flashear, prepara una tarjeta aparte solo con el `m8-2_014.upd` original para poder volver al firmware de fábrica; flashea con la batería llena y no toques el interruptor, la batería ni la tarjeta mientras corre.
 - La actualización generada tiene una suma SHA-256 publicada: compárala antes de flashear para asegurarte de que el archivo está intacto y es el correcto.
 
+## Proyectos relacionados
+
+- [leica-m8-firmware, parche DNG de 14 bits](leica-m8-firmware.md): El parche de origen: fuente del DNG de 14 bits y más
+- [LeicaM8-mod, aspecto de película](leicam8-mod.md): El aspecto de película de origen tras los aspectos A/B del parche combinado
+
 ## Apoya al autor
 
 Si te resulta útil, dale una estrella al repositorio original: [WarsawYing/m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) (y a los autores anteriores @gasdevmco y @lukebaze)

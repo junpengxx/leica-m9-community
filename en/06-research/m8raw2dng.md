@@ -38,6 +38,10 @@ On the computer it is a Mac droplet; no Python needed. If macOS says it cannot b
 
 Conversion creates new files on the computer; nothing is flashed and the camera is untouched. The main risk is service mode itself: undocumented, entered at your own risk, and its diagnostic items should be left alone.
 
+## Related projects
+
+- [m8raw2dng2](m8raw2dng2.md): The clean-room rewrite — prefer this one
+
 ## Support the author
 
 If you find it useful, star the original repo: [BlackCursive/m8raw2dng](https://github.com/BlackCursive/m8raw2dng)

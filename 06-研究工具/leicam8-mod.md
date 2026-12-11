@@ -42,6 +42,12 @@ M8 直出的 JPG 颜色是徕卡原厂那一套。这个项目改的是相机内
 - 刷完所有设置会被重置，预设要重新存一遍。
 - 出问题时先拔电池（不要用开关关机、不要拔卡），开机后把压缩格式设为 JPG fine，再用救援卡刷回官方固件。
 
+## 相关项目
+
+- [m8-firmware-refresh 整合补丁](m8-firmware-refresh.md)：整合补丁已把胶片外观等功能合到一起
+- [leica-m8-firmware 14-bit DNG 补丁](leica-m8-firmware.md)：14-bit DNG 补丁，可与胶片外观合并刷入
+- [Leica-M-FilmLab 胶片风格固件](../02-社区固件/Leica-M-FilmLab-胶片固件.md)：M9 上的同类胶片风格固件
+
 ## 支持作者
 
 觉得有用，去原仓库给作者点个 Star：[lukebaze/LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod)

@@ -45,6 +45,11 @@
 - 拍摄中若死机或异常：先拔电池（不要用开关、不要拔卡），开机把压缩格式设为 JPG fine，再刷回官方固件。
 - 极端情况：如果刷坏到相机开不了机，SD 卡回滚也用不了，只能送徕卡维修——这正是作者每个版本都先模拟测试的原因，但风险不能完全排除。
 
+## 相关项目
+
+- [m8-firmware-refresh 整合补丁](m8-firmware-refresh.md)：整合补丁包含本补丁的功能并继续维护
+- [LeicaM8-mod 胶片外观](leicam8-mod.md)：M8 胶片外观，可与 14-bit DNG 合并
+
 ## 支持作者
 
 觉得有用，去原仓库给作者点个 Star：[gasdevmco/leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware)

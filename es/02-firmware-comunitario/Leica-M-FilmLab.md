@@ -64,6 +64,12 @@ Usa la batería llena y confirma tu modelo y la versión de firmware base
 antes de flashear; el flasheo es bajo tu responsabilidad (el aviso del
 autor dice lo mismo).
 
+## Proyectos relacionados
+
+- [Descargas de firmware oficial](../01-firmware/README.md): Ten listo el firmware oficial antes de flashear: lo necesitas para volver atrás
+- [leica-m9-firmware, ingeniería inversa completa](../06-investigacion/leica-m9-firmware.md): La base teórica del cambio de color: matrices y curvas dentro del firmware
+- [LeicaHacks, desempaquetado de firmware](../06-investigacion/leicahacks.md): La herramienta temprana para desempaquetar el firmware original
+
 ## Copyright
 
 Este firmware es obra de su autor, shanleiguang; esta página es solo una

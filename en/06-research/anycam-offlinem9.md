@@ -35,6 +35,12 @@ If you already shoot DNG on an M9, you don't need either project — your photos
 - OffLineM9 has known trade-offs: Xiaomi-lens-specific steps such as multi-frame noise reduction, purple-fringe removal and distortion correction are not done, and the main camera's AI category-matrix blending is not recreated; see the node checklist in the original repository for details.
 - Both projects only process photo files. They do not modify any camera or flash any firmware, and have no effect on an M9 body.
 
+## Related projects
+
+- [leica-m9-style-lut](leica-m9-style-lut.md): Another route to M9 colour: a LUT extracted from the firmware
+- [m9-simulation colour-simulation LUT](m9-simulation.md): A colour-simulation LUT with a web demo to preview the look
+- [Leica M Darkroom app](leica-m-darkroom.md): Develop RAW with M9 colours on an Android phone
+
 ---
 
 Go to the original repositories and star them to support the author: [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam)

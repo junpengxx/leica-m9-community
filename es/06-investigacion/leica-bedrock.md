@@ -30,6 +30,12 @@ Cómo empezar: sigue el Quick start del README original: instala los requisitos,
 - ⚠️ El aviso más importante: nunca metas en una cámara real una tarjeta SD con un `M9DbgCmd.ini` de tus experimentos. El firmware real contiene el mismo código y ejecutará los comandos de depuración de ese archivo al encender, sin preguntar; algunos comandos borran o sobrescriben datos de calibración que solo existen en esa cámara, y una vez borrados no se pueden recuperar. El emulador en sí nunca se conecta a una cámara ni puede crear archivos de firmware: el riesgo está solo en llevar archivos de experimento a una cámara real.
 - Nota de licencia: solo uso no comercial; no puede usarse para vender software, ni en un servicio de reparación de pago o un producto (según el repositorio original).
 
+## Proyectos relacionados
+
+- [leica-m9-firmware, ingeniería inversa completa](leica-m9-firmware.md): El despiece del firmware: entiende el programa que corre en el emulador
+- [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](../03-herramientas-reparacion/M9-reparacion-pixeles.md): El mismo canal de servicio M9DbgCmd.ini: escribe la tabla de píxeles defectuosos en una cámara real
+- [leica-m9-research-public, interior de la cámara](leica-m9-research-public.md): Investigación del interior y la interfaz de servicio: conocimiento de reparación complementario
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: https://github.com/DujDDx/leica-bedrock

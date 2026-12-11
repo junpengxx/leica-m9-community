@@ -35,6 +35,12 @@ Who it suits: M9 shooters who shoot DNG (the camera's original file) but like th
 - The ICC and XMP files were converted from the `.cube` files; the author says if you run into problems, use the `.cube` files directly.
 - File names contain spaces, so quote them when referencing them from a command line or script.
 
+## Related projects
+
+- [m9-simulation colour-simulation LUT](m9-simulation.md): Another M9 colour-simulation LUT — compare the looks
+- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Port M9 colour to phones and any RAW file
+- [Leica M Darkroom app](leica-m-darkroom.md): Develop with M9 colours right on the phone
+
 ---
 
 Go to the original repository and star it to support the author: [LaowuENT/leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut)

@@ -89,6 +89,10 @@ but you do need to find pixel coordinates (steps below) and have a Mac.
   line and each batch needs processing. For a permanent fix you need
   in-camera masking or a repair service.
 
+## Related projects
+
+- [M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md): Fix the photo vs fix the camera: this one covers shots already taken, that one covers future shots
+
 ## Copyright
 
 This tool is the work of Eric Chan; copyright remains with the author, who

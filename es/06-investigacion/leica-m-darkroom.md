@@ -36,6 +36,11 @@ Para quién: para quien dispara en RAW con una M9 (u otra cámara) y quiere reve
 - La compatibilidad RAW depende del modelo de cámara y de la compresión; que un formato no se abra no significa que la app esté rota: prueba primero una muestra en otro formato.
 - Todo es sin conexión y se procesa localmente; las fotos nunca se suben. Esa es la mayor diferencia frente a los servicios de edición en la nube.
 
+## Proyectos relacionados
+
+- [AnyCam / OffLineM9, traslado del color](anycam-offlinem9.md): Traslada el color M9 a cualquier RAW
+- [leica-m9-style-lut](leica-m9-style-lut.md): Un LUT de color M9 para editar en el ordenador
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: [marvinsir/leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom)

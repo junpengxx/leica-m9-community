@@ -42,6 +42,11 @@
 - 原仓库未说明回滚步骤。稳妥做法和另外两个项目一样：刷之前单独准备一张只放官方 `m8-2_014.upd` 的卡，不对劲就刷回原厂；电池充满再刷，刷机期间不要碰开关、电池和卡。
 - 生成的刷机文件有官方公布的 SHA-256 校验值，刷之前对一下，确认文件没损坏、没拿错。
 
+## 相关项目
+
+- [leica-m8-firmware 14-bit DNG 补丁](leica-m8-firmware.md)：上游补丁：14-bit DNG 等功能来源
+- [LeicaM8-mod 胶片外观](leicam8-mod.md)：上游的胶片外观，整合补丁的 A/B 外观来源
+
 ## 支持作者
 
 觉得有用，去原仓库给作者点个 Star：[WarsawYing/m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh)（也别忘了上游的 @gasdevmco 和 @lukebaze）

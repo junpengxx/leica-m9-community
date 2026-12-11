@@ -29,6 +29,11 @@ Cómo empezar: lee «Findings at a glance» en el README original y las notas de
 - Qué no puede hacer: ninguna herramienta escribe una imagen de firmware, se conecta a una cámara o descarga nada, y ninguna emula una cámara (según el repositorio original). Así que no es una herramienta de flasheo ni software de reparación, y no hay ninguna situación en la que un usuario normal necesite ejecutarla.
 - Precauciones: las notas marcan explícitamente varios puntos como todavía inciertos (por ejemplo, el estado real y los tiempos de algunos resultados en hardware real no están confirmados). Ten cuidado antes de aplicar estos resultados a una cámara real: no trates unas notas de investigación como un manual de servicio verificado.
 
+## Proyectos relacionados
+
+- [leica-bedrock, emulador de la M9](leica-bedrock.md): Verifica con seguridad los hallazgos sobre la interfaz de servicio en el emulador
+- [leica-m9-firmware, ingeniería inversa completa](leica-m9-firmware.md): El despiece del firmware: la otra cara de la investigación del interior
+
 ---
 
 Ve al repositorio original y dale una estrella para apoyar al autor: https://github.com/saramhs5-art/leica-m9-research-public

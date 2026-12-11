@@ -30,6 +30,12 @@ How to start: follow the Quick start in the original README: install the require
 - ⚠️ The most important warning: never put an SD card with a `M9DbgCmd.ini` from your experiments into a real camera. The real firmware contains the same code and will run the debug commands in that file at power-on without asking; some commands erase or overwrite calibration data that exists only in that one camera, and once erased it cannot be recovered. The emulator itself never connects to a camera and cannot create firmware files — the risk is only in carrying experiment files over to a real camera.
 - Licence note: noncommercial use only — it may not be used to sell software, or in a paid repair service or product (per the original repository).
 
+## Related projects
+
+- [leica-m9-firmware full reverse engineering](leica-m9-firmware.md): The firmware teardown: understand the program running in the emulator
+- [M9 hot-pixel / bad-line repair tool](../03-repair-tools/M9-hot-pixel-repair.md): The same M9DbgCmd.ini service channel: it writes the bad-pixel table on a real camera
+- [leica-m9-research-public internals](leica-m9-research-public.md): Camera-internals and service-interface research — complementary repair knowledge
+
 ---
 
 Go to the original repository and star it to support the author: https://github.com/DujDDx/leica-bedrock

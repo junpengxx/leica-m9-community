@@ -89,27 +89,27 @@ guides, and troubleshooting checks.
 > All tools: [03 · Repair tools](03-repair-tools/README.md) · [06 · Research projects](06-research/README.md)
 
 
-| Name | Type | Highlights | Author | Original / Download |
-| --- | --- | --- | --- | --- |
-| [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
-| [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
-| [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-research/m8raw2dng.md) | [M8 tool] | M8 diagnostic RAW to DNG, early implementation | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks firmware unpacking](06-research/leicahacks.md) | [M8/M9 tool] | Tools to unpack M8/M9 firmware | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
+| Name | Type | Highlights | Who it is for | Author | Original / Download |
+| --- | --- | --- | --- | --- | --- |
+| [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | Everyone (with care) | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Everyone | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
+| [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | Everyone | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | M8 users | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-research/m8raw2dng.md) | [M8 tool] | M8 diagnostic RAW to DNG, early implementation | M8 users | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks firmware unpacking](06-research/leicahacks.md) | [M8/M9 tool] | Tools to unpack M8/M9 firmware | Developers | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
 
 ## Colour & Research
 > All research projects: [06 · Research projects](06-research/README.md)
 
 
-| Name | Type | Highlights | Author | Original |
-| --- | --- | --- | --- | --- |
-| [leica-m9-firmware full reverse engineering](06-research/leica-m9-firmware.md) | [M9 research] | ⭐ Full M9 reverse engineering: firmware structure, colour, lens tables | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock M9 emulator](06-research/leica-bedrock.md) | [M9 research] | ⭐ Emulates a whole M9 on your computer running the stock firmware — a repair-research gem | @DujDDx | [GitHub repository](https://github.com/DujDDx/leica-bedrock) |
-| [leica-m9-research-public internals](06-research/leica-m9-research-public.md) | [M9 research] | M9 internals and service-interface research | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 colour porting](06-research/anycam-offlinem9.md) | [M9 colour] | Brings M9 colour to phones and computers | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-research/leica-m9-style-lut.md) | [M9 colour] | M9 colour LUT extracted from original firmware | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation colour-simulation LUT](06-research/m9-simulation.md) | [M9 colour] | M9 colour-simulation LUT with web demo | @Starship111-dyx | [GitHub repository](https://github.com/Starship111-dyx/m9-simulation) |
+| Name | Type | Highlights | Who it is for | Author | Original |
+| --- | --- | --- | --- | --- | --- |
+| [leica-m9-firmware full reverse engineering](06-research/leica-m9-firmware.md) | [M9 research] | ⭐ Full M9 reverse engineering: firmware structure, colour, lens tables | Developers | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock M9 emulator](06-research/leica-bedrock.md) | [M9 research] | ⭐ Emulates a whole M9 on your computer running the stock firmware — a repair-research gem | Repairers · Developers | @DujDDx | [GitHub repository](https://github.com/DujDDx/leica-bedrock) |
+| [leica-m9-research-public internals](06-research/leica-m9-research-public.md) | [M9 research] | M9 internals and service-interface research | Repairers · Developers | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 colour porting](06-research/anycam-offlinem9.md) | [M9 colour] | Brings M9 colour to phones and computers | Everyone | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-research/leica-m9-style-lut.md) | [M9 colour] | M9 colour LUT extracted from original firmware | Everyone | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation colour-simulation LUT](06-research/m9-simulation.md) | [M9 colour] | M9 colour-simulation LUT with web demo | Everyone | @Starship111-dyx | [GitHub repository](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## Full directory
 

@@ -45,6 +45,11 @@ Riesgo de flasheo y vuelta atrás (importante):
 - Si la cámara se congela o se comporta raro disparando: saca primero la batería (no el interruptor, no la tarjeta), enciende, pon la compresión en JPG fine y vuelve a flashear el original.
 - Peor caso: una compilación que no arrancara también bloquearía la recuperación por tarjeta SD y necesitaría el servicio de Leica. Por eso cada versión se prueba en emulador antes de publicarse, pero el riesgo no se puede reducir a cero.
 
+## Proyectos relacionados
+
+- [m8-firmware-refresh, parche combinado](m8-firmware-refresh.md): El parche combinado incluye las funciones de este parche y sigue evolucionando
+- [LeicaM8-mod, aspecto de película](leicam8-mod.md): El aspecto de película para la M8, combinable con el DNG de 14 bits
+
 ## Apoya al autor
 
 Si te resulta útil, dale una estrella al repositorio original: [gasdevmco/leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware)

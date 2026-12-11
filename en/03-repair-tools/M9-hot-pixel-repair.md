@@ -81,6 +81,11 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 - The steps on this page are a summary; read the full instructions inside
   the tool page before operating.
 
+## Related projects
+
+- [FixBadPixels post-processing repair](fixbadpixels.md): Fix the camera vs fix the photo: this one covers future shots, that one covers shots already taken
+- [leica-bedrock M9 emulator](../06-research/leica-bedrock.md): The same M9DbgCmd.ini service channel — study it in the emulator first
+
 ## Copyright statement
 
 This tool is the work of its author, Dabuliuxiansen, and copyright belongs

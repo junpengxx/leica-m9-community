@@ -90,6 +90,11 @@ restaurar.
 - Los pasos de esta página son un resumen; lee las instrucciones completas
   dentro de la página de la herramienta antes de operar.
 
+## Proyectos relacionados
+
+- [FixBadPixels, reparación en posproducción](fixbadpixels.md): Arreglar la cámara o la foto: esta cubre las fotos futuras, aquella las ya hechas
+- [leica-bedrock, emulador de la M9](../06-investigacion/leica-bedrock.md): El mismo canal de servicio M9DbgCmd.ini: estúdialo primero en el emulador
+
 ## Declaración de copyright
 
 Esta herramienta es obra de su autor, Dabuliuxiansen, y el copyright

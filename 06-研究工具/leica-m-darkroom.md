@@ -36,6 +36,11 @@
 - RAW 兼容性依相机型号与压缩方式而异，某种格式打不开不代表 App 坏了，可先换一张其他格式的样本试。
 - 全程离线、本地处理，照片不上传；这也是它和云端修图服务最大的区别。
 
+## 相关项目
+
+- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：把 M9 色彩移植到任意 RAW
+- [leica-m9-style-lut](leica-m9-style-lut.md)：电脑后期套用的 M9 色彩 LUT
+
 ---
 
 去原仓库点个 Star 支持作者：[marvinsir/leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom)

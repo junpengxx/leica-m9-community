@@ -58,6 +58,12 @@ Tri-X 400. Sample images are in the author's repository.
 Use a full battery and confirm your model and base firmware version before
 flashing; flashing is at your own risk (the author's disclaimer says the same).
 
+## Related projects
+
+- [Official firmware downloads](../01-firmware/README.md): Keep the official firmware ready before flashing — you need it to roll back
+- [leica-m9-firmware full reverse engineering](../06-research/leica-m9-firmware.md): The theory behind changing the colour: matrices and curves inside the firmware
+- [LeicaHacks firmware unpacking](../06-research/leicahacks.md): The early tool for unpacking the stock firmware
+
 ## Copyright
 
 This firmware is the work of its author, shanleiguang; this page is only an

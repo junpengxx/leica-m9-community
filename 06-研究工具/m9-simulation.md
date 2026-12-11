@@ -34,6 +34,11 @@
 - 因为它标的是 Rec.709，套在视频或按 Rec.709 导出的画面上最对路；套在普通 sRGB 照片上也可以试，但颜色可能和作者预期有出入——原仓库未说明输入要求，建议先拿一张照片的副本试套、对比原图再决定。
 - 许可与适用平台原仓库未说明；商用或再分发前，建议先去原仓库向作者确认。
 
+## 相关项目
+
+- [leica-m9-style-lut](leica-m9-style-lut.md)：从原厂固件提取的 LUT，来源不同可对比
+- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：把 M9 色彩移植到手机和电脑
+
 ---
 
 去原仓库点个 Star 支持作者：[Starship111-dyx/m9-simulation](https://github.com/Starship111-dyx/m9-simulation)

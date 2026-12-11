@@ -88,27 +88,27 @@
 > 全部工具列表：[03 · 修复工具](03-修复工具/README.md) · [06 · 研究项目收录](06-研究工具/README.md)
 
 
-| 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
-| --- | --- | --- | --- | --- |
-| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
-| [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
-| [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-研究工具/m8raw2dng.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks 固件解包](06-研究工具/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
+| 名称 | 类型 | 特点 | 适合谁 | 作者 | 原网页 / 下载 |
+| --- | --- | --- | --- | --- | --- |
+| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | 普通用户（谨慎） | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | 普通用户 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
+| [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | 普通用户 | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | M8 用户 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-研究工具/m8raw2dng.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | M8 用户 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks 固件解包](06-研究工具/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | 开发者 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
 
 ## 色彩与研究
 > 全部研究项目列表：[06 · 研究项目收录](06-研究工具/README.md)
 
 
-| 名称 | 类型 | 特点 | 作者 | 原网页 |
-| --- | --- | --- | --- | --- |
-| [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | ⭐ 电脑上模拟整台 M9 跑原厂固件，维修研究神器 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
-| [leica-m9-research-public 机身内部](06-研究工具/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 把 M9 色彩移植到手机和电脑 | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
+| 名称 | 类型 | 特点 | 适合谁 | 作者 | 原网页 |
+| --- | --- | --- | --- | --- | --- |
+| [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | 开发者 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | ⭐ 电脑上模拟整台 M9 跑原厂固件，维修研究神器 | 维修者·开发者 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
+| [leica-m9-research-public 机身内部](06-研究工具/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | 维修者·开发者 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 把 M9 色彩移植到手机和电脑 | 普通用户 | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | 普通用户 | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | 普通用户 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## 全部目录
 
