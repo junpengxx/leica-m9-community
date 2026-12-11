@@ -12,34 +12,34 @@ original project — go there and star it to support the author.
 
 | Project | Author | What it does |
 |---|---|---|
-| [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | ⭐ The most complete M9 firmware teardown so far: PWAD container, 1021-byte XOR table, CRC-32, 20 colour matrices and tone curves, 58-lens detection table, dual-processor service console; includes unpack/verify/replace tools and a reference rendering implementation (MIT) |
-| [leica-bedrock](https://github.com/DujDDx/leica-bedrock) | @DujDDx | ⭐ M9 emulator: runs the stock 1.216 main-processor firmware (BF547) on a computer, with screen/buttons/virtual SD card/USB, for repair and preservation research — aiming to rebuild service knowledge such as CCD bad-pixel remapping; contains no Leica firmware, bring your own 1.216 file (SHA-256 matches this archive); PolyForm Noncommercial 1.0.0 licence (patches GPL-3.0+); created 2026-12-10, bilingual README. ⚠️ Warning: never put the experimental `M9DbgCmd.ini` into a real camera |
-| [LeicaHacks](https://github.com/alexhude/LeicaHacks) | @alexhude | Early M firmware reverse-engineering toolkit: `pwadsplit` unpacks M8/M9 firmware packages, `xortool` handles the M9 firmware XOR encryption |
-| [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) | @saramhs5-art | M9/M9-P 1.216 camera-internals research notes: USB/PTP, service initialisation, storage and FIS/NOR, resident interfaces; publishes only research findings and offline tools, no firmware or disassembly |
+| <a id="leica-m9-firmware"></a>[leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | ⭐ The most complete M9 firmware teardown so far: PWAD container, 1021-byte XOR table, CRC-32, 20 colour matrices and tone curves, 58-lens detection table, dual-processor service console; includes unpack/verify/replace tools and a reference rendering implementation (MIT) |
+| <a id="leica-bedrock"></a>[leica-bedrock](https://github.com/DujDDx/leica-bedrock) | @DujDDx | ⭐ M9 emulator: runs the stock 1.216 main-processor firmware (BF547) on a computer, with screen/buttons/virtual SD card/USB, for repair and preservation research — aiming to rebuild service knowledge such as CCD bad-pixel remapping; contains no Leica firmware, bring your own 1.216 file (SHA-256 matches this archive); PolyForm Noncommercial 1.0.0 licence (patches GPL-3.0+); created 2026-12-10, bilingual README. ⚠️ Warning: never put the experimental `M9DbgCmd.ini` into a real camera |
+| <a id="leicahacks"></a>[LeicaHacks](https://github.com/alexhude/LeicaHacks) | @alexhude | Early M firmware reverse-engineering toolkit: `pwadsplit` unpacks M8/M9 firmware packages, `xortool` handles the M9 firmware XOR encryption |
+| <a id="leica-m9-research-public"></a>[leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) | @saramhs5-art | M9/M9-P 1.216 camera-internals research notes: USB/PTP, service initialisation, storage and FIS/NOR, resident interfaces; publishes only research findings and offline tools, no firmware or disassembly |
 
 ## Colour research and recreation
 
 | Project | Author | What it does |
 |---|---|---|
-| [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | @benbaobaoshigemi | Offline RAW rendering recreation reverse-engineered from the Xiaomi 17 Ultra's "Leica Moment · M9", with M9 style analysis and node checklists |
-| [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | @benbaobaoshigemi | Virtual-sensor colour porting: transplant M9 CCD colour and B&W, Fujifilm film simulations and other pipelines onto any RAW file (GPL-3.0) |
-| [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) | @LaowuENT | Style LUTs extracted from M9 firmware (1.210/1.216): Capture One ICC, generic .cube, Lightroom XMP; B&W / vintage / colour |
-| [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) | @marvinsir | Offline Android darkroom app: M9 CCD colour model developing RAW locally on the phone, with film-negative development and LUTs |
-| [m9-simulation](https://github.com/Starship111-dyx/m9-simulation) | @Starship111-dyx | M9 colour-science simulation: STD 33-point .cube LUT (Rec.709) and a web demo |
+| <a id="offline-m9"></a>[OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) | @benbaobaoshigemi | Offline RAW rendering recreation reverse-engineered from the Xiaomi 17 Ultra's "Leica Moment · M9", with M9 style analysis and node checklists |
+| <a id="anycam"></a>[AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | @benbaobaoshigemi | Virtual-sensor colour porting: transplant M9 CCD colour and B&W, Fujifilm film simulations and other pipelines onto any RAW file (GPL-3.0) |
+| <a id="leica-m9-style-lut"></a>[leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) | @LaowuENT | Style LUTs extracted from M9 firmware (1.210/1.216): Capture One ICC, generic .cube, Lightroom XMP; B&W / vintage / colour |
+| <a id="leica-m-darkroom"></a>[leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) | @marvinsir | Offline Android darkroom app: M9 CCD colour model developing RAW locally on the phone, with film-negative development and LUTs |
+| <a id="m9-simulation"></a>[m9-simulation](https://github.com/Starship111-dyx/m9-simulation) | @Starship111-dyx | M9 colour-science simulation: STD 33-point .cube LUT (Rec.709) and a web demo |
 
 ## Sibling model M8 (methods worth borrowing)
 
 | Project | Author | What it does |
 |---|---|---|
-| [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) | @lukebaze | Kodachrome 64 / Portra 160 film looks for the M8 JPG pipeline (modelled from Kodak datasheets), combinable with the 14-bit DNG patch when flashing |
-| [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) | @gasdevmco | M8 community firmware patches: 14-bit DNG, user profiles, dial EV/ISO, etc.; its model of not bundling Leica firmware and having users patch their own factory file is worth borrowing for the M9 |
-| [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) | @WarsawYing | Integrated M8 2.014 patches: arrow-key ISO / white-balance shift, A/B JPG look switching, 14-bit DNG, combining gasdevmco and lukebaze work (bilingual docs) |
-| [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) | @botrx555 | Clean-room Python converter for Leica M8 diagnostic-mode RAW dumps to DNG |
-| [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) | @BlackCursive | Leica M8 RAW-to-DNG converter (earlier implementation) |
+| <a id="leicam8-mod"></a>[LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) | @lukebaze | Kodachrome 64 / Portra 160 film looks for the M8 JPG pipeline (modelled from Kodak datasheets), combinable with the 14-bit DNG patch when flashing |
+| <a id="leica-m8-firmware"></a>[leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) | @gasdevmco | M8 community firmware patches: 14-bit DNG, user profiles, dial EV/ISO, etc.; its model of not bundling Leica firmware and having users patch their own factory file is worth borrowing for the M9 |
+| <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) | @WarsawYing | Integrated M8 2.014 patches: arrow-key ISO / white-balance shift, A/B JPG look switching, 14-bit DNG, combining gasdevmco and lukebaze work (bilingual docs) |
+| <a id="m8raw2dng2"></a>[m8raw2dng2](https://github.com/botrx555/m8raw2dng2) | @botrx555 | Clean-room Python converter for Leica M8 diagnostic-mode RAW dumps to DNG |
+| <a id="m8raw2dng"></a>[m8raw2dng](https://github.com/BlackCursive/m8raw2dng) | @BlackCursive | Leica M8 RAW-to-DNG converter (earlier implementation) |
 
 ## Related but not M9 (avoiding confusion)
 
-- [open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)
+- <a id="open-camera-firmware"></a>[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)
   (@iampaulc): its Leica support is for D-Lux / V-Lux class Venus-engine
   cameras and has nothing to do with the M9.
 - libgphoto2: the M9 is on its USB/PTP control support list (file transfer /

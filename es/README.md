@@ -80,30 +80,30 @@ uso y comprobaciones de diagnóstico.
 | --- | --- | --- | --- | --- |
 | [Firmware oficial 1.216 / 1.210 / 1.202](01-firmware/README.md) | [firmware M9] | El más reciente es 1.216; tres versiones archivadas, descarga directa | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab, firmware con aspecto de película](02-firmware-comunitario/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | Color de película directo en cámara, B/N y color | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| [LeicaM8-mod, aspectos de película](06-investigacion/README.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
-| [leica-m8-firmware, parches DNG de 14 bits](06-investigacion/README.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
-| [m8-firmware-refresh, parches integrados](06-investigacion/README.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
+| [LeicaM8-mod, aspectos de película](06-investigacion/README.md#leicam8-mod) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware, parches DNG de 14 bits](06-investigacion/README.md#leica-m8-firmware) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh, parches integrados](06-investigacion/README.md#m8-firmware-refresh) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
 
 ## Herramientas
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
 | [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Herramienta web local, oculta píxeles calientes/líneas en cámara; alto riesgo, haz copia antes | Dabuliuxiansen (Xiaohongshu) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Publicación original en Xiaohongshu](https://xhslink.com/o/JjZ9Ot4ayn) |
-| [Leica M Darkroom, app de cuarto oscuro](06-investigacion/README.md) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-investigacion/README.md) | [herramienta M8] | RAW de diagnóstico M8 a DNG, reescrito desde cero | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-investigacion/README.md) | [herramienta M8] | RAW de diagnóstico M8 a DNG, implementación temprana | @BlackCursive | [Repositorio en GitHub](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks, desempaquetado de firmware](06-investigacion/README.md) | [herramienta M8/M9] | Herramientas para desempaquetar firmware M8/M9 | @alexhude | [Repositorio en GitHub](https://github.com/alexhude/LeicaHacks) |
+| [Leica M Darkroom, app de cuarto oscuro](06-investigacion/README.md#leica-m-darkroom) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-investigacion/README.md#m8raw2dng2) | [herramienta M8] | RAW de diagnóstico M8 a DNG, reescrito desde cero | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-investigacion/README.md#m8raw2dng) | [herramienta M8] | RAW de diagnóstico M8 a DNG, implementación temprana | @BlackCursive | [Repositorio en GitHub](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks, desempaquetado de firmware](06-investigacion/README.md#leicahacks) | [herramienta M8/M9] | Herramientas para desempaquetar firmware M8/M9 | @alexhude | [Repositorio en GitHub](https://github.com/alexhude/LeicaHacks) |
 
 ## Color e investigación
 
 | Nombre | Tipo | Características | Autor | Original |
 | --- | --- | --- | --- | --- |
-| [leica-m9-firmware, ingeniería inversa completa](06-investigacion/README.md) | [investigación M9] | ⭐ Ingeniería inversa completa de la M9: estructura, color y tablas de objetivos | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock, emulador de la M9](06-investigacion/README.md) | [investigación M9] | ⭐ Emula una M9 completa en el ordenador con el firmware original: una joya para investigar reparaciones | @DujDDx | [Repositorio en GitHub](https://github.com/DujDDx/leica-bedrock) |
-| [leica-m9-research-public, interior de la cámara](06-investigacion/README.md) | [investigación M9] | Investigación del interior y la interfaz de servicio de la M9 | @saramhs5-art | [Repositorio en GitHub](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9, traslado del color](06-investigacion/README.md) | [color M9] | Lleva el color M9 al móvil y al ordenador | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-investigacion/README.md) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation, LUT de simulación del color](06-investigacion/README.md) | [color M9] | LUT de simulación del color M9 con demo web | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
+| [leica-m9-firmware, ingeniería inversa completa](06-investigacion/README.md#leica-m9-firmware) | [investigación M9] | ⭐ Ingeniería inversa completa de la M9: estructura, color y tablas de objetivos | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-bedrock, emulador de la M9](06-investigacion/README.md#leica-bedrock) | [investigación M9] | ⭐ Emula una M9 completa en el ordenador con el firmware original: una joya para investigar reparaciones | @DujDDx | [Repositorio en GitHub](https://github.com/DujDDx/leica-bedrock) |
+| [leica-m9-research-public, interior de la cámara](06-investigacion/README.md#leica-m9-research-public) | [investigación M9] | Investigación del interior y la interfaz de servicio de la M9 | @saramhs5-art | [Repositorio en GitHub](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9, traslado del color](06-investigacion/README.md#anycam) | [color M9] | Lleva el color M9 al móvil y al ordenador | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-investigacion/README.md#leica-m9-style-lut) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation, LUT de simulación del color](06-investigacion/README.md#m9-simulation) | [color M9] | LUT de simulación del color M9 con demo web | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
 
 ## Directorio completo
 
