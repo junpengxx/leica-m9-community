@@ -46,6 +46,8 @@ guides, and troubleshooting checks.
 - [Keywords](#keywords)
 
 ## Guides & Checks
+> All guides: [04 · Guides](04-guides/README.md) · [05 · Troubleshooting](05-troubleshooting/README.md)
+
 
 <table>
 <tr><th>Category</th><th>Name</th><th>Description</th></tr>
@@ -72,6 +74,8 @@ guides, and troubleshooting checks.
 </table>
 
 ## Firmware
+> All firmware: [01 · Firmware downloads](01-firmware/README.md) · [02 · Community firmware](02-community-firmware/README.md)
+
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
@@ -82,6 +86,8 @@ guides, and troubleshooting checks.
 | [m8-firmware-refresh integrated patches](06-research/m8-firmware-refresh.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
 
 ## Tools
+> All tools: [03 · Repair tools](03-repair-tools/README.md) · [06 · Research projects](06-research/README.md)
+
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
@@ -92,6 +98,8 @@ guides, and troubleshooting checks.
 | [LeicaHacks firmware unpacking](06-research/leicahacks.md) | [M8/M9 tool] | Tools to unpack M8/M9 firmware | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
 
 ## Colour & Research
+> All research projects: [06 · Research projects](06-research/README.md)
+
 
 | Name | Type | Highlights | Author | Original |
 | --- | --- | --- | --- | --- |

@@ -47,6 +47,8 @@ uso y comprobaciones de diagnóstico.
 - [Palabras clave](#palabras-clave)
 
 ## Guías y comprobaciones
+> Todas las guías: [04 · Guías](04-guias/README.md) · [05 · Diagnóstico](05-diagnostico/README.md)
+
 
 <table>
 <tr><th>Categoría</th><th>Nombre</th><th>Descripción</th></tr>
@@ -73,6 +75,8 @@ uso y comprobaciones de diagnóstico.
 </table>
 
 ## Firmware
+> Todo el firmware: [01 · Descargas de firmware](01-firmware/README.md) · [02 · Firmware comunitario](02-firmware-comunitario/README.md)
+
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
@@ -83,6 +87,8 @@ uso y comprobaciones de diagnóstico.
 | [m8-firmware-refresh, parches integrados](06-investigacion/m8-firmware-refresh.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
 
 ## Herramientas
+> Todas las herramientas: [03 · Herramientas de reparación](03-herramientas-reparacion/README.md) · [06 · Proyectos de investigación](06-investigacion/README.md)
+
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
@@ -93,6 +99,8 @@ uso y comprobaciones de diagnóstico.
 | [LeicaHacks, desempaquetado de firmware](06-investigacion/leicahacks.md) | [herramienta M8/M9] | Herramientas para desempaquetar firmware M8/M9 | @alexhude | [Repositorio en GitHub](https://github.com/alexhude/LeicaHacks) |
 
 ## Color e investigación
+> Todos los proyectos de investigación: [06 · Proyectos de investigación](06-investigacion/README.md)
+
 
 | Nombre | Tipo | Características | Autor | Original |
 | --- | --- | --- | --- | --- |

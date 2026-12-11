@@ -45,6 +45,8 @@
 - [关键词](#关键词)
 
 ## 指南与自查
+> 全部指南列表：[04 · 新手指南](04-新手指南/README.md) · [05 · 故障自查](05-故障自查/README.md)
+
 
 <table>
 <tr><th>分类</th><th>名称</th><th>简短描述</th></tr>
@@ -71,6 +73,8 @@
 </table>
 
 ## 固件
+> 全部固件列表：[01 · 固件下载](01-固件下载/README.md) · [02 · 社区固件](02-社区固件/README.md)
+
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
@@ -81,6 +85,8 @@
 | [m8-firmware-refresh 整合补丁](06-研究工具/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
 
 ## 工具
+> 全部工具列表：[03 · 修复工具](03-修复工具/README.md) · [06 · 研究项目收录](06-研究工具/README.md)
+
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
@@ -91,6 +97,8 @@
 | [LeicaHacks 固件解包](06-研究工具/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
 
 ## 色彩与研究
+> 全部研究项目列表：[06 · 研究项目收录](06-研究工具/README.md)
+
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 |
 | --- | --- | --- | --- | --- |
