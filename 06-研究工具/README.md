@@ -11,7 +11,7 @@
 
 | 项目 | 作者 | 做什么 |
 |---|---|---|
-| [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | 目前最完整的 M9 固件拆解：PWAD 容器、1021 字节 XOR 表、CRC-32、20 组色彩矩阵与色调曲线、58 支镜头识别表、双处理器维修控制台；附解包/校验/替换工具与参考显影实现（MIT） |
+| [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) | @jacobjuul | ⭐ 目前最完整的 M9 固件拆解：PWAD 容器、1021 字节 XOR 表、CRC-32、20 组色彩矩阵与色调曲线、58 支镜头识别表、双处理器维修控制台；附解包/校验/替换工具与参考显影实现（MIT） |
 | [leica-bedrock](https://github.com/DujDDx/leica-bedrock) | @DujDDx | ⭐ M9 模拟器：在电脑上运行原厂 1.216 主处理器固件（BF547），带屏幕/按键/虚拟 SD 卡/USB，供维修与保存研究，目标是重建 CCD 坏点重映射等维修知识；不含徕卡固件，需用户自备 1.216 文件（SHA-256 与本仓存档一致）；非商业许可 PolyForm Noncommercial 1.0.0（patches 为 GPL-3.0+）；2026-12-10 创建，中英双语 README。⚠️ 警告：实验用的 `M9DbgCmd.ini` 绝不能插进真机 |
 | [LeicaHacks](https://github.com/alexhude/LeicaHacks) | @alexhude | 早期 M 固件逆向工具集：`pwadsplit` 解包 M8/M9 固件包，`xortool` 处理 M9 固件 XOR 加密 |
 | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) | @saramhs5-art | M9/M9-P 1.216 机身内部研究笔记：USB/PTP、维修初始化、存储与 FIS/NOR、常驻接口；只发研究结论与离线工具，不含固件与反汇编 |
