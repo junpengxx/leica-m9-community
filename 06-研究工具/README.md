@@ -21,7 +21,7 @@
 | 项目 | 作者 | 是什么 | 做什么 |
 | --- | --- | --- | --- |
 | <a id="offline-m9"></a>[OffLineM9](anycam-offlinem9.md) | @benbaobaoshigemi | RAW 渲染复刻 | 逆向小米 17 Ultra「徕卡一瞬 · M9」的离线 RAW 渲染复刻，含 M9 风格分析与节点核对表 |
-| <a id="anycam"></a>[AnyCam](anycam-offlinem9.md) | @benbaobaoshigemi | 色彩移植工具 | 虚拟传感器色彩移植：把 M9 CCD 色彩与黑白、富士胶片模拟等管线移植到任意 RAW（GPL-3.0） |
+| <a id="anycam"></a>[AnyCam](anycam-offlinem9.md) | @benbaobaoshigemi | 色彩移植工具 | 虚拟传感器色彩移植：把 M9 CCD 色彩与黑白、富士胶片模拟等管线移植到任意 RAW（GPL-3.0-or-later） |
 | <a id="leica-m9-style-lut"></a>[leica-m9-style-lut](leica-m9-style-lut.md) | @LaowuENT | 色彩 LUT | 从 M9 固件（1.210/1.216）提取的风格 LUT：Capture One ICC、通用 .cube、Lightroom XMP，黑白/老照片/彩色 |
 | <a id="leica-m-darkroom"></a>[leica-m-darkroom](leica-m-darkroom.md) | @marvinsir | 手机暗房 App | Android 离线暗房 App：M9 CCD 色彩模型在手机本地显影 RAW，含胶片负片显影与 LUT |
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | 色彩模拟 LUT | M9 色彩科学模拟：STD 33 点 .cube LUT（Rec.709）与网页演示 |
@@ -31,7 +31,7 @@
 | 项目 | 作者 | 是什么 | 做什么 |
 | --- | --- | --- | --- |
 | <a id="leicam8-mod"></a>[LeicaM8-mod](leicam8-mod.md) | @lukebaze | M8 胶片固件 | 给 M8 JPG 管线做 Kodachrome 64 / Portra 160 胶片外观（柯达数据表建模），可与 14-bit DNG 补丁合并刷入 |
-| <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | M8 固件补丁 | M8 社区固件补丁：14-bit DNG、用户预设、拨轮 EV/ISO 等；不附带徕卡固件、用户自备原厂文件打补丁的模式值得 M9 借鉴 |
+| <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | M8 固件补丁 | M8 社区固件补丁：14-bit DNG、INFO 机身统计、拨轮 EV/ISO 等；不附带徕卡固件、用户自备原厂文件打补丁的模式值得 M9 借鉴 |
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](m8-firmware-refresh.md) | @WarsawYing | M8 整合补丁 | M8 2.014 整合补丁：方向键 ISO/白平衡偏移、A/B 双 JPG 外观切换、14-bit DNG，整合 gasdevmco 与 lukebaze 的工作（中英双语文档） |
 | <a id="m8raw2dng2"></a>[m8raw2dng2](m8raw2dng2.md) | @botrx555 | RAW 转 DNG 工具 | 净室重写的 Python 工具：把 M8 诊断模式 RAW 转储转成 DNG |
 | <a id="m8raw2dng"></a>[m8raw2dng](m8raw2dng.md) | @BlackCursive | RAW 转 DNG 工具 | M8 RAW 转 DNG 工具（早期实现） |
@@ -39,7 +39,7 @@
 ## 相关但不是 M9（防混淆）
 
 - <a id="open-camera-firmware"></a>[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)（@iampaulc）：
-  徕卡支持是 D-Lux / V-Lux 类 Venus 引擎机器，与 M9 无关。
+  徕卡支持是 D-Lux / V-Lux / C-Lux 类 Venus 引擎机器及 Q（.quf），与 M9 无关。
 - libgphoto2：M9 在 USB/PTP 控制支持列表内（传文件/遥控，不刷机）。
 
 ## 收录标准

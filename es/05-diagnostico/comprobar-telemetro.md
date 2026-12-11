@@ -41,8 +41,10 @@ objetivos con bordes claros.
 
 1. Gira el objetivo a infinito (hasta el tope).
 2. Apunta al borde de un edificio **muy lejano**, una antena o una ladera
-   distante: cuanto más lejos, mejor, cientos de metros o más. Un edificio
-   a unas decenas de metros no es infinito y te engañará.
+   distante: cuanto más lejos, mejor, idealmente más de un kilómetro (las
+   referencias de calibración usan objetivos a 3 km o más, o la luna/las
+   estrellas); unos cientos de metros solo sirven como comprobación
+   aproximada, y un edificio a unas decenas de metros no es infinito.
 3. Las dos imágenes del parche deberían coincidir exactamente, sin
    desplazamiento horizontal ni vertical.
 4. Gira el anillo un poco hacia atrás desde infinito: las imágenes deben
@@ -61,7 +63,7 @@ objetivos con bordes claros.
    bien pero el enfoque cae sistemáticamente por delante o por detrás en
    todos los fotogramas, hay un problema de calibración. No juzgues en la
    pequeña pantalla de la cámara: no se ve con suficiente claridad al ampliar.
-4. Si puedes, añade una prueba a media distancia (unos 3–5 m): infinito,
+4. Si puedes, añade una prueba a media distancia (unos 10 m es el punto de comprobación habitual; 3–5 m como aproximación): infinito,
    corta y media distancia precisos es lo que «preciso» significa de verdad.
 
 ### Comprobación 3: alineación vertical
@@ -116,7 +118,7 @@ infinito y vertical), pero «ajustable» no significa «apto para principiantes�
 - Los puntos de ajuste son pequeños; herramientas inadecuadas resbalan y
   rayan, y presionar el brazo del telémetro puede convertir una simple
   deriva en daño mecánico.
-- El ajuste vertical implica tocar la zona del punto rojo / tornillo frontal;
+- El ajuste vertical implica retirar el punto rojo y usar una herramienta excéntrica especial por su orificio (M8/M9 necesitan la herramienta especial, no la llave hexagonal usada desde la M240);
   piezas pequeñas y un sellado mal rehecho dejan marcas que afectan al
   aspecto y al valor de reventa.
 - Ajustar infinito sin verificar corta distancia produce fácilmente
@@ -159,3 +161,4 @@ no solo la historia de éxito de un tutorial.
 - Photo.net, discusión de calibración telemétrica (objetivo o cuerpo primero, infinito como referencia, ajuste de linealidad): https://www.photo.net/forums/topic/21815-rangefinder-calibration/
 - L-Camera-Forum, los tres ajustes telemétricos de la serie M y riesgos de herramientas: https://www.l-camera-forum.com/topic/335096-m11-35mm-summilux-fle-wide-open-f14-infinity-focus-expectation-on-focus-point/page/3/
 - Comprobaciones de compra de una M usada (prueba de coincidencia a infinito): https://elle-et-lui-photographie.fr/en/journal/leica-m-doccasion-les-points-a-verifier-avant-dacheter
+- 35mmc, los tres ajustes telemétricos de la serie M (horizontal/vertical/linealidad) y calibración iterativa: https://www.35mmc.com/11/03/2018/leica-rangefinder-well-calibrated/

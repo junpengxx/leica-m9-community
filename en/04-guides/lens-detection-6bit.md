@@ -93,8 +93,12 @@ own test shots):
 - Voigtländer 15mm f/4.5 → 16-18-21mm at the 16mm setting;
 - Zeiss Distagon 18mm f/4 ZM → Super-Elmar-M 18mm f/3.8;
 - Zeiss Biogon 21mm f/2.8 ZM, Voigtländer 21mm f/4 →
-  Elmarit-M 21mm f/2.8 ASPH;
-- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH.
+  Elmarit-M 21mm f/2.8 ASPH (another code table suggests the
+  non-ASPH Elmarit-M 21mm f/2.8 for the Zeiss 21mm — the tables
+  disagree, to be verified; test both against a white wall);
+- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH
+  (only for the version converted to 35mm framelines; the 28mm-
+  frameline version pairs with a different model).
 
 To verify: photograph a white wall or even sky and check corner
 brightness and colour. Over- or under-corrected, try the neighbouring
@@ -105,10 +109,11 @@ model is close enough.
 
 The M8's weak IR cut turned black fabrics purple, so a UV/IR filter on
 the lens was mandatory and its corrections assume the filter is fitted.
-The M9's new cover glass cuts IR much more strongly and Leica states
-external UV/IR filters are no longer needed; an M8-era filter on an M9
-can itself cause colour shift and vignetting (community experience) —
-don't mix them up. A plain UV protection filter is a different thing;
+The M9's thicker cover glass cuts IR much more strongly and Leica
+states external UV/IR filters are no longer needed. Leica's FAQ on
+sharing lenses between both bodies: at 35mm and longer the filter
+can stay on; wider than 35mm it is not recommended, as the filter
+causes colour shift in the corners. A plain UV protection filter is a different thing;
 whether to use one on the M9 is personal preference.
 
 ## Notes
@@ -129,8 +134,13 @@ whether to use one on the M9 is personal preference.
 - "Off gives a more original image" — with wide-angles, Off leaves
   vignetting and edge shift that post-processing may not fully fix.
   Selecting the right model is usually better.
-- "An M8 UV/IR filter is safer on the M9 too" — the opposite; it can
-  introduce colour shift and vignetting.
+- "An M8 UV/IR filter is safer on the M9 too" — the M9 doesn't
+  need one; leaving it on is fine at 35mm and longer, but wider
+  than 35mm it introduces corner colour shift.
+
+## Lenses that must not be mounted (per the manual)
+
+Most M-mount lenses fit, but the manual lists exceptions: the Hologon 15mm f/8, the Summicron 50mm f/2 with close-focusing range, and the 1954–1968 collapsible Elmar 90mm f/4 must not be used; never collapse a collapsible lens on the camera (the current Macro-Elmar-M 90mm f/4 excepted) — it can damage the body.
 
 ## Sources
 

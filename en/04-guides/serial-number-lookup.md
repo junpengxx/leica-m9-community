@@ -26,8 +26,8 @@ Leica bodies and lenses run in separate number sequences that have nothing to do
 
 ## Where the numbers are
 
-- **Body number**: on the M9 / M9-P / M-E it is engraved on the hot shoe (the M9-P and M-E also have the model name engraved there), and it can be checked in the camera info menu; sometimes it is also marked inside the baseplate. When buying used, all markings should agree — and since a hot shoe can be replaced, do not rely on that one marking alone (community experience).
-- **Lens number**: usually engraved on the front ring, together with the lens name; on some newer lenses near the mount or on the aperture ring.
+- **Body number**: on the M9 / M9-P / M-E it is engraved on the hot shoe (the M9-P and M-E also have the model name engraved there), and it can be checked in the camera menu; the baseplate/body base may also carry a marking. When buying used, all markings should agree — and since a hot shoe can be replaced, do not rely on that one marking alone (community experience).
+- **Lens number**: usually engraved on the front ring, together with the lens name; on some newer lenses near the mount.
 - Reading the digits: worn 3, 5, 6, 8 and 9 shapes are easily misread; photograph the engraving under angled light and zoom in (community experience).
 - Third-party lenses (Voigtländer, Zeiss ZM, etc.) are not in Leica tables — no result is normal and is no reason to distrust the lens; judge those by their own numbering and condition.
 
@@ -37,10 +37,10 @@ Leica bodies and lenses run in separate number sequences that have nothing to do
 |---|---|---|
 | [MF Camera Leica serial number guide](https://www.mfcamera.com/pages/leica-serial-number-guide) | Bodies + lenses | 1923–2012, including digital M (M8/M9) |
 | [Ken Rockwell lens serial numbers](https://www.kenrockwell.com/leica/lens-serial-numbers.htm) | Lenses | 1931–2012 |
-| [Underpriced camera serial lookup](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Bodies | Body batch matching |
+| [Underpriced camera serial lookup](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Bodies | 1923–2006, body batch matching (no M9) |
 | [Leica Wiki serial number links](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Number_Links_for_Leica_Cameras_and_Lenses) | Bodies + lenses | Index of serial tables |
 | [my-leica.com serial lookup](https://my-leica.com/) | Bodies + lenses | Chinese site: bodies 1923–2006, lenses 1933–2005 (no M9 bodies) |
-| [i50mm body serial lookup](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Bodies | Chinese site: body serial table, enter number for year/model |
+| [i50mm body serial lookup](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Bodies | Chinese site: body serial table to 2006 (ends with an early M8 range; no M9 / M-E) |
 
 How each is used, and its limits:
 
@@ -49,14 +49,14 @@ How each is used, and its limits:
 - **Underpriced**: enter a body number to match published batches, returning model and allocation year, with explicit notes that the year is when the block was assigned (possibly before the camera was built or sold) and that a matching number does not prove originality or authenticity. Note: its data ends in 2006, so it **cannot look up M9 bodies**; it suits older film bodies.
 - **Leica Wiki index page**: not a lookup tool but a link index to the various serial tables, with a lens range-by-year table on the page itself (1931–2015). Start here to dig into a specific model's batch table; individual model pages (such as the M9 page) carry their own serial tables.
 - **my-leica.com**: Chinese-language interface; enter a number for model, year and production quantity. Bodies only to 2006 and lenses only to 2005, so **no M9 bodies**; suited to older bodies and lenses. The site notes its data is for reference, with Leica as the authority.
-- **i50mm**: Chinese site; enter a body number to locate year, model and variant, above a full body-serial table with multi-range highlighting. Coverage centres on film bodies — check whether the table contains your range before concluding anything about an M9 (its digital-M coverage is to verify); no match does not mean the number is wrong.
+- **i50mm**: Chinese site; enter a body number to locate year, model and variant, above a full body-serial table with multi-range highlighting. Checked directly: its table ends in 2006, the last row being the M8 range starting at 3195001, so it cannot look up an M9 / M-E; no match does not mean the number is wrong.
 
 ## How to use them
 
 1. Enter body and lens numbers separately — the two ranges are unrelated.
 2. The result is the year that number block was **allocated** to a model batch: Leica reserved blocks before production, so actual assembly, completion or sale may differ by about a year (±1 year). Treat it as approximate, not an exact build date, and do not argue with a seller over a one-year difference.
-3. M9 bodies (launched 2009) usually sit around the 3.8-million range, M9-P and M-E later; a big mismatch with the seller's story deserves questions (community experience). Published M9 / M9-P ranges start around 3,803,931 and run forward year by year (compiled by MF Camera; shared ranges, so year estimates only).
-4. No result? Do not panic. First re-check the digits, confirm you did not put a lens number into a body lookup, and confirm the site's coverage reaches your camera (my-leica.com and Underpriced cannot look up an M9 at all).
+3. Early M9 bodies (launched 2009) fall in the 2009 shared range (MF Camera estimates 3510302–3803930); MF Camera's M9 / M9-P table starts with 3,803,931 in 2010 and runs forward year by year, with M9-P and M-E later. A big mismatch with the seller's story deserves questions (community experience). These are shared ranges, so year estimates only.
+4. No result? Do not panic. First re-check the digits, confirm you did not put a lens number into a body lookup, and confirm the site's coverage reaches your camera (my-leica.com, Underpriced and i50mm cannot look up an M9 at all).
 5. A serial number only dates a batch — it **cannot prove authenticity, originality, or that the camera was never opened**: engravings can be faked, hot shoes and top plates can be swapped, and factory upgrades kept the old number. Still run the [used-buying checklist](used-buying-checklist.md); for shutter count see [shutter count](../05-troubleshooting/shutter-count.md), for corrosion see [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md).
 
 ## Common misconceptions

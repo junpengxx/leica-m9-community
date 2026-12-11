@@ -10,7 +10,7 @@
 
 The M9 / M9-P / M-E were launched around 2009–2012, so every example is now well over a decade old. Cosmetic condition only tells you how carefully it was handled; what decides whether it still shoots properly — and what it is worth — is the sensor, the rangefinder and the shutter.
 
-Corrosion matters most: the coating on the sensor cover glass can corrode. Leica publicly acknowledged this at the end of 2014; sensors fitted from June 2015 were a revised, corrosion-resistant version; in August 2020 Leica announced the CCD was out of production and sensor replacement would no longer be offered (subject to Leica's current policy — see [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md)). In other words, a corroded body can no longer be fixed through Leica; your options are a third-party cover-glass replacement or a price that reflects the defect. That is why you check it first: if it fails, there is nothing left to negotiate.
+Corrosion matters most: the sensor cover glass can develop corrosion spots (Leica describes corrosion following damage to its coating). Leica publicly acknowledged this at the end of 2014; sensors fitted from June 2015 were a revised, corrosion-resistant version; in August 2020 Leica announced the CCD was out of production and sensor replacement would no longer be offered (subject to Leica's current policy — see [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md)). In other words, a corroded body can no longer be fixed through Leica; your options are a third-party cover-glass replacement or a price that reflects the defect. That is why you check it first: if it fails, there is nothing left to negotiate.
 
 Below: the three must-checks (buy or walk away, and at what price), the walk-through (reasons to negotiate), then negotiating and buying remotely. Anything marked "community experience" is accumulated owner knowledge, not an official Leica standard.
 
@@ -27,7 +27,7 @@ Below: the three must-checks (buy or walk away, and at what price), the walk-thr
 
 How to check (full steps in [CCD corrosion check](../05-troubleshooting/ccd-corrosion.md)):
 
-1. Lowest ISO (160), shoot DNG+JPEG or JPEG only.
+1. Lowest native ISO, 160 (80 is a pull setting), shoot DNG+JPEG or JPEG only.
 2. Mount a 35mm or 50mm lens and stop right down (f/16 or f/22).
 3. Point at a clear sky or a pale wall: focus at closest distance for sky, at infinity for a wall — either way the image should be completely defocused. Move the camera during the exposure to blur out any background detail.
 4. Copy the file to a computer and inspect at 100%:
@@ -36,7 +36,7 @@ How to check (full steps in [CCD corrosion check](../05-troubleshooting/ccd-corr
 
 Note: at wide apertures corrosion spots are nearly invisible, so pretty sample photos from the seller prove nothing. Shoot the sky test yourself and look at the original file.
 
-If the seller claims the sensor was replaced, ask for the paperwork (a Leica service document showing body serial number and date). A CCD ID of 15 or higher in the hidden menu is taken by the community to indicate the revised sensor, but that is community experience, not an official criterion, and it does not replace paperwork plus a sky test. Firmware version proves nothing about the sensor either.
+If the seller claims the sensor was replaced, ask for the paperwork (a Leica service document showing body serial number and date). A CCD ID of 15 or higher in the hidden menu is taken by the community to indicate the revised sensor (other thresholds also circulate online — to verify), but that is community experience, not an official criterion, and it does not replace paperwork plus a sky test. Firmware version proves nothing about the sensor either.
 
 ### 2. Shutter count
 
@@ -74,7 +74,7 @@ Rule out the lens first: test with your own known-good lens, and swap lenses if 
 
 ## Accessories check
 
-The original package roughly included: body cap, battery (14464), charger (14470, with mains cables), carrying strap and a USB cable (the M-E has no USB port, so presumably no USB cable — exact contents by market and year, to verify). Go through them one by one:
+The original package roughly included: body cap, battery (14464), charger (14470, with mains cables) and carrying strap; the M9 / M9-P also included a USB cable, while the M-E has no USB port and its official included-accessories list (battery, charger with power cables, 12V charging cable, strap, body cap) has no USB cable. Exact contents vary by market and year. Go through them one by one:
 
 - Missing charger or battery: you will have to buy them; deduct from the price.
 - Missing baseplate or body cap: hard to source, especially the baseplate.

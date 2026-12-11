@@ -11,14 +11,14 @@
 La M9 fue la primera M digital de formato completo de Leica, presentada el 9 de septiembre de 2009. Después Leica hizo dos variantes sobre el mismo cuerpo y sensor:
 
 - **M9 (2009)**: el modelo estándar. Leica Wiki registra su producción de septiembre de 2009 a julio de 2012.
-- **M9-P (2011)**: la versión «discreta», anunciada el 21 de junio de 2011 y a la venta desde julio. Leica la dirigía a fotógrafos profesionales, como más discreta y resistente. Leica Wiki registra su producción de 2011 a 2014.
-- **M-E (Typ 220, 2012)**: el modelo de entrada (la E es de Entry), anunciado en septiembre de 2012 junto a la M (Typ 240), y el más barato de las tres nuevo. Las fuentes registran producción hasta 2015 (mes exacto de fin por verificar), tras lo cual la M (Typ 262) ocupó el puesto de entrada.
+- **M9-P (2011)**: la versión «discreta», anunciada el 21 de junio de 2011 y a la venta desde julio. Leica la dirigía a fotógrafos profesionales, como más discreta y resistente. Las fechas de producción difieren según la fuente: Leica Wiki registra 2011–2014 y otras fuentes, producción hasta 2012; año de fin por verificar.
+- **M-E (Typ 220, 2012)**: el modelo de entrada (la E es de Entry), anunciado en septiembre de 2012 junto a la M (Typ 240), y el más barato de las tres nuevo. Varias fuentes registran una producción de 2012–2015, tras lo cual la M (Typ 262) ocupó el puesto de entrada.
 
 No la confundas con la M-E (Typ 240) de 2019: esa es una cámara CMOS de 24 MP, una máquina completamente distinta de la M-E CCD (Typ 220) de la que habla esta página. Al comprar de segunda mano, revisa el número Typ.
 
 ## En común (todo lo que afecta a la foto es idéntico)
 
-- Mismo CCD full frame de 18 MP (5212×3472); misma calidad, mismo rango ISO (80–2500) y mismo firmware (último 1.216). Las fotos salen igual con las tres.
+- Mismo CCD full frame de 18 MP (5212×3472); misma calidad, mismo rango ISO (nativo 160–2500, más un ajuste pull de 80) y mismo firmware (último 1.216). Las fotos salen igual con las tres.
 - Mismo visor 0,68x y marcos 28/90, 35/135, 50/75, con cambio automático según el objetivo; mismo mecanismo de telémetro.
 - Mismo chasis: cuerpo de magnesio fundido con tapa superior e inferior de latón, mismas medidas aproximadas de 139×37×80 mm.
 - Batería (BP-SCL1 / 14464), cargador (14470), tapa inferior, correa y demás accesorios son comunes a las tres: ver [batería y cargador](bateria-cargador.md).
@@ -29,7 +29,7 @@ No la confundas con la M-E (Typ 240) de 2019: esa es una cámara CMOS de 24 MP, 
 | | M9 (2009) | M9-P (2011) | M-E Typ 220 (2012) |
 |---|---|---|---|
 | Posición | estándar | discreta, orientada a profesionales | de entrada, la más barata nueva |
-| Cristal de pantalla | normal | **zafiro**, antiarañazos, con tratamiento antirreflejos por ambas caras | normal (como la M9) |
+| Cristal de pantalla | normal | **zafiro**, antiarañazos, con tratamiento antirreflejos por ambas caras | normal (fuentes en conflicto, por verificar: Imaging Resource dice como la M9, Apotelyt dice zafiro) |
 | Frontal | punto rojo + letras M9 | sin punto rojo ni letras M9; «Leica» en caligrafía grabado arriba | punto rojo, sin letras de modelo en el frontal; «Leica M-E» grabado en la zapata |
 | Revestimiento | piel sintética | vulcanita, textura más gruesa y agarre más seguro | piel sintética (como la M Monochrom CCD, tacto más blando) |
 | Colores | gris acero / negro | cromo plata / negro | solo gris antracita (con un toque azulado) |
@@ -68,4 +68,5 @@ Elijas la que elijas, el orden es el mismo: pasa la [lista de comprobación de s
 - Nota de prensa de la Leica M9-P (21 de junio de 2011: cristal de zafiro, vulcanita, sin punto rojo, grabado caligráfico, cromo plata / negro, venta en julio) https://leicarumors.com/2011/06/21/leica-m9-p-now-official.aspx/amp/
 - Red Dot Forum: la M-E comparada en mano con la M9 / M9-P (sin palanca de marcos, sin USB, acabado antracita, grabado en la zapata, revestimiento) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - Imaging Resource: avance de la M-E (Typ 220) (septiembre de 2012, posición de entrada, tres diferencias con la M9, cristal normal y piel sintética) https://www.imaging-resource.com/cameras/leica-m-e-typ-220-review/
+- Apotelyt: resumen del sistema Leica M (registra cristal de zafiro en la M-E, en conflicto con lo anterior, por verificar) https://apotelyt.com/camera-line/leica-m-system
 - Red Dot Forum: novedades de la política de corrosión CCD (modelos afectados: M9 / M9-P / M-E) https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/

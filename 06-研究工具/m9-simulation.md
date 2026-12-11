@@ -37,7 +37,7 @@
 ## 相关项目
 
 - [leica-m9-style-lut](leica-m9-style-lut.md)：从原厂固件提取的 LUT，来源不同可对比
-- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：把 M9 色彩移植到手机和电脑
+- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：在电脑上把 M9 色彩移植到任意 RAW
 
 ---
 

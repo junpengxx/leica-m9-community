@@ -16,7 +16,7 @@ Hay tres tipos según marcos: **28/90, 35/135 y 50/75**; una pestaña del anillo
 
 Orden de montaje: **enrosca primero el adaptador bien firme en el objetivo y luego monta el conjunto en el cuerpo**. Al revés, la pestaña de bloqueo a infinito de objetivos antiguos puede chocar con la palanca de marcos.
 
-Con bloqueo a infinito ojo a la muesca: los anillos antiguos (Tipo I) tienen un recorte justo donde lee el código 6-bit y no se pueden codificar; los nuevos rellenan esa zona y añaden rebajes de codificación. Si vas a codificar, compra anillo preparado.
+Con bloqueo a infinito ojo a la muesca: los anillos antiguos (Tipo I) tienen un recorte (para el bloqueo) justo donde lee el código 6-bit y no se pueden codificar; los Tipo II rellenan esa zona y se pueden codificar, pero son incompatibles con objetivos con bloqueo a infinito; los Tipo III hacen ambas cosas: rebajes de codificación y hueco para el bloqueo. Si necesitas codificar y usas objetivos con bloqueo, compra Tipo III.
 
 Objetivos de réflex (Nikon, Canon FD, etc.) en una M no tienen acoplamiento telemétrico y la M9 no tiene live view: solo enfoque por zonas. No recomendado (experiencia de la comunidad).
 
@@ -32,7 +32,7 @@ Tacto de apertura/enfoque y distancia mínima varían por marca; el acoplamiento
 
 ## Codificación 6-bit y selección manual
 
-Los objetivos de terceros no traen código 6-bit: el cuerpo no los identifica, sin corrección de viñeteo/borde rojo y sin focal en EXIF. Dos soluciones con el mismo efecto:
+La mayoría de objetivos de terceros no traen código 6-bit: el cuerpo no los identifica, sin corrección de viñeteo/borde rojo y sin focal en EXIF. Dos soluciones con el mismo efecto:
 
 **Selección manual (gratis, empieza por aquí)**: activa la detección manual en el menú y elige el modelo Leica más cercano en focal y apertura. Los angulares (28 mm o más) deben ser exactos: elegir mal hace dañina la corrección. Ver [detección de objetivo y 6-bit](deteccion-objetivo-6bit.md).
 

@@ -12,11 +12,11 @@ perfil de campo plano.
 
 | Dato | Contenido |
 |---|---|
-| Autor | Sandy |
+| Autor | Sandy McGuffog |
 | Publicación original | https://sites.google.com/site/cornerfix/ |
-| Licencia | GPL (código abierto) |
+| Licencia | GPL (código abierto; algunas partes con copyright de Adobe, según la página del autor) |
 | Tipo | Corrección en posproducción (trabaja sobre RAW/DNG ya fotografiados, sin tocar la cámara) |
-| Compatibilidad | Cuerpos M8 / M9 con objetivos gran angular y ultra gran angular |
+| Compatibilidad | M8 / M9 y otros cuerpos convertibles a DNG con gran angular; Windows XP o posterior / Mac (Intel, OS X 10.6 o posterior desde 1.4.2.1) |
 
 ## Qué es
 

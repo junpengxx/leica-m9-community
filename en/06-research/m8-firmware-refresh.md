@@ -15,7 +15,7 @@
 
 ## Plain-English introduction
 
-This is a new integrated patch from December 2026 (currently ver1), with Chinese and English documentation. It puts gasdevmco's 14-bit DNG (a raw file recording far more tonal steps) and camera statistics together with lukebaze's Kodachrome 64 / Portra 160 film looks in a single update file, then redesigns the shooting controls: ISO and white balance used to live in menus; now the arrow keys and rear dial handle them directly.
+This is an integrated patch released in December 2026 (ver1 when checked 2026-12-11), with Chinese and English documentation. It puts gasdevmco's 14-bit DNG (a raw file recording far more tonal steps) and camera statistics together with lukebaze's Kodachrome 64 / Portra 160 film looks in a single update file, then redesigns the shooting controls: ISO and white balance used to live in menus; now the arrow keys and rear dial handle them directly.
 
 The handiest new feature is A/B look switching: assign a JPG look to slot A and another to slot B (B starts as black & white), then press the right arrow while shooting to flip between them — colour on A, black & white on B, same scene, one press, no menus. White balance can also be shifted: blue–amber and green–magenta, four steps each way, effectively a fixed offset on top of auto white balance, handy against the M8's colour casts.
 
@@ -38,7 +38,7 @@ You need: an M8 on firmware 2.014, your own official 2.014 file `m8-2_014.upd` (
 
 Flashing risk and rollback (important):
 
-- A brand-new project (ver1, December 2026); how widely it has been tested on cameras is not stated in the original repo. Flash at your own risk.
+- A new project (ver1, December 2026, checked 2026-12-11); how widely it has been tested on cameras is not stated in the original repo. Flash at your own risk.
 - The original repo does not describe a rollback procedure. The prudent approach is the same as the other projects: before flashing, prepare a separate card holding only the stock `m8-2_014.upd` so you can flash back to stock; flash on a full battery and do not touch the switch, battery or card while it runs.
 - The generated update has a published SHA-256 checksum — compare it before flashing to be sure the file is intact and the right one.
 

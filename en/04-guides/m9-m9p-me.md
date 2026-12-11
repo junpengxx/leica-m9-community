@@ -11,14 +11,14 @@
 The M9 was Leica's first full-frame digital M, launched on 9 September 2009. Leica then built two variants on the same body and sensor:
 
 - **M9 (2009)**: the standard model. Leica Wiki records production from September 2009 to July 2012.
-- **M9-P (2011)**: the "discreet" version, announced 21 June 2011 and on sale from July. Leica pitched it at professional photographers as more unobtrusive and more resilient. Leica Wiki records production from 2011 to 2014.
-- **M-E (Typ 220, 2012)**: the entry-level model (E for Entry), announced in September 2012 alongside the M (Typ 240), and the cheapest of the three when new. Sources record production until 2015 (exact end month to verify), after which the M (Typ 262) took over the entry slot.
+- **M9-P (2011)**: the "discreet" version, announced 21 June 2011 and on sale from July. Leica pitched it at professional photographers as more unobtrusive and more resilient. Production dates conflict between sources: Leica Wiki records 2011–2014, other sources record production until 2012 — end year to verify.
+- **M-E (Typ 220, 2012)**: the entry-level model (E for Entry), announced in September 2012 alongside the M (Typ 240), and the cheapest of the three when new. Several sources record a 2012–2015 production run, after which the M (Typ 262) took over the entry slot.
 
 Careful not to confuse it with the M-E (Typ 240) of 2019 — that is a 24 MP CMOS camera, a completely different machine from the CCD M-E (Typ 220) covered here. Check the Typ number when buying used.
 
 ## Shared (everything that affects the picture is identical)
 
-- Same 18 MP full-frame CCD (5212×3472); identical image quality, ISO range (80–2500) and firmware (latest 1.216). The photos look the same from all three.
+- Same 18 MP full-frame CCD (5212×3472); identical image quality, ISO range (native 160–2500, plus an ISO 80 pull setting) and firmware (latest 1.216). The photos look the same from all three.
 - Same 0.68x viewfinder, same frameline pairs 28/90, 35/135, 50/75, switched automatically by the lens; same rangefinder mechanism.
 - Same body shell: die-cast magnesium body with brass top deck and baseplate, same dimensions of roughly 139×37×80 mm.
 - Battery (BP-SCL1 / 14464), charger (14470), baseplate, strap and other accessories are common to all three — see [battery and charger](battery-charger.md).
@@ -29,7 +29,7 @@ Careful not to confuse it with the M-E (Typ 240) of 2019 — that is a 24 MP CMO
 | | M9 (2009) | M9-P (2011) | M-E Typ 220 (2012) |
 |---|---|---|---|
 | Positioning | standard | discreet, professional-leaning | entry model, cheapest when new |
-| Screen glass | plain glass | **sapphire glass**, extremely scratch-resistant, anti-reflective coating both sides | plain glass (same as M9) |
+| Screen glass | plain glass | **sapphire glass**, extremely scratch-resistant, anti-reflective coating both sides | plain glass (sources conflict, to verify: Imaging Resource says same as M9, Apotelyt says sapphire) |
 | Front markings | red dot + M9 badge | no red dot, no M9 lettering; Leica script engraved on top | red dot, no model lettering on the front; "Leica M-E" engraved on the hot shoe |
 | Covering | leatherette | vulcanite, coarser texture, surer grip | leatherette (same as the CCD M Monochrom, softer feel) |
 | Colours | steel grey paint / black paint | silver chrome / black paint | anthracite grey only (slight blue tint) |
@@ -68,4 +68,5 @@ Whichever you choose, the order is the same: run the [used-buying checklist](use
 - Leica M9-P press release (21 June 2011: sapphire glass, vulcanite, no red dot, script engraving, silver chrome / black paint, July availability) https://leicarumors.com/2011/06/21/leica-m9-p-now-official.aspx/amp/
 - Red Dot Forum: M-E compared with M9 / M9-P in hand (no frameline lever, no USB, anthracite finish, hot-shoe engraving, covering) https://www.reddotforum.com/content/2012/10/the-leica-m-e-compared/
 - Imaging Resource: M-E (Typ 220) preview (September 2012, entry positioning, three differences from the M9, plain glass and leatherette) https://www.imaging-resource.com/cameras/leica-m-e-typ-220-review/
+- Apotelyt: Leica M system overview (records an M-E sapphire screen cover, conflicting with the above — to verify) https://apotelyt.com/camera-line/leica-m-system
 - Red Dot Forum: CCD corrosion policy update (affected models include M9 / M9-P / M-E) https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/

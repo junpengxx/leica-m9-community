@@ -26,8 +26,8 @@ Los cuerpos y los objetivos Leica llevan secuencias de numeración separadas, si
 
 ## Dónde están los números
 
-- **Número del cuerpo**: en la M9 / M9-P / M-E va grabado en la zapata de flash (la M9-P y la M-E llevan además el nombre del modelo grabado ahí) y puede comprobarse en el menú de información de la cámara; a veces también está marcado dentro de la tapa inferior. Al comprar de segunda mano, todas las marcas deben coincidir; y como la zapata se puede cambiar, no te fíes solo de esa marca (experiencia de la comunidad).
-- **Número del objetivo**: normalmente grabado en el anillo frontal, junto al nombre del objetivo; en algunos objetivos recientes, cerca de la montura o en el anillo de diafragma.
+- **Número del cuerpo**: en la M9 / M9-P / M-E va grabado en la zapata de flash (la M9-P y la M-E llevan además el nombre del modelo grabado ahí) y puede comprobarse en el menú de la cámara; la tapa inferior/base del cuerpo también puede llevar una marca. Al comprar de segunda mano, todas las marcas deben coincidir; y como la zapata se puede cambiar, no te fíes solo de esa marca (experiencia de la comunidad).
+- **Número del objetivo**: normalmente grabado en el anillo frontal, junto al nombre del objetivo; en algunos objetivos recientes, cerca de la montura.
 - Al leer los dígitos: los 3, 5, 6, 8 y 9 gastados se confunden con facilidad; fotografía el grabado con luz rasante y amplíalo (experiencia de la comunidad).
 - Los objetivos de terceros (Voigtländer, Zeiss ZM, etc.) no están en las tablas de Leica: que no aparezcan es normal y no es motivo para desconfiar del objetivo; júzgalos por su propia numeración y su estado.
 
@@ -37,10 +37,10 @@ Los cuerpos y los objetivos Leica llevan secuencias de numeración separadas, si
 |---|---|---|
 | [MF Camera: guía de números de serie Leica](https://www.mfcamera.com/pages/leica-serial-number-guide) | Cuerpos + objetivos | 1923–2012, incluye M digitales (M8/M9) |
 | [Ken Rockwell: números de serie de objetivos](https://www.kenrockwell.com/leica/lens-serial-numbers.htm) | Objetivos | 1931–2012 |
-| [Underpriced: consulta de número de cuerpo](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Cuerpos | Coincidencia por lote de cuerpo |
+| [Underpriced: consulta de número de cuerpo](https://www.underpriced.app/tools/leica-camera-serial-number-lookup) | Cuerpos | 1923–2006, coincidencia por lote (sin M9) |
 | [Leica Wiki: enlaces de números de serie](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Number_Links_for_Leica_Cameras_and_Lenses) | Cuerpos + objetivos | Índice de tablas de series |
 | [my-leica.com: consulta de series](https://my-leica.com/) | Cuerpos + objetivos | Sitio en chino: cuerpos 1923–2006, objetivos 1933–2005 (sin cuerpos M9) |
-| [i50mm: consulta de series de cuerpos](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Cuerpos | Sitio en chino: tabla de series, introduce el número para año/modelo |
+| [i50mm: consulta de series de cuerpos](https://i50mm.com/gear%E5%99%A8%E6%9D%90/%E5%BE%95%E5%8D%A1%E6%9C%BA%E8%BA%AB%E7%BC%96%E5%8F%B7%E5%B9%B4%E4%BB%A3%E5%9E%8B%E5%8F%B7%E6%9F%A5%E8%AF%A2/) | Cuerpos | Sitio en chino: tabla de series hasta 2006 (termina con un rango inicial de M8; sin M9 / M-E) |
 
 Cómo se usa cada uno y sus límites:
 
@@ -49,14 +49,14 @@ Cómo se usa cada uno y sus límites:
 - **Underpriced**: introduce un número de cuerpo para cotejarlo con los lotes publicados; devuelve modelo y año de asignación, con notas explícitas de que el año es el de asignación del bloque (posiblemente anterior a la fabricación o venta) y de que un número coincidente no prueba originalidad ni autenticidad. Ojo: sus datos terminan en 2006, así que **no puede consultar cuerpos M9**; sirve para cuerpos de película antiguos.
 - **Página índice de Leica Wiki**: no es una herramienta de consulta, sino un índice de enlaces a las distintas tablas de series, con una tabla de rangos de objetivos por año en la propia página (1931–2015). Empieza aquí para profundizar en la tabla de lotes de un modelo concreto; las páginas de cada modelo (como la de la M9) llevan sus propias tablas.
 - **my-leica.com**: interfaz en chino; introduce un número para obtener modelo, año y cantidad producida. Cuerpos solo hasta 2006 y objetivos hasta 2005, así que **sin cuerpos M9**; adecuado para cuerpos y objetivos antiguos. El sitio advierte de que sus datos son orientativos y que la autoridad es Leica.
-- **i50mm**: sitio en chino; introduce un número de cuerpo para localizar año, modelo y variante, sobre una tabla completa de series de cuerpos con resaltado de varios rangos. La cobertura se centra en cuerpos de película: comprueba si la tabla contiene tu rango antes de concluir nada sobre una M9 (su cobertura de M digitales está por verificar); que no haya coincidencia no significa que el número esté mal.
+- **i50mm**: sitio en chino; introduce un número de cuerpo para localizar año, modelo y variante, sobre una tabla completa de series de cuerpos con resaltado de varios rangos. Comprobado directamente: su tabla termina en 2006 y la última fila es el rango de M8 que empieza en 3195001, así que no puede consultar una M9 / M-E; que no haya coincidencia no significa que el número esté mal.
 
 ## Cómo usarlos
 
 1. Introduce el número del cuerpo y el del objetivo por separado: los dos rangos no tienen relación.
 2. El resultado es el año en que ese bloque de números se **asignó** a un lote del modelo: Leica reservaba los bloques antes de producir, así que el montaje, la terminación o la venta reales pueden variar en torno a un año (±1 año). Tómalo como aproximado, no como fecha exacta de fabricación, y no discutas con un vendedor por un año de diferencia.
-3. Los cuerpos M9 (presentada en 2009) suelen estar en torno a la serie 3,8 millones, y M9-P y M-E más tarde; si no cuadra con lo que cuenta el vendedor, pregunta (experiencia de la comunidad). Los rangos publicados de M9 / M9-P parten de unos 3.803.931 y avanzan año a año (recopilación de MF Camera; rangos compartidos, así que solo estimaciones de año).
-4. ¿Sin resultado? No te alarmes. Revisa primero los dígitos, confirma que no metiste un número de objetivo en una consulta de cuerpos y que la cobertura del sitio llega a tu cámara (my-leica.com y Underpriced no pueden consultar una M9 en absoluto).
+3. Los primeros cuerpos M9 (presentada en 2009) caen en el rango compartido de 2009 (MF Camera estima 3510302–3803930); la tabla M9 / M9-P de MF Camera parte de 3.803.931 en 2010 y avanza año a año, con M9-P y M-E más tarde. Si no cuadra con lo que cuenta el vendedor, pregunta (experiencia de la comunidad). Son rangos compartidos, así que solo estimaciones de año.
+4. ¿Sin resultado? No te alarmes. Revisa primero los dígitos, confirma que no metiste un número de objetivo en una consulta de cuerpos y que la cobertura del sitio llega a tu cámara (my-leica.com, Underpriced e i50mm no pueden consultar una M9 en absoluto).
 5. El número de serie solo fecha un lote: **no prueba autenticidad, originalidad ni que la cámara no se haya abierto**: los grabados se pueden falsificar, las zapatas y tapas superiores se pueden cambiar y las mejoras de fábrica conservaban el número antiguo. Haz igualmente la [lista de comprobación de segunda mano](comprar-de-segunda-mano.md); para el contador, ver [contador de disparos](../05-diagnostico/contador-disparos.md), y para la corrosión, [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md).
 
 ## Errores frecuentes

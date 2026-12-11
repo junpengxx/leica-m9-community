@@ -9,15 +9,17 @@
 ## 背景：这是什么问题
 
 M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻璃，
-它的涂层会腐蚀，照片上出现**带白色光晕的小斑点**，
+这层红外截止盖板玻璃本身会腐蚀/氧化（表面涂层保护不足），照片上出现**带白色光晕的小斑点**，
 小光圈（f/5.6–f/22）时最明显，大光圈拍日常照片时可能完全看不出来。
 这不是传感器表面沾了东西，所以擦是擦不掉的。
 
 几个已确认的时间点：
 
 - 徕卡 2014 年底公开承认过这个问题，当时对受影响机身免费更换传感器。
-- 2015 年 6 月起更换的是改进版传感器（换了盖板玻璃），
-  此后换过的机身一般认为不再有这个问题。
+- 2015 年 6 月 30 日徕卡宣布新一代传感器（换了盖板玻璃）开发完成、
+  进入实测；2015 年 9 月 1 日宣布开始为 M9 / M9-P / M-E 换新一代传感器
+  （M Monochrom 稍后）。注意：2015 年 6–8 月换过的未必是改进版，
+  以维修单据日期加下面的 CCD ID 为准。
 - 2020 年 8 月徕卡宣布该 CCD 已停产、不再提供传感器更换，
   改为对确认受影响的机身提供置换新机的优惠方案。
   徕卡官网维修页目前仍写着：CCD 停产、缺陷传感器不能再换、
@@ -64,9 +66,10 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
 
 ## 辅助判断（不能代替实拍）
 
-- 隐藏菜单里的 CCD ID：社区经验认为 **15 及以上**是改进版传感器
+- 隐藏菜单里的 CCD ID：多源一致指 **15 或 16** 是改进版传感器
   （进入方法见 [快门数怎么看](快门数怎么看.md)）。
-  这是社区经验，不是官方判据；不同来源对临界值的说法也不完全一致。
+  网上写的「15 及以上」是简写，未见 17 及以上的实据；ID 11 等
+  较低数字不要当改进版证据。这仍是社区经验，不是官方判据。
   买二手时还要卖家提供更换凭证（徕卡维修单据、日期），
   并亲自做上面的天空测试。
 - 固件版本不能证明传感器换没换过，机身序列号新旧也不能。
@@ -80,10 +83,11 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
    不同国家/店家价格和做法差异大，本页不列报价。送修前问清：
    换的是什么玻璃（是否带红外截止、厚度与原厂是否一致）、
    是否包含色彩阴影重新校准和黄斑重新校准、保修多久、
-   M Monochrom（CCD 版）是否受理（各家情况不同，待核）。
+   M Monochrom（CCD 版）是否受理（各家不同，已有公开受理但加价的例子，送前书面确认）。
 3. **继续用**：斑点少、只在小光圈均匀背景下出现时，
    日常大光圈拍摄可能几乎不受影响；后期可用修复画笔逐张去掉。
-   但腐蚀一般不会自己好转，是否会扩大、扩多快，没有可靠的统一说法（待核），
+   但腐蚀不会自己好转，多个记录显示斑点会随时间扩大/加重；
+   扩多快因机而异，没有统一速率，
    重要拍摄前先拍一张测试图心里有数。
 4. **转手出售**：必须如实说明脱膜情况并附测试图。
    隐瞒脱膜是二手 M9 交易里最常见的纠纷来源。
@@ -101,9 +105,9 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
 
 - 「大光圈照片没斑点 = 没脱膜」：错。脱膜恰恰是小光圈才明显，
   必须按上面参数拍。
-- 「CCD ID ≥ 15 就不用测了」：那是社区经验，不是官方判据，
+- 「CCD ID 是 15/16 就不用测了」：那是社区经验，不是官方判据，
   而且数字本身不能证明这块传感器现在的状态。
-- 「多擦几次就干净了」：腐蚀在盖板玻璃涂层里，擦不掉；
+- 「多擦几次就干净了」：腐蚀在盖板玻璃本身，擦不掉；
   越用力擦，越可能添划痕。
 - 「徕卡还能免费换」：免费更换和后来的付费更换都已结束，
   2020 年 8 月后官方只剩置换方案（以现行政策为准）。
@@ -112,6 +116,9 @@ M9 / M9-P / M-E / M Monochrom（CCD 版）的传感器前面有一层盖板玻�
 
 - 徕卡官网维修页（CCD 停产、不能更换、置换请联系客服）：https://leica-camera.com/en-DK/repair-maintenance
 - Red Dot Forum，CCD 腐蚀自查拍法与置换计划更新：https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/
-- Red Dot Forum，2014 年承认问题、2015 年 6 月改进版传感器：https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
+- Red Dot Forum，2014 年承认问题、改进版传感器更新：https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
+- Red Dot Forum，2015 年 6 月 30 日宣布新一代传感器进入实测：http://www.reddotforum.com/content/2015/06/leica-announces-permanent-fix-for-ccd-sensor-corrosion-on-m9m9-pmmm-e-models/
+- Leica Rumors，2015 年 9 月 1 日宣布开始换新一代传感器：https://leicarumors.com/2015/09/01/update-on-the-leica-ccd-sensor-issue-for-the-leica-m9m9-pm-em-monochrom-cameras-2.aspx/
+- Kolari Vision，CCD ID 15/16 说明与盖板玻璃腐蚀机理：https://kolarivision.com/product/leica_m9_repair/
 - 2020 年 8 月 CCD 停产报道：https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
 - 8 Camera（伦敦）：M9 传感器腐蚀拆解实录与买前自查（2026-11-30）：https://8camera.com/stories/leica-m9-sensor-corrosion

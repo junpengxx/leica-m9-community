@@ -15,7 +15,7 @@ conectar una M9 al ordenador, transferir y disparar a distancia.
 | Repositorio | https://github.com/gphoto/libgphoto2/ |
 | Licencia | LGPL-2.1 |
 | Tipo | Biblioteca de conexión (pieza para software, no una app lista para usar) |
-| Compatibilidad | La M9 figura en la lista oficial; se usa sobre todo en Linux |
+| Compatibilidad | La M9 figura en la lista (Image Capture, Configuration); sistemas tipo Unix, sobre todo Linux, sin soporte de Windows |
 
 ## Qué es
 

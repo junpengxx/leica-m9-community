@@ -46,8 +46,8 @@ corrosion section below and [01-firmware](01-firmware/README.md).
 Yes — see [02-community-firmware](02-community-firmware/README.md):
 film-look firmware by community authors, introduced here with links to
 the authors' own repositories. Flashing carries risk; prepare the
-official firmware for rollback first and check which models the author
-supports.
+official firmware first and confirm the author's supported models and
+rollback method before flashing.
 
 ## Corrosion (CCD delamination)
 
@@ -55,8 +55,8 @@ supports.
 Fact: on the M9 / M9-P / M-E / M Monochrom (CCD version), the coating on
 the sensor cover glass can corrode, leaving small spots with white halos
 in photos, most visible at small apertures. Leica acknowledged it
-publicly in late 2014; sensors replaced from June 2015 are the improved
-version. Details: [CCD corrosion check](05-troubleshooting/ccd-corrosion.md).
+publicly in late 2014 and announced an improved sensor in mid-2015;
+service replacements then switched over to the improved version. Details: [CCD corrosion check](05-troubleshooting/ccd-corrosion.md).
 
 **How do I check for corrosion?**
 At the lowest ISO and a small aperture (f/16 or f/22), photograph the sky
@@ -135,10 +135,12 @@ apart, and swap lenses to rule the lens out. In most cases send it in for
 calibration rather than turning screws first.
 
 **A white wall goes red on one side and cyan on the other — is it broken?**
-Probably not. Fact and community experience: wide angles of 28mm and
-below often show this colour shading (red edge), commonly because lens
-detection is set to the wrong model; fix the detection setting before
-reaching for post-processing. See
+Probably not. Fact and community experience: with wide angles of 28mm
+and below, edge light arrives at a steep angle and the body corrects by
+lens model, so this colour shading (red edge) is common; wrong lens
+detection makes it worse — fix detection first, and if it persists with
+the right setting it may be inherent to that lens design, leaving
+post-processing. See
 [red edge](05-troubleshooting/red-edge.md) and
 [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md).
 
@@ -166,8 +168,9 @@ condition, sensor state and price rather than paying much extra for the
 badge; comparison table in [M9 / M9-P / M-E](04-guides/m9-m9p-me.md).
 
 **How does the M9 differ from the M8 and M10?**
-Fact: the M8 is a 10 MP APS-H (about 1.33× crop) CCD camera — lens angles
-of view must be multiplied, and it needs an external UV/IR filter; the M9
+Fact: the M8 is a 10.3 MP APS-H (about 1.33× crop) CCD camera — lens
+angles of view must be multiplied, and colour work usually needs an
+external UV/IR filter; the M9
 is an 18 MP full-frame CCD and needs no UV/IR filter. The M10 is a 24 MP
 full-frame CMOS camera with live view, far better high ISO and screen,
 but no CCD sensor. The choice is full-frame CCD character versus modern
@@ -183,8 +186,11 @@ Coding and detection settings:
 [lens detection and 6-bit coding](04-guides/lens-detection-6bit.md).
 
 **Do old and third-party lenses work?**
-Yes, any M-mount lens fits; without 6-bit coding, select the matching
-model manually in the menu — the wrong wide-angle model gets vignetting
+Most fit, with exceptions: the manual lists the Hologon 15mm f/8, the
+Summicron 50mm f/2 with close-up setting, and the 1954–1968 retractable
+Elmar 90mm f/4 as unusable, and retractable lenses must never be
+collapsed into the body (the current Macro-Elmar-M 90mm f/4 excepted).
+Without 6-bit coding, select the matching model manually in the menu — the wrong wide-angle model gets vignetting
 and colour shading wrong together. For third-party wide angles, try the
 closest original model in focal length and design (community experience).
 Do not put an M8 UV/IR filter on an M9; it can cause colour casts.

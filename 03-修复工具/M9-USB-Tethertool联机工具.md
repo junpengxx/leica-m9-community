@@ -11,10 +11,10 @@
 | 项目 | 内容 |
 |---|---|
 | 作者 | Tobias Spranger |
-| 原发布 | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether （1.1.4 版，约 2026-11 发布） |
+| 原发布 | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether （作者页面 2026-12-11 核查为 1.1.4 版） |
 | 许可 | 订阅者免费（以作者页面说明为准）；本仓只放介绍与原链接，不搬运文件 |
 | 类型 | 联机拍摄工具（Windows 11 + Lightroom 联机组件） |
-| 适用 | M9 / M9-P / M-E，Windows 11 |
+| 适用 | M9，Windows 11（64 位）；M9-P / M-E 原页面未明说 |
 
 ## 简单介绍
 

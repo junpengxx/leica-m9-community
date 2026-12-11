@@ -78,7 +78,7 @@ and stock, the provider's latest answer is what counts.
   a 3D-printable coding template (STL) plus an overview of how the
   coding works, for painting codes onto vintage lenses yourself.
 - [ChromaSoft M9 camera profile](https://sites.google.com/site/chromasoft/referenceimages):
-  the earliest free M9 DCP profile, with colour-chart DNG, for
+  an early free M9 DCP profile, plus a synthetic colour-chart DNG, for
   Lightroom / Camera Raw.
 
 ## Serial-number lookup

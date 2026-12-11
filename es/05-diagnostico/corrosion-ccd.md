@@ -9,7 +9,7 @@
 ## Contexto: qué es este problema
 
 Los sensores de la M9 / M9-P / M-E / M Monochrom (versión CCD) están tras un
-cristal protector cuyo recubrimiento puede corroerse, apareciendo en las
+cristal protector con corte IR que puede corroerse/oxidarse en sí (su recubrimiento lo protege insuficientemente), apareciendo en las
 fotos como **pequeñas manchas con un halo blanco**, más evidentes con
 aberturas pequeñas (f/5.6–f/22) y a menudo invisibles en fotos cotidianas a
 plena abertura. No es suciedad superficial: frotar no lo quita.
@@ -18,9 +18,12 @@ Cronología confirmada:
 
 - Leica reconoció públicamente el problema a finales de 2014 y entonces
   sustituía los sensores afectados gratis.
-- Los sensores sustituidos a partir de junio de 2015 son la versión mejorada
-  (otro cristal protector); los cuerpos reparados después se consideran en
-  general libres del problema.
+- El 30 de junio de 2015 Leica anunció que el sensor de nueva generación
+  (otro cristal protector) estaba desarrollado y entraba en pruebas; el 1
+  de septiembre de 2015 anunció que empezaban las sustituciones con la
+  nueva generación en M9 / M9-P / M-E (M Monochrom poco después). Ojo: un
+  sensor cambiado entre junio y agosto de 2015 no es necesariamente la
+  versión mejorada: manda la fecha del parte de servicio más el CCD ID.
 - En agosto de 2020 Leica anunció que este CCD estaba descatalogado y que
   ya no se ofrecería la sustitución del sensor, sustituida por ofertas de
   recompra (trade-in) de cámaras nuevas para los cuerpos afectados
@@ -78,11 +81,12 @@ Tres avisos:
 
 ## Pruebas de apoyo (no sustituyen la foto de prueba)
 
-- CCD ID en el menú oculto: la experiencia de la comunidad sostiene que
-  **15 o más** es el sensor mejorado (cómo llegar: consulta el
-  [contador de disparos](contador-disparos.md)). Es experiencia de la
-  comunidad, no un criterio oficial, y las fuentes no coinciden del todo en
-  el umbral. Al comprar de segunda mano, pide aun así la documentación de
+- CCD ID en el menú oculto: varias fuentes coinciden en que **15 o 16**
+  es el sensor mejorado (cómo llegar: consulta el
+  [contador de disparos](contador-disparos.md)). El «15 o más» de internet
+  es una abreviatura; no hay evidencia de 17 o más, y números menores como
+  el ID 11 no prueban la versión mejorada. Sigue siendo experiencia de la
+  comunidad, no un criterio oficial. Al comprar de segunda mano, pide aun así la documentación de
   la sustitución (factura de servicio Leica con fecha) y haz tú mismo la
   prueba del cielo.
 - La versión de firmware no puede demostrar si el sensor ha sido sustituido,
@@ -102,12 +106,13 @@ Tres avisos:
    pregunta claramente: qué cristal se monta (con corte IR o no, grosor
    frente al original), si incluye recalibración de sombreado de color y del
    telémetro, cuánto dura la garantía y si aceptan la M Monochrom (versión
-   CCD) (varía según el taller — por verificar).
+   CCD) (varía según el taller; hay aceptación pública con recargo: confirma por escrito antes).
 3. **Seguir usándola**: con pocas manchas que solo aparecen a abertura
    pequeña sobre fondos uniformes, el uso cotidiano a plena abertura puede
    apenas verse afectado, y las manchas se clonan en revelado. Pero la
-   corrosión no se cura sola, y si se extiende y a qué ritmo no tiene una
-   respuesta única fiable (por verificar): haz una foto de prueba antes de
+   corrosión no se cura sola y varios registros muestran que las manchas
+   se extienden/empeoran con el tiempo, a un ritmo que varía según el
+   cuerpo sin una cifra única: haz una foto de prueba antes de
    trabajos importantes.
 4. **Revenderla**: declara la corrosión e incluye la imagen de prueba.
    La corrosión oculta es la disputa más común en ventas de M9 usadas.
@@ -128,9 +133,9 @@ Tres avisos:
 
 - «Sin manchas a plena abertura = sin corrosión»: falso. La corrosión se ve
   a abertura pequeña; hay que hacer la prueba tal como se describe.
-- «CCD ID ≥ 15, no hace falta probar»: es experiencia de la comunidad, no un
+- «CCD ID 15/16, no hace falta probar»: es experiencia de la comunidad, no un
   criterio oficial, y el número no prueba el estado actual del sensor.
-- «Limpiando más saldrá»: la corrosión está en el recubrimiento del cristal.
+- «Limpiando más saldrá»: la corrosión está en el propio cristal.
   Frotar más fuerte solo añade arañazos.
 - «Leica aún lo cambia gratis»: la sustitución gratuita y la posterior de
   pago han terminado; desde agosto de 2020 la vía oficial es solo la
@@ -140,6 +145,9 @@ Tres avisos:
 
 - Página de reparaciones de Leica (CCD descatalogado, sin sustitución, recompra vía Customer Care): https://leica-camera.com/en-DK/repair-maintenance
 - Red Dot Forum, método de prueba de corrosión y actualización del programa de recompra: https://www.reddotforum.com/content/2024/12/leica-adds-sl3-option-to-ccd-sensor-corrosion-upgrade-program/
-- Red Dot Forum, reconocimiento de 2014 y sensor mejorado de junio de 2015: https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
+- Red Dot Forum, reconocimiento de 2014 y actualizaciones del sensor mejorado: https://www.reddotforum.com/content/2017/05/leica-issues-update-on-ccd-corrosion/
+- Red Dot Forum, 30 de junio de 2015: el sensor de nueva generación entra en pruebas: http://www.reddotforum.com/content/2015/06/leica-announces-permanent-fix-for-ccd-sensor-corrosion-on-m9m9-pmmm-e-models/
+- Leica Rumors, 1 de septiembre de 2015: empiezan las sustituciones con la nueva generación: https://leicarumors.com/2015/09/01/update-on-the-leica-ccd-sensor-issue-for-the-leica-m9m9-pm-em-monochrom-cameras-2.aspx/
+- Kolari Vision, CCD ID 15/16 y mecanismo de corrosión del cristal: https://kolarivision.com/product/leica_m9_repair/
 - Noticia de la descatalogación del CCD en agosto de 2020: https://www.diyphotography.net/leica-discontinues-m9s-ccd-sensors-you-can-no-longer-replace-defective-ones/
 - 8 Camera (Londres): desmontaje y corrosión del sensor M9, comprobaciones previas a la compra (2026-11-30): https://8camera.com/stories/leica-m9-sensor-corrosion

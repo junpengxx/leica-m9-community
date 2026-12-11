@@ -8,7 +8,7 @@
 
 ## Background
 
-Cover-glass corrosion on the M9 generation (M9/M9-P/M Monochrom/M-E) is a known defect. Leica first replaced sensors free, then charged; in August 2020 Leica announced the CCD was discontinued and could no longer be supplied, so defective/corroded sensors are no longer replaced officially, with trade-in offers for corroded bodies instead (eligible models and terms change over time — check Leica's current terms).
+Cover-glass corrosion on the M9 generation (M9/M9-P/M Monochrom/M-E) is a known defect. Leica first replaced sensors free, tightened terms in August 2017 (free only within five years of new purchase, charged otherwise), in August 2020 Leica announced the CCD was discontinued and could no longer be supplied, so defective/corroded sensors are no longer replaced officially, with trade-in offers for corroded bodies instead (eligible models and terms change over time — check Leica's current terms).
 
 ## Official repair status (facts)
 
@@ -22,19 +22,19 @@ Official contact (verified on Leica's repair page): Leica Camera AG, Customer Ca
 
 1. Email first with model, serial number and fault description; confirm it can be repaired before shipping anything.
 
-2. Download and complete the repair form from Leica's site; enclose name, address, phone, email and a fault description with the parcel.
+2. Enclose name, address, phone, email and a fault description with the parcel; Leica's downloadable repair form is aimed mainly at senders outside the EU — follow the site's current instructions.
 
 3. Ship tracked and insured; photograph the body (condition, serial number) beforehand, remove the card and back up photos.
 
 4. Leica inspects and quotes; repair proceeds after you approve the quote. You can ask for return unrepaired (shipping terms per their reply).
 
-5. For cross-border shipping, mind customs declarations; Leica notes customs handling can delay receipt confirmation by days.
+5. For cross-border shipping, mind customs declarations and ask Customer Care about declaration requirements before shipping (Leica's page offers customs/shipping advice).
 
 ## Third-party repair (community experience)
 
 The practical fix for corrosion is third-party **cover-glass replacement** — new IR-cut glass over the existing CCD, not a new sensor. Done well it restores normal imaging, but it means opening the sensor assembly; risk and quality depend entirely on the repairer.
 
-Ask in writing before choosing: what glass is fitted (IR-cut performance), whether sensor calibration and rangefinder/flange calibration are included, warranty length, total price including shipping and taxes, turnaround, what happens if it can't be fixed, and examples of the same model done before.
+Ask in writing before choosing: what glass is fitted (IR-cut performance), whether sensor calibration and rangefinder/flange calibration are included, warranty length, total price including shipping and taxes, turnaround, what happens if it can't be fixed, who bears the cost if the glass cracks or scratches the sensor during removal (at least one repairer states this risk and an evaluation fee up front), and examples of the same model done before.
 
 Other common third-party work: rangefinder calibration, shutter/electronics repair, hot-pixel masking, lens servicing. Same rule: quote, warranty and parts source in writing first.
 
@@ -63,4 +63,4 @@ Send photos/sample files of the fault with your description — faster diagnosis
 - [PetaPixel: M9 CCD production discontinued (Aug 2020)](https://petapixel.com/2020/08/10/leica-has-stopped-making-the-m9s-ccd-sensor-future-repairs-impossible/)
 - [Red Dot Forum: sensor replacement ended, trade-in options (Aug 2020)](https://www.reddotforum.com/content/2020/08/leica-no-longer-offering-ccd-sensor-replacement-adds-new-upgrade-options/)
 - [Leica China official repair page (CCD discontinuation and service centres in China)](https://www.leica-camera.cn/service-support/repair-maintenance)
-- [Kolari Vision M9 sensor repair (anti-corrosion cover glass from $999; fullest public CCD ID explanation)](https://kolarivision.com/product/leica_m9_repair/)
+- [Kolari Vision M9 sensor repair (anti-corrosion cover glass; site checked 2026-12-11: from $999.99, M Monochrom +$500, BG61 glass +$275, calibration extra — check the site; fullest public CCD ID explanation)](https://kolarivision.com/product/leica_m9_repair/)

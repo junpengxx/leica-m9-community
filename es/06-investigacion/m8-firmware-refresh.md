@@ -15,7 +15,7 @@
 
 ## Introducción en lenguaje sencillo
 
-Es un parche integrado nuevo, de diciembre de 2026 (actualmente ver1), con documentación en chino e inglés. Junta el DNG de 14 bits de gasdevmco (un archivo RAW que registra muchos más pasos tonales) y las estadísticas de cámara con los aspectos de película Kodachrome 64 / Portra 160 de lukebaze en un solo archivo de actualización, y rediseña los controles de disparo: el ISO y el balance de blancos vivían en menús; ahora los manejan directamente las flechas y el dial trasero.
+Es un parche integrado publicado en diciembre de 2026 (ver1 al comprobarlo el 2026-12-11), con documentación en chino e inglés. Junta el DNG de 14 bits de gasdevmco (un archivo RAW que registra muchos más pasos tonales) y las estadísticas de cámara con los aspectos de película Kodachrome 64 / Portra 160 de lukebaze en un solo archivo de actualización, y rediseña los controles de disparo: el ISO y el balance de blancos vivían en menús; ahora los manejan directamente las flechas y el dial trasero.
 
 La novedad más práctica es el cambio de aspecto A/B: asigna un aspecto JPG a la posición A y otro a la B (B empieza en blanco y negro) y pulsa la flecha derecha disparando para alternar: color en A, blanco y negro en B, misma escena, una pulsación, sin menús. El balance de blancos también se puede desplazar: azul–ámbar y verde–magenta, cuatro pasos en cada sentido, en la práctica un desplazamiento fijo sobre el balance automático, útil contra las dominantes de la M8.
 
@@ -38,7 +38,7 @@ Necesitas: una M8 con firmware 2.014, tu propio archivo oficial 2.014 `m8-2_014.
 
 Riesgo de flasheo y vuelta atrás (importante):
 
-- Un proyecto recién estrenado (ver1, diciembre de 2026); cuánto se ha probado en cámaras no se indica en el repositorio original. Flashea bajo tu propio riesgo.
+- Un proyecto nuevo (ver1, diciembre de 2026, comprobado el 2026-12-11); cuánto se ha probado en cámaras no se indica en el repositorio original. Flashea bajo tu propio riesgo.
 - El repositorio original no describe un procedimiento de vuelta atrás. Lo prudente es lo mismo que en los otros proyectos: antes de flashear, prepara una tarjeta aparte solo con el `m8-2_014.upd` original para poder volver al firmware de fábrica; flashea con la batería llena y no toques el interruptor, la batería ni la tarjeta mientras corre.
 - La actualización generada tiene una suma SHA-256 publicada: compárala antes de flashear para asegurarte de que el archivo está intacto y es el correcto.
 

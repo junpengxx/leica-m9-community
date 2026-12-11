@@ -36,21 +36,23 @@ Cambios principales de las versiones recientes (notas oficiales):
 
 Es decir, las versiones posteriores a la 1.196 añaden sobre todo datos
 de detección para objetivos nuevos; no hay un gran cambio en calidad de
-imagen ni en funciones. Pero cada versión nueva incluye todas las
-correcciones anteriores, así que, salvo motivo concreto, ve directo a
-la 1.216: no hace falta pasar por las intermedias.
+imagen ni en funciones. La experiencia de la comunidad es que puedes
+saltar directo a la 1.216 sin pasar por las intermedias (Leica no
+detalla si es acumulativo); salvo motivo concreto, ve a la última.
 
 Algo que se menciona en la comunidad: los cuerpos que recibieron el
 sensor de repuesto más nuevo volvieron a veces del servicio técnico de
-Leica con un firmware 1.204 que nunca se ofreció para descargar. Ver
+Leica con un firmware 1.204 que nunca se ofreció para descargar
+(varios informes en foros, sin confirmar oficialmente, por verificar). Ver
 la 1.204 no es un problema, y actualizar a la 1.216 no afecta al
 sensor (experiencia de la comunidad).
 
 ## Antes de empezar
 
 - **Una batería totalmente cargada** (ver [Batería y cargador](bateria-cargador.md)).
-  La cámara avisa y se niega a actualizar si la carga es baja; las
-  baterías viejas pueden indicar mal la carga, así que carga del todo.
+  Las instrucciones de Leica solo dicen que la cámara muestra un aviso
+  si la carga es insuficiente (sin publicar el umbral); si aparece, para
+  y carga del todo. Las baterías viejas pueden indicar mal la carga.
 - Una tarjeta SD/SDHC (máximo 32 GB, ver [Elegir una tarjeta SD](tarjetas-sd.md)).
   Copia antes las fotos importantes: la tarjeta se formatea en la
   cámara antes de actualizar.
@@ -68,21 +70,26 @@ sensor (experiencia de la comunidad).
    cambies el nombre.
 4. Expulsa la tarjeta de forma segura, vuelve a ponerla en la cámara y
    cierra la tapa inferior.
-5. Enciende la cámara directamente y espera unos segundos; aparecerá
-   el aviso de actualización (no hace falta mantener pulsado ningún
-   botón).
+5. Enciende la cámara directamente y espera al menos 3 segundos;
+   aparecerá el aviso de actualización (no hace falta mantener pulsado
+   ningún botón; las instrucciones en inglés de Leica solo piden esperar
+   al menos 3 segundos tras encender).
 6. La pantalla pregunta si quieres actualizar y muestra la versión que
    instalará. **Comprueba que es la versión que quieres** y confirma.
-7. Espera unos 180 segundos sin tocar nada: no apagues, no retires la
+7. Espera unos 180 segundos (cifra de Leica; puede tardar menos) sin
+   tocar nada: no apagues, no retires la
    batería, no abras la tapa inferior, no quites el objetivo.
 8. Cuando se te pida reiniciar, apaga y vuelve a encender. Listo.
 
 ## Después de actualizar: los ajustes se restablecen
 
 Anota (o fotografía) tus ajustes habituales antes y vuelve a ponerlos
-después. Los más comunes: formato de archivo (DNG/JPEG), ISO,
-detección de objetivo, tiempo de apagado automático, fecha y hora,
-perfiles de usuario. Al final comprueba la versión en MENU → Firmware
+después. Leica indica que la cámara vuelve a los ajustes por defecto,
+incluidos carpeta, numeración de archivos y perfiles de usuario (los
+perfiles se borran). Los más comunes: formato de archivo (DNG/JPEG),
+ISO, detección de objetivo, apagado automático, idioma y perfiles;
+tras reiniciarse la numeración, cuidado con sobrescribir fotos viejas
+con el mismo nombre. Al final comprueba la versión en MENU → Firmware
 y haz una foto de prueba. Formatear otra vez la tarjeta de actualización
 en la cámara, para borrar el .upd y que no active una actualización por
 accidente, es una buena costumbre (práctica de la comunidad).
@@ -91,7 +98,8 @@ accidente, es una buena costumbre (práctica de la comunidad).
 
 Leica nunca ha publicado un procedimiento de downgrade ni ha dicho que
 esté soportado (por verificar). Algunos propietarios cuentan que han
-instalado un .upd antiguo con los mismos pasos, pero no es algo
+instalado un .upd antiguo con los mismos pasos (casos aislados, por
+verificar), pero no es algo
 garantizado oficialmente y un cuerpo concreto podría negarse o dar
 problemas. Rara vez hay motivo: las versiones posteriores a la 1.196
 solo se diferencian en datos de detección de objetivos, así que volver
@@ -126,13 +134,13 @@ cámara; en el peor caso necesita servicio técnico. Por tanto:
   [Descargas de firmware](../01-firmware/README.md) de este sitio).
   No uses archivos renombrados de origen desconocido.
 - El firmware de M9/M9-P/M-E y el de la M Monochrom no son
-  intercambiables. La cámara suele rechazar un archivo de otro modelo,
-  pero no lo pongas a prueba.
+  intercambiables. Leica no indica si la cámara rechaza un archivo de
+  otro modelo (por verificar): no lo pongas a prueba.
 
 ## Errores frecuentes
 
-- «Hay que actualizar versión a versión» — no, puedes saltar directo a
-  la 1.216 desde una versión antigua.
+- «Hay que actualizar versión a versión» — no; la experiencia de la
+  comunidad es que puedes saltar directo a la 1.216 desde una antigua.
 - «Actualizar mejora la calidad de imagen» — después de la 1.196 es
   sobre todo detección de objetivos; la calidad de imagen no cambia.
   El firmware corrige compatibilidad y reconocimiento.

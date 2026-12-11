@@ -5,7 +5,8 @@
 [Volver al inicio](../README.md) | Palabras clave: tarjeta SD, SDHC, SDXC, 32GB, SanDisk, las fotos no se guardan
 
 **En una línea: compra solo SD o SDHC, máximo 32 GB; no compres SDXC
-(64 GB o más): la cámara no la reconocerá. 8–16 GB es el tamaño más
+(64 GB o más): no está soportada y normalmente no la reconocerá.
+8–16 GB es el tamaño más
 práctico; lleva varias tarjetas.**
 
 ## Contexto
@@ -13,8 +14,9 @@ práctico; lleva varias tarjetas.**
 La M9 tiene una sola ranura y ninguna copia de seguridad interna, así
 que importan tanto la tarjeta que elijas como tus hábitos. Es una
 cámara de 2009 y su ranura se detiene en SDHC: SD hasta 2 GB, SDHC
-hasta 32 GB. SDXC (64 GB o más) no está soportada; la cámara no la
-reconocerá o dará error.
+hasta 32 GB. SDXC (64 GB o más) no está soportada oficialmente;
+normalmente la cámara no la reconocerá o dará error (informes aislados
+en foros de SDXC reformateadas a FAT32 que funcionan, sin verificar).
 
 ## Capacidad: cuántas fotos por tarjeta
 
@@ -39,7 +41,8 @@ a actualizar el firmware.
 ## Velocidad: una tarjeta rápida ayuda poco
 
 El cuello de botella es la propia cámara: procesar un DNG lleva unos
-segundos, el búfer guarda como máximo 8 fotos, y que la luz roja de
+segundos, la especificación oficial es de unas 2 fotos/s durante al
+menos 8 fotos seguidas (el número real varía según el formato), y que la luz roja de
 escritura siga encendida unos segundos es normal. Pruebas ya de 2009
 mostraron que una tarjeta más rápida apenas cambia los tiempos de
 escritura en la cámara; una tarjeta rápida acelera sobre todo la copia
@@ -139,7 +142,9 @@ confiarle nada importante.
 ## Fuentes
 
 - Datos técnicos oficiales de la M9 (límites de la ranura, tamaños de
-  archivo), vía Leica Wiki:
+  archivo, disparo continuo): PDF de Leica
+  https://leica-camera.com/sites/default/files/pm-29341-Leica-M-9--M-9-P_Technical-Data_en.pdf
+  y vía Leica Wiki:
   https://wiki.l-camera-forum.com/leica-wiki.en/index.php?title=M9&diff=cur&oldid=6992
 - Notas de firmware 1.174 / 1.176 / 1.196 (compatibilidad SD, nota
   SanDisk): la misma entrada M9 de Leica Wiki; la 1.196 también en
@@ -147,6 +152,6 @@ confiarle nada importante.
 - Prueba de velocidad de tarjetas SD de 2009 (el cuello de botella de
   la M9 es el procesado):
   https://www.kenrockwell.com/tech/sd-speed-test-2009-10.htm
-- Resumen de especificaciones de la M9 (búfer de 8 fotos, tamaños de
-  archivo, límites de la ranura):
+- Resumen de especificaciones de la M9 (tamaños de archivo, límites
+  de la ranura):
   https://www.capstan.at/Photography/R_Leicam9.html

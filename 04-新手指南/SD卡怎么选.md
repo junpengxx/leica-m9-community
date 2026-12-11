@@ -5,14 +5,15 @@
 [返回首页](../README.md) ｜ 关键词：SD 卡、SDHC、SDXC、32GB、闪迪、存不上照片
 
 **一句话结论：只买 SD 或 SDHC，最大 32 GB；不要买 SDXC
-（64 GB 及以上），相机不认。容量买 8–16 GB 最顺手，多备几张。**
+（64 GB 及以上），官方不支持、通常不认。容量买 8–16 GB 最顺手，多备几张。**
 
 ## 背景
 
 M9 只有一个卡槽，没有双卡备份，卡坏了照片就没了，所以选卡和
 用卡习惯都重要。M9 是 2009 年的机器，卡槽规格停留在 SDHC
 时代：SD 最大 2 GB，SDHC 最大 32 GB，SDXC（64 GB 起）
-不在支持范围内，插进去相机不认或报错。
+不在官方支持范围内，插进去通常不认或报错（个别改 FAT32
+后能用的论坛报告未经证实，待核）。
 
 ## 容量：一张卡能拍多少
 
@@ -34,8 +35,9 @@ M9 的文件大小（官方技术规格）：压缩 DNG 约 18 MB，
 
 ## 速度：快卡帮不上太多忙
 
-M9 的瓶颈在相机自己：处理一张 DNG 要几秒，缓存最多连拍
-8 张，写卡红灯亮几秒是正常现象。2009 年的实测就发现，
+M9 的瓶颈在相机自己：处理一张 DNG 要几秒，官方规格为约
+2 张/秒、连拍至少 8 张（实际张数随格式而变），写卡红灯亮
+几秒是正常现象。2009 年的实测就发现，
 换更快的卡，相机写卡速度几乎不变——快卡的好处主要在
 往电脑拷照片时。所以：
 
@@ -107,12 +109,14 @@ UHS-I 和 Extreme HD Video SDHC I（当时测试有异常）；
 
 ## 来源
 
-- M9 官方技术规格（卡槽上限、文件大小）：经 Leica Wiki 转载
+- M9 官方技术规格（卡槽上限、文件大小、连拍）：徕卡官网 PDF
+  https://leica-camera.com/sites/default/files/pm-29341-Leica-M-9--M-9-P_Technical-Data_en.pdf
+  及 Leica Wiki 转载
   https://wiki.l-camera-forum.com/leica-wiki.en/index.php?title=M9&diff=cur&oldid=6992
 - 1.174 / 1.176 / 1.196 固件说明（SD 卡兼容、闪迪提醒出处）：
   同上 Leica Wiki M9 条目；1.196 说明另见
   https://blog.bergencountycamera.com/2012/08/leica-m9-firmware-v-1-196/
 - 2009 年 SD 卡速度实测（M9 写卡瓶颈在相机处理）：
   https://www.kenrockwell.com/tech/sd-speed-test-2009-10.htm
-- M9 规格汇总（缓存 8 张、文件大小、卡槽上限）：
+- M9 规格汇总（文件大小、卡槽上限）：
   https://www.capstan.at/Photography/R_Leicam9.html

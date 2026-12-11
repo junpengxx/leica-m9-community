@@ -10,7 +10,7 @@
 
 La generación M9 no tiene contador de disparos para el usuario. No se te ha
 escapado: no existe. El menú oculto (de servicio) que circula en la
-comunidad es un método no oficial que Leica nunca publicó en el manual.
+comunidad es un método no oficial que Leica nunca publicó en el manual. Hay registro de acceso en M9 / M9-P / M-E / M Monochrom (versión CCD).
 Además del contador contiene elementos de calibración para técnicos, así que
 recuerda una regla antes de entrar: **mirar, no tocar**.
 
@@ -46,7 +46,7 @@ empezar a pulsar al azar:
 
 - La versión de arriba (Derecha ×3) es la más extendida; PetaPixel y
   tutoriales similares también la usan.
-- Algunas fuentes dicen Derecha ×1; una fuente temprana da una secuencia
+- Algunas fuentes dicen Derecha ×1 o Derecha ×2; una fuente temprana da una secuencia
   completamente distinta (Derecha ×4, Izquierda ×3, Derecha ×1, luego INFO,
   sin DELETE).
 - Si no se abre a la primera: apaga y repite la versión de arriba, pulsando
@@ -65,8 +65,7 @@ empezar a pulsar al azar:
   normal; uno con 3000 o se usó poco o exige revisar estado y papeles. Los
   promedios son solo referencia: el uso profesional y el coleccionismo en
   estantería difieren enormemente.
-- Leica no ha publicado una vida útil oficial del obturador de la M9
-  (no se ha encontrado cifra oficial — por verificar). Las cifras de
+- No se ha encontrado una vida útil oficial del obturador de la M9 publicada por Leica. Las cifras de
   «aguanta X cientos de miles» en internet son estimaciones; no las tomes
   como línea roja. Un número alto no significa avería inminente y uno bajo
   no significa ausencia de problemas.
@@ -79,7 +78,7 @@ empezar a pulsar al azar:
 
 La comunidad también descubrió que las fotos de la generación M8/M9 llevan un
 campo EXIF llamado ImageUniqueID con un número hexadecimal que, convertido a
-decimal, coincide con NumExposures. Por ejemplo, el hexadecimal `2710` es
+decimal, coincide con NumExposures (muchas comprobaciones de la comunidad coinciden, pero no es un campo oficial y hay lecturas discrepantes registradas: una diferencia pequeña no prueba fraude). DNG+JPEG cuenta como una exposición. Por ejemplo, el hexadecimal `2710` es
 10000 en decimal. También es no oficial; Leica no ha documentado el campo.
 
 Sirve para comprobación a distancia: si el vendedor no puede entrar en el
@@ -128,3 +127,4 @@ falte el campo no prueba fraude; confirma primero que el archivo es original.
 - Morten Albek, menú oculto de la M9 y advertencia sobre calibraciones: https://www.mortenalbek.com/leica-m9-and-the-hidden-menu-you-shouldnt-know-about/
 - Stefan Groenveld, CCD ID y la afirmación de «no se reinicia al cambiar el sensor» (variante Derecha ×1): https://stefangroenveld.com/2026/an-affordable-yet-high-quality-introduction-to-the-leica-m-world/
 - Foro GetDPI, registro comunitario de la conversión hexadecimal del EXIF ImageUniqueID: https://forum.getdpi.com/forum/index.php?threads/frame-count-on-m9.13922/
+- La Vida Leica, secuencia del menú oculto (Derecha ×3) y NumExposures en M9/M Monochrom/M-E: https://lavidaleica.com/content/service-mode-m9mmm-e-cameras

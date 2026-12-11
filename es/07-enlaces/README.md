@@ -85,7 +85,7 @@ reciente del proveedor.
   plantilla imprimible en 3D (STL) y resumen de cómo funciona la
   codificación, para pintar códigos en objetivos antiguos.
 - [ChromaSoft, perfil de cámara M9](https://sites.google.com/site/chromasoft/referenceimages):
-  el primer perfil DCP gratuito para la M9, con DNG de carta de
+  un perfil DCP gratuito temprano para la M9, con DNG sintético de carta de
   color, para Lightroom / Camera Raw.
 
 ## Consulta de números de serie

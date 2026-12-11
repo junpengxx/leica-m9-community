@@ -16,7 +16,7 @@ Adapters come in three frameline types: **28/90, 35/135 and 50/75** — a tab on
 
 Mounting order: **screw the adapter firmly onto the lens first, then mount the assembly on the body**. Adapter-first can make an old lens's infinity-lock tab collide with the body's frameline selector.
 
-Old lenses with infinity locks need care with the adapter notch: original Type I rings have a cut-out exactly where the 6-bit reader sits and cannot be coded; newer rings fill that area and add coding recesses. Buy a coding-ready ring if you plan to code.
+Old lenses with infinity locks need care with the adapter notch: original Type I rings have a cut-out (clearance for the lock) exactly where the 6-bit reader sits and cannot be coded; Type II rings fill that area and can be coded but are incompatible with infinity-lock lenses; Type III rings do both — coding recesses plus lock clearance. If you need coding and use lock lenses, buy Type III.
 
 SLR lenses (Nikon, Canon FD, etc.) on an M have no rangefinder coupling, and the M9 has no live view — zone focusing only. Not recommended (community experience).
 
@@ -32,7 +32,7 @@ Aperture/focus feel and minimum focus differ by maker; coupling typically runs t
 
 ## 6-bit coding and manual lens selection
 
-Third-party lenses have no factory 6-bit code, so the body can't identify them: no vignetting/red-edge correction and no focal length in EXIF. Two fixes with the same effect:
+Most third-party lenses have no factory 6-bit code, so the body can't identify them: no vignetting/red-edge correction and no focal length in EXIF. Two fixes with the same effect:
 
 **Manual selection (free, start here)**: enable manual lens detection in the menu and pick the Leica model closest in focal length and aperture. Wides (28mm and wider) must be right — a wrong pick makes red-edge/vignetting correction harmful. See [lens detection and 6-bit coding](lens-detection-6bit.md).
 

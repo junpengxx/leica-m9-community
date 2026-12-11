@@ -38,7 +38,7 @@ Hay dos maneras de tratar los píxeles muertos; conviene saber cuál necesitas:
 
 Cómo funciona, en palabras sencillas: no reescribe los datos de píxeles de
 la foto. Escribe en el archivo DNG una instrucción de corrección «estas
-coordenadas están defectuosas» (el opcode FixBadPixels del estándar DNG).
+coordenadas están defectuosas» (el opcode FixBadPixelsList de DNG 1.3).
 Cuando Lightroom / Camera Raw abre después ese DNG, sigue la instrucción e
 interpola sobre el píxel muerto / la columna defectuosa usando los píxeles
 vecinos. Los datos originales de la imagen quedan intactos: es como una
@@ -66,7 +66,7 @@ programar, pero sí encontrar coordenadas de píxel (pasos abajo) y tener un Mac
    esquinas superior izquierda e inferior derecha.
 2. **Escribe la instrucción**: arrastra el DNG que quieres reparar sobre
    FixBadPixels e introduce las coordenadas en el diálogo que aparece
-   (X,Y superior izquierda y X,Y inferior derecha).
+   (X,Y superior izquierda y X,Y inferior derecha); escribe un DNG aparte con sufijo `_fixed` y no modifica el original.
 3. **Por lotes**: los defectos están en posiciones fijas en el mismo
    cuerpo, así que solo buscas las coordenadas una vez; arrastra muchos
    archivos DNG juntos para procesarlos de una vez.
@@ -75,10 +75,10 @@ programar, pero sí encontrar coordenadas de píxel (pasos abajo) y tener un Mac
 
 ## Notas
 
-- **Haz copia de seguridad de los DNG originales primero**: en principio
-  solo escribe una instrucción y no cambia los datos de píxeles, pero la
-  herramienta sí reescribe el archivo, así que guarda una copia intacta
-  antes de empezar.
+- **Haz copia de seguridad de los DNG originales primero**: según el
+  autor escribe un archivo `_fixed` aparte, no modifica el original ni
+  los datos de píxeles; aun así guarda una copia intacta antes de
+  procesar por lotes.
 - Solo DNG; JPEG / TIFF no son compatibles. La M9 dispara DNG de forma
   nativa, justo lo necesario; los RAW de otros formatos pueden convertirse
   antes con Adobe DNG Converter.

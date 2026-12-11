@@ -14,7 +14,7 @@
 | 原仓库 | https://github.com/gphoto/libgphoto2/ |
 | 许可 | LGPL-2.1 |
 | 类型 | 联机库（给软件用的底层库，不是开箱即用的 App） |
-| 适用 | M9 在官方支持列表内；主要在 Linux 上使用 |
+| 适用 | M9 在支持列表内（Image Capture、Configuration）；Unix 类系统，主要在 Linux 上使用，Windows 不支持 |
 
 ## 简单介绍
 

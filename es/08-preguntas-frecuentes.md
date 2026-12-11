@@ -48,8 +48,8 @@ la sección de corrosión más abajo y [01-firmware](01-firmware/README.md).
 Sí: consulta [02-firmware-comunitario](02-firmware-comunitario/README.md):
 firmware con aspecto de película de autores de la comunidad, presentado
 aquí con enlaces a los propios repositorios de los autores. El flasheo
-conlleva riesgo; prepara primero el firmware oficial para poder volver
-atrás y comprueba qué modelos admite el autor.
+conlleva riesgo; prepara primero el firmware oficial y confirma los
+modelos admitidos y el método de vuelta atrás del autor antes de flashear.
 
 ## Corrosión (delaminación del CCD)
 
@@ -57,8 +57,9 @@ atrás y comprueba qué modelos admite el autor.
 Hecho: en la M9 / M9-P / M-E / M Monochrom (versión CCD), el
 recubrimiento del cristal protector del sensor puede corroerse y dejar en
 las fotos pequeñas manchas con halo blanco, más visibles con aberturas
-pequeñas. Leica lo reconoció públicamente a finales de 2014; los sensores
-sustituidos desde junio de 2015 son la versión mejorada. Detalles:
+pequeñas. Leica lo reconoció públicamente a finales de 2014 y anunció un sensor
+mejorado a mediados de 2015; las sustituciones en servicio pasaron
+entonces a la versión mejorada. Detalles:
 [comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md).
 
 **¿Cómo compruebo la corrosión?**
@@ -145,10 +146,12 @@ En la mayoría de los casos envíala a calibrar en lugar de girar tornillos
 primero.
 
 **Una pared blanca sale roja por un lado y cian por el otro: ¿está rota?**
-Probablemente no. Hecho y experiencia de la comunidad: los angulares de
-28 mm y menos suelen mostrar esta coloración en los bordes (red edge), a
-menudo porque la detección de objetivo está puesta en el modelo
-equivocado; corrige la detección antes de recurrir a la posproducción.
+Probablemente no. Hecho y experiencia de la comunidad: con angulares de
+28 mm y menos, la luz de los bordes llega muy inclinada y el cuerpo
+corrige según el modelo de objetivo, así que esta coloración (red edge)
+es frecuente; una detección equivocada la agrava: corrígela primero, y
+si persiste con el ajuste correcto puede ser inherente al diseño del
+objetivo, quedando la posproducción.
 Consulta [borde rojo](05-diagnostico/borde-rojo.md) y
 [detección de objetivo y codificación 6-bit](04-guias/deteccion-objetivo-6bit.md).
 
@@ -178,9 +181,9 @@ Elige por estado, estado del sensor y precio, no pagues mucho más por la
 insignia; tabla comparativa en [M9 / M9-P / M-E](04-guias/m9-m9p-me.md).
 
 **¿En qué se diferencia la M9 de la M8 y la M10?**
-Hecho: la M8 es una CCD de 10 MP en formato APS-H (recorte de unas 1,33×):
-el ángulo de visión hay que multiplicarlo, y necesita un filtro UV/IR
-externo; la M9 es una CCD de formato completo de 18 MP y no necesita
+Hecho: la M8 es una CCD de 10,3 MP en formato APS-H (recorte de unas
+1,33×): el ángulo de visión hay que multiplicarlo, y en color suele
+necesitar un filtro UV/IR externo; la M9 es una CCD de formato completo de 18 MP y no necesita
 filtro UV/IR. La M10 es una CMOS de formato completo de 24 MP con visión
 en directo, ISO alto y pantalla muy superiores, pero sin sensor CCD. La
 elección es el carácter CCD de formato completo frente al rendimiento
@@ -197,8 +200,12 @@ Codificación y detección:
 [detección de objetivo y codificación 6-bit](04-guias/deteccion-objetivo-6bit.md).
 
 **¿Funcionan objetivos antiguos y de otras marcas?**
-Sí, cualquier objetivo con montura M encaja; sin codificación 6-bit,
-selecciona a mano el modelo equivalente en el menú: con el modelo angular
+La mayoría encaja, con excepciones: el manual indica que no pueden
+usarse el Hologon 15 mm f/8, el Summicron 50 mm f/2 con ajuste de
+aproximación ni el Elmar 90 mm f/4 retráctil de 1954–1968, y los
+objetivos retráctiles nunca deben retraerse dentro del cuerpo (salvo el
+actual Macro-Elmar-M 90 mm f/4). Sin codificación 6-bit, selecciona a
+mano el modelo equivalente en el menú: con el modelo angular
 equivocado, el viñeteado y la coloración salen mal a la vez. En angulares
 de otras marcas, prueba el modelo original más cercano en focal y diseño
 (experiencia de la comunidad). No pongas un filtro UV/IR de M8 en una M9;

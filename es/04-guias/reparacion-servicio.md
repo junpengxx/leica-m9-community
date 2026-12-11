@@ -8,7 +8,7 @@
 
 ## Antecedentes
 
-La corrosión del cristal de cobertura en la generación M9 (M9/M9-P/M Monochrom/M-E) es un defecto conocido. Leica primero cambió sensores gratis y luego cobrando; en agosto de 2020 anunció que el CCD se había dejado de producir y ya no podía suministrarse, así que los sensores defectuosos o corroídos ya no se cambian oficialmente y en su lugar hay ofertas de entrega a cuenta para cuerpos corroídos (modelos y condiciones cambian con el tiempo: consulta los términos vigentes de Leica).
+La corrosión del cristal de cobertura en la generación M9 (M9/M9-P/M Monochrom/M-E) es un defecto conocido. Leica primero cambió sensores gratis y endureció las condiciones en agosto de 2017 (gratis solo dentro de los cinco años desde la compra nueva, cobrando en los demás casos); en agosto de 2020 anunció que el CCD se había dejado de producir y ya no podía suministrarse, así que los sensores defectuosos o corroídos ya no se cambian oficialmente y en su lugar hay ofertas de entrega a cuenta para cuerpos corroídos (modelos y condiciones cambian con el tiempo: consulta los términos vigentes de Leica).
 
 ## Estado oficial de reparaciones (hechos)
 
@@ -22,19 +22,19 @@ Contacto oficial (verificado en la página de reparaciones de Leica): Leica Came
 
 1. Escribe primero con modelo, número de serie y descripción de la avería; confirma que tiene reparación antes de enviar nada.
 
-2. Descarga y completa el formulario de reparación de la web de Leica; incluye en el paquete nombre, dirección, teléfono, correo y descripción de la avería.
+2. Incluye en el paquete nombre, dirección, teléfono, correo y descripción de la avería; el formulario descargable de Leica está pensado sobre todo para envíos desde fuera de la UE: sigue las instrucciones vigentes de la web.
 
 3. Envío con seguimiento y seguro; fotografía el cuerpo antes (estado, número de serie), saca la tarjeta y respalda las fotos.
 
 4. Leica inspecciona y presupuesta; la reparación sigue tras aprobar el presupuesto. Puedes pedir la devolución sin reparar (condiciones de envío según su respuesta).
 
-5. En envíos internacionales, atención a la declaración de aduanas; Leica advierte de que la aduana puede retrasar días la confirmación de recepción.
+5. En envíos internacionales, atención a la declaración de aduanas y pregunta a Customer Care por los requisitos antes de enviar (la web de Leica ofrece asesoramiento sobre aduanas y envíos).
 
 ## Reparación por terceros (experiencia de la comunidad)
 
 La solución práctica para la corrosión es el **cambio del cristal de cobertura** por terceros: cristal nuevo con corte IR sobre el CCD existente, no un sensor nuevo. Bien hecho restaura la imagen normal, pero implica abrir el conjunto del sensor; riesgo y calidad dependen por completo del reparador.
 
-Pregunta por escrito antes de elegir: qué cristal se monta (rendimiento de corte IR), si incluye calibración del sensor y del telémetro/brida, duración de la garantía, precio total con envío e impuestos, plazo, qué pasa si no tiene arreglo y ejemplos del mismo modelo ya hechos.
+Pregunta por escrito antes de elegir: qué cristal se monta (rendimiento de corte IR), si incluye calibración del sensor y del telémetro/brida, duración de la garantía, precio total con envío e impuestos, plazo, qué pasa si no tiene arreglo, quién asume el coste si el cristal se rompe o raya el sensor al retirarlo (al menos un taller declara este riesgo y una tarifa de evaluación por adelantado) y ejemplos del mismo modelo ya hechos.
 
 Otros trabajos habituales de terceros: calibración del telémetro, obturador/electrónica, ocultación de píxeles calientes, mantenimiento de objetivos. Misma regla: presupuesto, garantía y origen de piezas por escrito primero.
 
@@ -63,4 +63,4 @@ Envía fotos/archivos de ejemplo de la avería con tu descripción: diagnóstico
 - [PetaPixel: fin de producción del CCD M9 (ago 2020)](https://petapixel.com/2020/08/10/leica-has-stopped-making-the-m9s-ccd-sensor-future-repairs-impossible/)
 - [Red Dot Forum: fin del cambio de sensor y entrega a cuenta (ago 2020)](https://www.reddotforum.com/content/2020/08/leica-no-longer-offering-ccd-sensor-replacement-adds-new-upgrade-options/)
 - [Página oficial de reparación de Leica China (fin del CCD y centros de servicio en China)](https://www.leica-camera.cn/service-support/repair-maintenance)
-- [Kolari Vision, reparación del sensor M9 (cristal anticorrosión desde $999; explicación pública más completa del CCD ID)](https://kolarivision.com/product/leica_m9_repair/)
+- [Kolari Vision, reparación del sensor M9 (cristal anticorrosión; web verificada el 2026-12-11: desde $999.99, M Monochrom +$500, cristal BG61 +$275, calibración aparte; consulta la web; explicación pública más completa del CCD ID)](https://kolarivision.com/product/leica_m9_repair/)

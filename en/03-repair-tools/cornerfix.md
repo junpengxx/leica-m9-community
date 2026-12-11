@@ -11,11 +11,11 @@ effect), corrected at RAW level with a flat-field profile.
 
 | Item | Details |
 |---|---|
-| Author | Sandy |
+| Author | Sandy McGuffog |
 | Original release | https://sites.google.com/site/cornerfix/ |
-| Licence | GPL (open source) |
+| Licence | GPL (open source; some portions copyright Adobe, per author's page) |
 | Type | Post-processing correction (works on already-shot RAW/DNG, never touches the camera) |
-| Works with | M8 / M9 bodies with wide and ultra-wide lenses |
+| Works with | M8 / M9 and other DNG-convertible bodies with wide lenses; Windows XP or later / Mac (Intel, OS X 10.6 or later from 1.4.2.1) |
 
 ## What it is
 

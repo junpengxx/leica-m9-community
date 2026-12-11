@@ -31,7 +31,7 @@ Who it suits: people who shoot RAW on an M9 (or another camera) and want to deve
 
 ## How to use / notes
 
-- Installing: download the latest APK from the original repository's Releases (the README currently marks v1.5.3 as the latest) and install it on an ARM64 phone running Android 10 or later. Download only from the original repository, not from unknown sources.
+- Installing: download the latest APK from the original repository's Releases (README marked v1.5.3 as latest when checked 2026-12-11) and install it on an ARM64 phone running Android 10 or later. Download only from the original repository, not from unknown sources.
 - When developing M9 DNGs, try the three M9 modes against the original first, then fine-tune white balance and exposure; when applying a LUT, pick one made for your photo's colour space (for photos, usually an sRGB one).
 - RAW compatibility depends on camera model and compression; one format failing to open does not mean the app is broken — try a sample in another format first.
 - Everything is offline and processed locally; photos are never uploaded. That is the biggest difference from cloud editing services.

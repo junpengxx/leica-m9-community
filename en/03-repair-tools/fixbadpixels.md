@@ -37,7 +37,7 @@ There are two ways to deal with dead pixels — know which one you need:
 
 How it works, in plain words: it does not rewrite the photo's pixel data.
 It writes a "these coordinates are defective" correction instruction into
-the DNG file (the FixBadPixels opcode in the DNG standard). When Lightroom /
+the DNG file (the FixBadPixelsList opcode in DNG 1.3). When Lightroom /
 Camera Raw later opens that DNG, it follows the instruction and
 interpolates over the dead pixel / bad column using neighbouring pixels.
 The original image data is untouched — think of it as a patch note attached
@@ -63,7 +63,7 @@ but you do need to find pixel coordinates (steps below) and have a Mac.
    coordinates (X, Y) of its top-left and bottom-right corners.
 2. **Write the instruction**: drag the DNG you want to repair onto
    FixBadPixels and enter the coordinates in the dialog that appears
-   (top-left X,Y and bottom-right X,Y).
+   (top-left X,Y and bottom-right X,Y); it writes a separate DNG with a `_fixed` suffix and leaves the original unchanged.
 3. **Batch**: defects sit at fixed positions on the same body, so you only
    find the coordinates once; drag many DNG files in together to process
    them in one go.
@@ -72,9 +72,9 @@ but you do need to find pixel coordinates (steps below) and have a Mac.
 
 ## Notes
 
-- **Back up the original DNG files first**: in principle it only writes an
-  instruction and does not change pixel data, but the tool does rewrite
-  the file, so keep an untouched copy before you start.
+- **Back up the original DNG files first**: the author states it writes a
+  separate `_fixed` file, leaves the original unchanged, and does not
+  change pixel data; still keep an untouched copy before batch work.
 - DNG only; JPEG / TIFF are not supported. The M9 shoots DNG natively,
   which is exactly right; RAW files in other formats can first be
   converted with Adobe DNG Converter.

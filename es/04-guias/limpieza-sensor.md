@@ -111,7 +111,7 @@ en casa es práctica de la comunidad, bajo tu responsabilidad.
   cielo también sirven.
 
 Nunca uses: bastoncillos de algodón, paños de objetivo, pañuelos, ropa,
-botes de aire comprimido.
+botes de aire comprimido a alta presión (el manual prohíbe el aire a alta presión; los sprays especiales de baja presión, p. ej. Tetenal Antidust, pueden usarse según sus instrucciones, pero si la pera basta no hace falta arriesgar).
 
 ## Con corrosión: prohibido
 

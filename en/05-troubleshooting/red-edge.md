@@ -9,7 +9,8 @@
 ## The symptom
 
 On even subjects like sky or white walls, one edge goes red/magenta and the
-other cyan, like the Italian flag — hence "red edge" / "Italian flag".
+other cyan/green (sources disagree on which side is red; it can flip with
+lens and in-camera correction), like the Italian flag — hence "red edge" / "Italian flag".
 Distinguish it from ordinary vignetting: vignetting darkens all sides
 symmetrically, while red edge is an **asymmetric left–right colour shift**.
 Symmetric darkening with no cast is not this page's problem; stop down a
@@ -20,7 +21,7 @@ When it appears (community experience):
 - Wide-angles of 28mm and shorter, especially 21mm, 18mm and wider.
 - Compact older wides and symmetric designs whose rear element sits close
   to the sensor (early ultra-wides, for example): steeper incidence, worse cast.
-- Usually invisible at 35mm and longer. If a 35/50mm also shows a clear
+- Usually invisible at 35mm and longer, though slight magenta edges at 35mm are on record. If a 35/50mm shows a clear
   left–right cast, suspect wrong lens detection or a filter first, not
   red edge itself.
 - Most visible on even pale backgrounds (sky, white walls, snow); busy,
@@ -29,10 +30,12 @@ When it appears (community experience):
 ## Why (simply put)
 
 Edge rays from a wide-angle hit the sensor at a steep angle and travel a
-longer path through the cover glass and microlenses, shifting colour. The
-body corrects this colour shading based on the lens model; wrong model,
-wrong correction. The exact mechanism behind the left–right asymmetry has
-been debated in the community for years without full agreement
+longer path through the cover glass, producing a cyan colour shading. The
+body corrects this shading based on the lens model; wrong model, wrong
+correction. The exact mechanism behind the left–right asymmetry is
+unsettled: the leading community theory is the inherent asymmetry of the
+Bayer filter array with angled light leaking between neighbouring pixels,
+but Leica has not published an explanation and there is no consensus
 (to be verified), but troubleshooting does not depend on it: the variables
 that matter are **focal length, lens design, and the lens-detection setting**.
 

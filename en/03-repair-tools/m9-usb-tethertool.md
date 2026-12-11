@@ -12,10 +12,10 @@ Leica never made official tethering for the M9; this fills the gap.
 | Item | Details |
 |---|---|
 | Author | Tobias Spranger |
-| Original release | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether (version 1.1.4, released around 2026-11) |
+| Original release | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether (version 1.1.4 when checked 2026-12-11) |
 | Licence | Free for subscribers (per the author's page); this archive only links, it does not re-host files |
 | Type | Tethering tool (Windows 11 + Lightroom component) |
-| Works with | M9 / M9-P / M-E on Windows 11 |
+| Works with | M9 on Windows 11 (64-bit); M9-P / M-E not stated on the author's page |
 
 ## What it is
 

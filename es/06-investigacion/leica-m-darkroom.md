@@ -31,7 +31,7 @@ Para quién: para quien dispara en RAW con una M9 (u otra cámara) y quiere reve
 
 ## Cómo usarla / notas
 
-- Instalación: descarga el APK más reciente desde las Releases del repositorio original (el README marca actualmente la v1.5.3 como la última) e instálalo en un móvil ARM64 con Android 10 o posterior. Descarga solo desde el repositorio original, no desde fuentes desconocidas.
+- Instalación: descarga el APK más reciente desde las Releases del repositorio original (el README marcaba la v1.5.3 como la última al comprobarlo el 2026-12-11) e instálalo en un móvil ARM64 con Android 10 o posterior. Descarga solo desde el repositorio original, no desde fuentes desconocidas.
 - Al revelar DNG de la M9, prueba primero los tres modos M9 contra el original y luego afina el balance de blancos y la exposición; al aplicar un LUT, elige uno hecho para el espacio de color de tu foto (para fotos, normalmente uno sRGB).
 - La compatibilidad RAW depende del modelo de cámara y de la compresión; que un formato no se abra no significa que la app esté rota: prueba primero una muestra en otro formato.
 - Todo es sin conexión y se procesa localmente; las fotos nunca se suben. Esa es la mayor diferencia frente a los servicios de edición en la nube.

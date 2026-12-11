@@ -10,7 +10,7 @@
 
 La M9 / M9-P / M-E salieron en torno a 2009–2012, así que cualquier ejemplar tiene ya más de una década. El aspecto solo dice cómo se ha cuidado; lo que decide si aún fotografía bien —y lo que vale— es el sensor, el telémetro y el obturador.
 
-La corrosión es lo más importante: el recubrimiento del cristal protector del sensor puede corroerse. Leica lo reconoció públicamente a finales de 2014; los sensores montados desde junio de 2015 eran una versión corregida y resistente; en agosto de 2020 Leica anunció que ese CCD ya no se fabricaba y que dejaría de ofrecer el cambio de sensor (según la política vigente de Leica; ver [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md)). Es decir, un cuerpo corroído ya no tiene arreglo oficial: quedan la reparación independiente del cristal protector o un precio que refleje el defecto. Por eso se comprueba primero: si falla, ya no hay nada que negociar.
+La corrosión es lo más importante: el cristal protector del sensor puede desarrollar manchas de corrosión (Leica describe la corrosión tras dañarse su recubrimiento). Leica lo reconoció públicamente a finales de 2014; los sensores montados desde junio de 2015 eran una versión corregida y resistente; en agosto de 2020 Leica anunció que ese CCD ya no se fabricaba y que dejaría de ofrecer el cambio de sensor (según la política vigente de Leica; ver [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md)). Es decir, un cuerpo corroído ya no tiene arreglo oficial: quedan la reparación independiente del cristal protector o un precio que refleje el defecto. Por eso se comprueba primero: si falla, ya no hay nada que negociar.
 
 A continuación: las tres comprobaciones clave (comprar o no, y a qué precio), el repaso completo (motivos de rebaja) y, por último, negociar y comprar a distancia. Lo marcado como «experiencia de la comunidad» es conocimiento acumulado de usuarios, no un criterio oficial de Leica.
 
@@ -27,7 +27,7 @@ A continuación: las tres comprobaciones clave (comprar o no, y a qué precio), 
 
 Cómo se comprueba (pasos completos en [comprobación de corrosión](../05-diagnostico/corrosion-ccd.md)):
 
-1. ISO mínimo (160), foto en DNG+JPEG o solo JPEG.
+1. ISO nativo mínimo, 160 (80 es un ajuste pull), foto en DNG+JPEG o solo JPEG.
 2. Objetivo de 35 mm o 50 mm, diafragma cerrado al máximo (f/16 o f/22).
 3. Apunta al cielo despejado o a una pared clara: al cielo enfoca a la distancia mínima, a la pared a infinito; en ambos casos la imagen debe salir totalmente desenfocada. Mueve la cámara durante la exposición para borrar cualquier detalle del fondo.
 4. Copia el archivo al ordenador y míralo al 100 %:
@@ -36,7 +36,7 @@ Cómo se comprueba (pasos completos en [comprobación de corrosión](../05-diagn
 
 Ojo: a plena apertura las manchas de corrosión casi no se ven, así que las fotos de muestra del vendedor no prueban nada. Haz tú la prueba del cielo y mira el archivo original.
 
-Si el vendedor dice que cambiaron el sensor, pide el justificante (documento de servicio de Leica con el número de serie del cuerpo y la fecha). Que el CCD ID del menú oculto sea 15 o más se interpreta en la comunidad como sensor corregido, pero es experiencia de la comunidad, no un criterio oficial, y no sustituye al justificante ni a la prueba del cielo. La versión de firmware tampoco prueba nada sobre el sensor.
+Si el vendedor dice que cambiaron el sensor, pide el justificante (documento de servicio de Leica con el número de serie del cuerpo y la fecha). Que el CCD ID del menú oculto sea 15 o más se interpreta en la comunidad como sensor corregido (también circulan otros umbrales, por verificar), pero es experiencia de la comunidad, no un criterio oficial, y no sustituye al justificante ni a la prueba del cielo. La versión de firmware tampoco prueba nada sobre el sensor.
 
 ### 2. Contador de disparos
 
@@ -74,7 +74,7 @@ Descarta primero el objetivo: prueba con el tuyo, que sabes que va bien, y cambi
 
 ## Revisar los accesorios
 
-El paquete original incluía aproximadamente: tapa del cuerpo, batería (14464), cargador (14470, con cables de red), correa y cable USB (la M-E no tiene puerto USB, así que presumiblemente tampoco cable; contenido exacto según mercado y año, por verificar). Repásalos uno a uno:
+El paquete original incluía aproximadamente: tapa del cuerpo, batería (14464), cargador (14470, con cables de red) y correa; la M9 / M9-P incluía además cable USB, mientras que la M-E no tiene puerto USB y su lista oficial de accesorios incluidos (batería, cargador con cables, cable de carga de 12 V, correa y tapa del cuerpo) no incluye cable USB. El contenido exacto varía según mercado y año. Repásalos uno a uno:
 
 - Sin cargador o sin batería: tendrás que comprarlos; descuéntalo del precio.
 - Sin tapa inferior o sin tapa del cuerpo: difíciles de conseguir, sobre todo la tapa inferior.

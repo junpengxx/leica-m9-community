@@ -18,7 +18,10 @@ reinstales firmware al primer error y no abras el cuerpo.
 
 1. Debe ser SD/SDHC, ≤ 32 GB; SDXC (64 GB+) no es compatible — ver
    [tarjetas SD](../04-guias/tarjetas-sd.md). Si la capacidad es correcta y
-   sigue fallando, continúa abajo.
+   sigue fallando, continúa abajo. Ojo: tarjetas muy nuevas y rápidas
+   (p. ej. UHS-II) de capacidad correcta también han causado errores e
+   incluso el mensaje de «fallo de obturador»: descártalo primero con una
+   SDHC normal.
 2. Comprueba que el interruptor de protección contra escritura no esté
    bloqueado y que la tarjeta esté insertada del todo y en la orientación
    correcta (la tabla de averías del manual empieza por la inserción).
@@ -53,8 +56,10 @@ reinstales firmware al primer error y no abras el cuerpo.
 ## Bloqueos / pantalla congelada
 
 1. Apaga, espera unos segundos, enciende.
-2. Si sigue: saca la batería, espera un minuto, colócala y enciende
-   (método del manual).
+2. Si sigue: saca la batería, vuelve a colocarla y enciende (método del
+   manual para fallos por campos electromagnéticos; el manual no fija
+   tiempo de espera: esperar unas decenas de segundos es costumbre de la
+   comunidad).
 3. LED rojo parpadeando = escribiendo: deja que termine antes de sacar la
    batería; sácala solo si no pasa nada en mucho rato. Cortar la energía a
    mitad de escritura es causa común de archivos corruptos.
@@ -79,8 +84,9 @@ reinstales firmware al primer error y no abras el cuerpo.
 3. Descarga rápida o indicador que salta: común en baterías envejecidas de
    alta resistencia interna, sobre todo en ráfagas, escrituras y frío.
    Verifica con una batería nueva antes de concluir que el cuerpo consume de más.
-4. Fecha/hora reiniciadas tras guardar mucho tiempo: según el manual, la
-   carga interna que mantiene el reloj se agotó; pon una batería llena y
+4. Fecha/hora reiniciadas tras guardar mucho tiempo: según el manual, tras
+   unos tres meses sin uso se agota la carga interna de reserva que
+   mantiene el reloj; pon una batería llena y
    reajusta fecha y hora. No es avería. Pero si se reinicia en cada cambio de
    batería y rápidamente, anótalo y menciónalo en la reparación
    (por verificar).
@@ -105,6 +111,16 @@ reinstales firmware al primer error y no abras el cuerpo.
    tarjeta; doble copia de lo importante; formatea en cámara antes de una
    nueva ronda de disparos.
 
+## Mensajes: referencia rápida
+
+| Mensaje | Significado | Primero |
+|---|---|---|
+| `Sd` / `Attention No memory card` | Sin tarjeta (manual) | Insertar tarjeta, revisar orientación |
+| `Full` | Tarjeta llena (manual) | Cambiar tarjeta o borrar fotos |
+| `Attention Bottom cover removed` | Tapa inferior no puesta (manual) | Colocar la tapa |
+| `Attention Battery too low for sensor cleaning` | Carga insuficiente para limpieza del sensor (manual; exige ≥60 %) | Cargar la batería |
+| `Attention Shutter Fault` | Mensaje de fallo de obturador (registro de la comunidad; no está en el manual) | Cambiar tarjeta y batería llena primero; si se repite, a reparar, sin forzar el disparador |
+
 ## Cuándo enviarla a reparar
 
 Deja de diagnosticar tú mismo si se da cualquiera de estos casos:
@@ -126,7 +142,7 @@ avería original.
 
 - Cambia una cosa cada vez. Cambiar tarjeta y batería a la vez puede
   arreglarlo sin decirte cuál era culpable, y la mala saboteará la próxima sesión.
-- El firmware no es una cura universal. El firmware tardío de la M9 sí
+- El firmware no es una cura universal. Los firmware 1.174 / 1.176 / 1.196 de la M9 sí
   corrigió algunos problemas de compatibilidad de tarjetas, pero termina
   primero las comprobaciones de arriba; si actualizas, sigue
   [actualizar firmware](../04-guias/actualizar-firmware.md) con batería

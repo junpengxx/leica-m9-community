@@ -33,21 +33,24 @@ Main changes in recent versions (official release notes):
 | 1.216 | Lens detection for the Thambar-M 90mm f/2.2 and Noctilux-M 75mm f/1.25 ASPH. |
 
 In other words, versions after 1.196 mainly add detection data for new
-lenses; there is no big change in image quality or features. But each
-new version includes all earlier fixes, so unless you have a specific
-reason, go straight to 1.216 — no need to step through versions.
+lenses; there is no big change in image quality or features. Community
+experience is that you can jump straight to 1.216 without stepping
+through versions (Leica does not spell out cumulative behaviour);
+unless you have a specific reason, go straight to the latest.
 
 One thing you may see mentioned in the community: bodies that received
 the newer replacement sensor were sometimes returned by Leica service
-with a 1.204 firmware that was never offered for download. Seeing
+with a 1.204 firmware that was never offered for download (several
+forum reports, not officially confirmed, to be verified). Seeing
 1.204 is not a problem, and updating to 1.216 does not affect the
 sensor (community experience).
 
 ## Before you start
 
 - **A fully charged battery** (see [Battery and Charger](battery-charger.md)).
-  The camera warns and refuses to update if charge is low; old
-  batteries can misreport their charge, so charge fully first.
+  Leica's instructions only say the camera shows a warning if charge is
+  insufficient (no threshold is published); if you see that warning, stop
+  and charge fully first. Old batteries can misreport their charge.
 - An SD/SDHC card (32 GB maximum, see [Choosing an SD Card](sd-cards.md)).
   Copy off any important photos first — the card gets formatted in the
   camera before the update.
@@ -62,19 +65,25 @@ sensor (community experience).
 3. Copy the firmware file (.upd) to the **outermost level** (root
    directory) of the card; do not put it in a folder, and do not rename it.
 4. Eject the card safely, put it back in the camera, and close the baseplate.
-5. Simply switch the power on and wait a few seconds; the update
-   prompt appears on screen (no button needs to be held).
+5. Simply switch the power on and wait at least 3 seconds; the update
+   prompt appears on screen (no button needs to be held; Leica's English
+   instructions only require waiting at least 3 seconds after switch-on).
 6. The screen asks whether to update and shows the version it will
    install. **Check that the version is the one you want**, then confirm.
-7. Wait about 180 seconds, touching nothing: do not power off, do not
+7. Wait about 180 seconds (Leica's figure; it may finish sooner),
+   touching nothing: do not power off, do not
    remove the battery, do not open the baseplate, do not remove the lens.
 8. When prompted to restart, power off and on again. Done.
 
 ## After updating: settings are reset
 
 So write down (or photograph) your usual settings beforehand, then set
-them again afterwards. Common ones to redo: file format (DNG/JPEG),
-ISO, lens detection, auto power-off time, date and time, user profiles.
+them again afterwards. Leica states the camera returns to default
+settings, including folder, file numbers and user profiles (profiles
+are deleted). Common ones to redo: file format (DNG/JPEG), ISO, lens
+detection, auto power-off time, language, user profiles; after the file
+numbering resets, take care not to overwrite older photos with the
+same names.
 Finally check the version under MENU → Firmware and take a test photo.
 Formatting the update card once more in the camera, to remove the .upd
 file so it cannot trigger an update by accident later, is a good habit
@@ -83,8 +92,9 @@ file so it cannot trigger an update by accident later, is a good habit
 ## Can you downgrade (roll back)?
 
 Leica has never published a downgrade procedure or stated that
-downgrading is supported (to be verified). Some owners report
-successfully installing an older .upd with the same steps, but this is
+downgrading is supported (to be verified). Individual owners report
+successfully installing an older .upd with the same steps (single
+reports, to be verified), but this is
 not officially guaranteed and an individual body might refuse or
 misbehave. There is rarely a reason to: versions after 1.196 differ
 only in lens detection data, so going back gains nothing. Unless you
@@ -117,14 +127,14 @@ case it needs service. So:
 - Only use firmware from a trustworthy source (Leica's download page,
   or the verified files in [Firmware downloads](../01-firmware/README.md)
   here). Do not use renamed files of unknown origin.
-- M9/M9-P/M-E and M Monochrom firmware are not interchangeable. The
-  camera will usually reject a file for the wrong model, but do not
-  test it.
+- M9/M9-P/M-E and M Monochrom firmware are not interchangeable.
+  Whether the camera rejects a file for the wrong model is not stated
+  by Leica (to be verified) — do not test it.
 
 ## Common misconceptions
 
-- "You must update one version at a time" — no, you can jump straight
-  to 1.216 from an old version.
+- "You must update one version at a time" — no; community experience
+  is that you can jump straight to 1.216 from an old version.
 - "Updating improves image quality" — after 1.196 it is mainly lens
   detection data; image quality does not change. Firmware fixes
   compatibility and recognition problems.

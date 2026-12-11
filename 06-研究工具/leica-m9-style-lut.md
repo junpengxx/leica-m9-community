@@ -38,7 +38,7 @@ M9 机身里有几种现成的出片风格（黑白、老照片那种暖褐色�
 ## 相关项目
 
 - [m9-simulation 色彩模拟 LUT](m9-simulation.md)：另一套 M9 色彩模拟 LUT，可对比效果
-- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：把 M9 色彩移植到手机和任意 RAW
+- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：在电脑上把 M9 色彩移植到任意 RAW
 - [Leica M Darkroom 暗房 App](leica-m-darkroom.md)：手机上直接用 M9 色彩显影
 
 ---

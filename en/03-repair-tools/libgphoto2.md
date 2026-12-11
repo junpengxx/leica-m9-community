@@ -15,7 +15,7 @@ M9 to a computer for transfer and remote capture.
 | Repository | https://github.com/gphoto/libgphoto2/ |
 | Licence | LGPL-2.1 |
 | Type | Tethering library (a building block for software, not a ready-made app) |
-| Works with | M9 is on the official supported list; mainly used on Linux |
+| Works with | M9 is on the supported list (Image Capture, Configuration); Unix-like systems, mainly Linux, no Windows support |
 
 ## What it is
 

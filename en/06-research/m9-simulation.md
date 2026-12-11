@@ -37,7 +37,7 @@ One thing to be clear about: the original repository has no README, only the LUT
 ## Related projects
 
 - [leica-m9-style-lut](leica-m9-style-lut.md): A LUT extracted from the stock firmware — a different source to compare
-- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Bring M9 colour to phones and computers
+- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Port M9 colour to any RAW on a computer
 
 ---
 

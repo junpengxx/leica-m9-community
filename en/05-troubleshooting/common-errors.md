@@ -18,7 +18,9 @@ repair. Do not reflash firmware at the first error, and do not open the body.
 
 1. Card must be SD/SDHC, ≤ 32 GB; SDXC (64 GB+) is not supported — see
    [SD cards](../04-guides/sd-cards.md). If capacity is right and it still
-   errors, continue below.
+   errors, continue below. Note that very new fast cards (e.g. UHS-II) of
+   the right capacity are also on record causing errors and even a
+   "shutter fault" message — rule that out with a plain SDHC card first.
 2. Check the card's write-protect switch is not locked, and that the card is
    fully inserted the right way round (the manual's troubleshooting table
    starts with card insertion).
@@ -52,8 +54,9 @@ repair. Do not reflash firmware at the first error, and do not open the body.
 ## Freezes / stuck screen
 
 1. Switch off, wait a few seconds, switch on.
-2. Still stuck: remove the battery, wait a minute, refit and power on
-   (the manual's troubleshooting method).
+2. Still stuck: remove the battery, refit it and power on (the manual's
+   method for electromagnetic-field malfunctions; the manual specifies no
+   waiting time — waiting some tens of seconds is community habit).
 3. A blinking red LED means writing — let it finish before pulling the
    battery; only pull it if nothing happens for a long while. Cutting power
    mid-write is a common cause of corrupt files.
@@ -77,8 +80,9 @@ repair. Do not reflash firmware at the first error, and do not open the body.
 3. Fast drain or a jumping gauge: common with aged batteries of high
    internal resistance, especially during bursts, card writes, and cold
    weather. Verify with a new battery before concluding the body leaks power.
-4. Date/time reset after long storage: per the manual, the internal charge
-   that keeps the clock has run down; fit a fully charged battery and reset
+4. Date/time reset after long storage: per the manual, after about three
+   months unused the internal backup charge that keeps the clock runs
+   down; fit a fully charged battery and reset
    date and time. Not a fault. But if it resets at every battery change and
    quickly, record it and mention it at repair (to be verified).
 5. Third-party batteries work, but gauge accuracy and cold performance may
@@ -100,6 +104,16 @@ repair. Do not reflash firmware at the first error, and do not open the body.
 5. Habit: wait for the red LED to go out before switching off or removing
    the card; back up important photos twice; format in camera before a new
    round of shooting.
+
+## Message quick reference
+
+| Message | Meaning | First move |
+|---|---|---|
+| `Sd` / `Attention No memory card` | No card inserted (manual) | Insert card, check orientation |
+| `Full` | Card full (manual) | Swap card or delete photos |
+| `Attention Bottom cover removed` | Baseplate not fitted (manual) | Fit the baseplate |
+| `Attention Battery too low for sensor cleaning` | Charge too low for sensor cleaning (manual; needs ≥60%) | Charge the battery |
+| `Attention Shutter Fault` | Shutter fault message (community record; not in the manual) | Swap card and fit a full battery first; if it repeats, send it in — do not force the release |
 
 ## When to send it in
 
@@ -123,7 +137,7 @@ fault is much harder for a repairer to judge.
 - Change one thing at a time. Swapping card and battery together may fix it
   without telling you which was guilty — and the bad one will sabotage the
   next shoot.
-- Firmware is not a cure-all. Later M9 firmware did fix some card
+- Firmware is not a cure-all. M9 firmware 1.174 / 1.176 / 1.196 each fixed card
   compatibility issues, but finish the checks above first; if you do update,
   follow [firmware update](../04-guides/firmware-update.md) on a fully
   charged battery, never at low charge or while the camera is faulting.

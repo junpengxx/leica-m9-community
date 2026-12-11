@@ -107,12 +107,12 @@
 | 名称 | 类型 | 特点 | 作者 | 原网页 |
 | --- | --- | --- | --- | --- |
 | [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | ⭐ 电脑上模拟整台 M9 跑原厂固件，维修研究神器 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
+| [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | ⭐ 电脑上模拟 M9 主处理器跑原厂 1.216 固件，维修研究 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public 机身内部](06-研究工具/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 把 M9 色彩移植到手机和电脑 | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 在电脑上把 M9 色彩移植到任意 RAW | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
 | [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
-| [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 最早的免费 M9 DCP 配置文件，附色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
+| [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## 全部目录
 

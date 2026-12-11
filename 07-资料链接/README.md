@@ -61,7 +61,7 @@
 - [yukosteel 6-bit 编码模板](https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files)：
   3D 打印编码模板（STL）+ 编码原理综述，自己给老镜头涂码时用。
 - [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages)：
-  最早的免费 M9 DCP 配置文件，附色卡 DNG，
+  早期免费 M9 DCP 配置文件，另有合成色卡 DNG，
   给 Lightroom / Camera Raw 用。
 
 ## 编号查询

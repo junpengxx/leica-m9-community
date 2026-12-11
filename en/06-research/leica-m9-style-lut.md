@@ -38,7 +38,7 @@ Who it suits: M9 shooters who shoot DNG (the camera's original file) but like th
 ## Related projects
 
 - [m9-simulation colour-simulation LUT](m9-simulation.md): Another M9 colour-simulation LUT — compare the looks
-- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Port M9 colour to phones and any RAW file
+- [AnyCam / OffLineM9 colour porting](anycam-offlinem9.md): Port M9 colour to any RAW on a computer file
 - [Leica M Darkroom app](leica-m-darkroom.md): Develop with M9 colours right on the phone
 
 ---

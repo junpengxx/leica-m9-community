@@ -10,7 +10,7 @@
 
 The M9 generation has no user-facing shutter counter. You have not missed
 it; it is not there. The hidden (service) menu circulating in the community
-is an unofficial method Leica never published in the manual. Besides the
+is an unofficial method Leica never published in the manual. Entry is recorded on the M9 / M9-P / M-E / M Monochrom (CCD version). Besides the
 counter it contains calibration items for repair technicians, so remember
 one rule before entering: **look, don't touch**.
 
@@ -44,7 +44,7 @@ start pressing things at random:
 
 - The version above (Right ×3) is the most widely circulated; PetaPixel and
   similar tutorials use it too.
-- Some sources say Right ×1; an early source gives a completely different
+- Some sources say Right ×1 or Right ×2; an early source gives a completely different
   sequence (Right ×4, Left ×3, Right ×1, then INFO, without DELETE).
 - If it does not open first try: power off and repeat the version above,
   pressing each step firmly and not too fast. Only then try a variant.
@@ -61,8 +61,7 @@ start pressing things at random:
   one showing 3000 was either little used or needs its condition and
   paperwork checked. Averages are only a reference — professional use and
   shelf-kept collecting differ enormously.
-- Leica has not published an official shutter-life rating for the M9
-  (no official figure found — to be verified). "Rated for X hundred
+- No official Leica shutter-life rating for the M9 has been found. "Rated for X hundred
   thousand" figures online are estimates; do not treat them as a red line.
   A high number does not mean imminent failure, and a low number does not
   mean no problems.
@@ -75,7 +74,9 @@ start pressing things at random:
 
 The community also found that M8/M9-generation photos carry an EXIF field
 called ImageUniqueID containing a hexadecimal number that converts to the
-same count as NumExposures. For example, hex `2710` converts to 10000 in
+same count as NumExposures (many community cross-checks agree, but it is
+not an official field and occasional differing readings are on record —
+do not call a small difference fraud). DNG+JPEG counts as one exposure. For example, hex `2710` converts to 10000 in
 decimal. This is likewise unofficial; Leica has not documented the field.
 
 Its use is remote checking: if a seller cannot enter the hidden menu, ask
@@ -124,3 +125,4 @@ fraud; first confirm the file is original.
 - Morten Albek, M9 hidden menu and calibration-item warning: https://www.mortenalbek.com/leica-m9-and-the-hidden-menu-you-shouldnt-know-about/
 - Stefan Groenveld, CCD ID and the "not reset on sensor replacement" claim (Right ×1 variant): https://stefangroenveld.com/2026/an-affordable-yet-high-quality-introduction-to-the-leica-m-world/
 - GetDPI forum, community record of the EXIF ImageUniqueID hex conversion: https://forum.getdpi.com/forum/index.php?threads/frame-count-on-m9.13922/
+- La Vida Leica, hidden-menu sequence (Right ×3) and NumExposures on M9/M Monochrom/M-E: https://lavidaleica.com/content/service-mode-m9mmm-e-cameras

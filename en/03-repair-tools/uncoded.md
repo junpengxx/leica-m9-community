@@ -15,7 +15,7 @@ metadata to the lens you actually used.
 | Repository | https://github.com/arthursoares/uncoded |
 | Licence | GPL-3.0 |
 | Type | Post-processing fix (rewrites lens metadata in already-shot DNG files, never touches the camera) |
-| Works with | macOS; the author does not state M8/M9 testing — M9 users should verify on copies first |
+| Works with | macOS 14 or later; the author does not state M8/M9 testing (the writer was validated on M11 files) — M9 users should verify on copies first |
 
 ## What it is
 
@@ -42,7 +42,7 @@ borrowing method are explained in
   before batch-processing originals.
 - Back up originals before rewriting metadata; batch mistakes are
   hard to undo file by file.
-- macOS only. This archive only links to the original repository.
+- macOS 14 or later only. This archive only links to the original repository.
 
 ## Related projects
 

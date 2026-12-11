@@ -98,8 +98,12 @@ referencia, verifícalos con tus propias fotos de prueba):
 - Voigtländer 15mm f/4.5 → 16-18-21mm en el ajuste de 16mm;
 - Zeiss Distagon 18mm f/4 ZM → Super-Elmar-M 18mm f/3.8;
 - Zeiss Biogon 21mm f/2.8 ZM, Voigtländer 21mm f/4 →
-  Elmarit-M 21mm f/2.8 ASPH;
-- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH.
+  Elmarit-M 21mm f/2.8 ASPH (otra tabla de códigos sugiere para el
+  Zeiss 21mm el Elmarit-M 21mm f/2.8 no ASPH: las tablas no
+  coinciden, por verificar; prueba ambos contra una pared blanca);
+- Zeiss Biogon 25mm f/2.8 ZM → Elmarit-M 24mm f/2.8 ASPH
+  (solo la versión convertida a marcos de 35mm; la de marcos de
+  28mm se empareja con otro modelo).
 
 Para verificar: fotografía una pared blanca o un cielo uniforme y mira
 el brillo y el color de las esquinas. Si sobrecorrige o se queda corto,
@@ -110,10 +114,11 @@ modelo Leica de la misma focal basta.
 
 El débil corte IR de la M8 volvía morados los tejidos negros y exigía
 filtro UV/IR en el objetivo, y sus correcciones suponen el filtro
-puesto. El nuevo cristal de la M9 corta mucho más el IR y Leica indica
-que ya no hacen falta filtros UV/IR externos; un filtro de la época M8
-en una M9 puede causar dominante y viñeteo (experiencia de la
-comunidad): no los mezcles. Un filtro UV protector normal es otra cosa;
+puesto. El cristal más grueso de la M9 corta mucho más el IR y Leica indica
+que ya no hacen falta filtros UV/IR externos. Según el FAQ de Leica
+para compartir objetivos entre ambos cuerpos: de 35mm en adelante el
+filtro puede quedarse puesto; más angular que 35mm no se recomienda,
+porque el filtro causa dominante de color en las esquinas. Un filtro UV protector normal es otra cosa;
 usarlo o no en la M9 es preferencia personal.
 
 ## Notas
@@ -136,8 +141,13 @@ usarlo o no en la M9 es preferencia personal.
 - «Off da una imagen más original» — con gran angulares, Off deja
   viñeteo y dominante en bordes que el procesado puede no arreglar del
   todo. Elegir el modelo correcto suele ser mejor.
-- «Un filtro UV/IR de M8 es más seguro también en la M9» — al
-  contrario; puede introducir dominante y viñeteo.
+- «Un filtro UV/IR de M8 es más seguro también en la M9» — la M9
+  no lo necesita; dejarlo puesto vale de 35mm en adelante, pero más
+  angular que 35mm introduce dominante en las esquinas.
+
+## Objetivos que no se deben montar (según el manual)
+
+La mayoría de objetivos M encajan, pero el manual lista excepciones: el Hologon 15mm f/8, el Summicron 50mm f/2 con rango de enfoque cercano y el Elmar 90mm f/4 retráctil de 1954–1968 no se deben usar; nunca retraigas un objetivo retráctil en la cámara (excepto el Macro-Elmar-M 90mm f/4 actual): puede dañar el cuerpo.
 
 ## Fuentes
 

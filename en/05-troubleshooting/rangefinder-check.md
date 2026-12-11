@@ -41,8 +41,10 @@ targets with clean edges.
 
 1. Turn the lens to infinity (to the stop).
 2. Aim at a **very distant** building edge, antenna, or far hillside — as
-   far as possible, hundreds of metres or more. A building a few dozen
-   metres away is not infinity and will mislead you.
+   far as possible, ideally over a kilometre (calibration references use
+   targets 3 km or more away, or the moon/stars); a few hundred metres is
+   only a rough check, and a building a few dozen metres away is not
+   infinity and will mislead you.
 3. The two images in the patch should coincide exactly, with no horizontal
    and no vertical offset.
 4. Turn the ring slightly back from infinity: the images should separate
@@ -61,7 +63,7 @@ targets with clean edges.
    but focus lands consistently in front of or behind the target in every
    frame, there is a calibration problem. Don't judge on the camera's
    small screen — you can't see clearly enough enlarged.
-4. If you can, add a mid-distance test (about 3–5 m): infinity, close, and
+4. If you can, add a mid-distance test (about 10 m is the usual check point; 3–5 m as a rough fallback): infinity, close, and
    mid-range all accurate is what "accurate" really means.
 
 ### Check 3: vertical alignment
@@ -115,7 +117,7 @@ beginners":
 
 - The adjustment points are small; ill-fitting tools slip and scratch, and
   pressing on the rangefinder arm can turn mere drift into mechanical damage.
-- Vertical adjustment means disturbing the red dot / front screw area;
+- Vertical adjustment means removing the red dot and using a special eccentric tool through its hole (M8/M9 need the special tool, not the hex key used from the M240 on);
   small parts and poorly redone sealing leave marks that hurt appearance
   and resale value.
 - Adjusting infinity without verifying close range easily produces
@@ -157,3 +159,4 @@ just the one success story in a tutorial.
 - Photo.net, rangefinder calibration discussion (lens vs. body first, infinity as reference, linearity adjustment): https://www.photo.net/forums/topic/21815-rangefinder-calibration/
 - L-Camera-Forum, the three M rangefinder adjustments and tool risks: https://www.l-camera-forum.com/topic/335096-m11-35mm-summilux-fle-wide-open-f14-infinity-focus-expectation-on-focus-point/page/3/
 - Used M buying checks (infinity coincidence test): https://elle-et-lui-photographie.fr/en/journal/leica-m-doccasion-les-points-a-verifier-avant-dacheter
+- 35mmc, the three M rangefinder adjustments (horizontal/vertical/linearity) and iterative calibration: https://www.35mmc.com/11/03/2018/leica-rangefinder-well-calibrated/

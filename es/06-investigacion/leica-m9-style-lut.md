@@ -38,7 +38,7 @@ Para quién: para quien dispara en DNG (el archivo original de la cámara) con l
 ## Proyectos relacionados
 
 - [m9-simulation, LUT de simulación del color](m9-simulation.md): Otro LUT de simulación del color M9: compara los resultados
-- [AnyCam / OffLineM9, traslado del color](anycam-offlinem9.md): Traslada el color M9 al móvil y a cualquier RAW
+- [AnyCam / OffLineM9, traslado del color](anycam-offlinem9.md): Traslada el color M9 a cualquier RAW en el ordenador
 - [Leica M Darkroom, app de cuarto oscuro](leica-m-darkroom.md): Revela con color M9 directamente en el móvil
 
 ---

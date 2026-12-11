@@ -17,7 +17,7 @@ The M8 (2006) was the first digital M: 10.3 MP CCD, APS-H sensor (about 18×27mm
 | Sensor | 10.3 MP CCD, APS-H, 1.33x crop | 18 MP CCD, full frame |
 | Field of view | A 35mm lens frames like ~47mm; wides need wider lenses | As on film: 28mm is 28mm |
 | UV/IR filter | Weak in-body IR cut: black synthetics go magenta, so **every lens needs a UV/IR-cut filter** | Stronger IR-cut cover glass built in; no lens filter needed |
-| CCD corrosion | Not affected by the M9's cover-glass (Schott S8612) corrosion | Corrosion risk: sky test is mandatory; Leica no longer replaces sensors |
+| CCD corrosion | Not on Leica's list of affected models (the M9 family has Schott S8612 cover-glass corrosion) | Corrosion risk: sky test is mandatory; Leica no longer replaces sensors |
 | Framelines | 24/35, 28/90, 50/75 (no 135 frame) | 28/90, 35/135, 50/75 |
 | Top shutter speed | M8: 1/8000; M8.2: 1/4000 | 1/4000 |
 
@@ -27,17 +27,17 @@ The M8 (2006) was the first digital M: 10.3 MP CCD, APS-H sensor (about 18×27mm
 
 **Pick the M8** if budget comes first and you want a low-cost entry to the M system; if you mostly shoot 35/50mm (about 47/67mm view on the M8, often handy); or if you simply won't touch corrosion risk. Costs: a UV/IR filter per lens (money plus an extra glass surface), and 21/24mm lenses to get roughly 28/32mm views.
 
-**Price positioning (qualitative)**: used M8s usually sit well below M9s as the entry point to digital M; counting filters and wider lenses narrows the gap. M9s with the improved replacement sensor usually cost more than unreplaced ones — and are worth it.
+**Price positioning (qualitative, no guarantee of currency — check the current market)**: used M8s usually sit well below M9s as the entry point to digital M; counting filters and wider lenses narrows the gap. M9s with the improved replacement sensor usually cost more than unreplaced ones — and are worth it.
 
 ## Shared weaknesses
 
-Both are weak at high ISO (the M8 tops out lower; check its manual for exact steps — to verify), with small screens, no live view and slow card writing. Accept those first, then choose.
+Both are weak at high ISO (both top out at 2500; the M8 offers only 160/320/640/1250/2500, the M9 native 160–2500 plus an ISO 80 pull), with small screens, no live view and slow card writing. Accept those first, then choose.
 
-Official repair for both is limited by discontinued parts; a dead sensor cannot be replaced by Leica (see [repair channels and process](repair-service.md)).
+Official repair for both is limited by discontinued parts; sensor replacement has essentially no official route (subject to Leica's current policy — see [repair channels and process](repair-service.md)).
 
 ## Notes
 
-- Without a filter, the M8's magenta shift shows most on black synthetic fabrics and green foliage; black-and-white shooters can skip the filter and even play with infrared.
+- Without a filter, black synthetic fabrics tend to go magenta on the M8 and green foliage can go yellow; black-and-white shooters can skip the filter and even play with infrared.
 - M8.2 versus M8: quieter shutter (top speed down to 1/4000), sapphire screen glass, framelines optimised at 2m (M8: 0.7m).
 
 ## Common mistakes

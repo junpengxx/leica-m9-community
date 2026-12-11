@@ -10,10 +10,15 @@ una de repuesto.**
 
 ## Contexto: acierta con los modelos
 
-- Batería: **BP-SCL1, referencia 14464**, de iones de litio, 3,7 V,
-  1900 mAh. Sirve para M8, M8.2, M9, M9-P, M-E y M Monochrom.
-- Cargador original: **BC-SCL1, referencia 14470**, para los mismos
-  cuerpos.
+- Batería: **BP-SCL1, referencia 14464**, de iones de litio, 3,7 V.
+  La capacidad nominal varía según fuente/lote (los datos técnicos de
+  la M9 dicen 1900 mAh; las baterías originales actuales marcan
+  1860 mAh): guíate por modelo y referencia, no por la cifra. Sirve
+  para M8, M8.2, M9, M9-P, M-E y M Monochrom (CCD, no Typ 246).
+- Cargador original: **BC-SCL1, referencia 14470** (el compacto
+  incluido con la M9), para los mismos cuerpos. El cargador estándar
+  antiguo **14463** de segunda mano también carga esta batería (el
+  manual lo permite expresamente); no es el cargador equivocado.
 - **No compres la equivocada: la BP-SCL2 es la batería de la M
   (Typ 240) y no se puede usar en la M9.** Las de M10 y M11 tampoco
   encajan.
@@ -31,22 +36,30 @@ impide ponerla mal), y conecta la corriente. Según el manual:
 | LED amarillo 80% tras unas 2 horas | Carga de ~80 %, unas 280 fotos: vale si tienes prisa |
 | LED verde fijo tras unas 3,5 horas | Carga completa (100 %), unas 350 fotos |
 
-El cargador no sobrecarga. Desenchúfalo antes de sacar la batería. El
+El cargador no sobrecarga. Desenchúfalo antes de sacar la batería.
+El manual también indica que la batería debe estar a 0–35 °C para
+cargar, y que ambos LED parpadeando rápido (>2 Hz) indican un error
+de carga: desconecta, comprueba la temperatura y reintenta. El
 manual también indica que una batería nueva alcanza su capacidad máxima
 solo tras 2–3 ciclos completos de carga y descarga, y que ese ciclo
 completo debe repetirse cada 25 ciclos.
 
 Dentro del cuerpo hay una batería de respaldo integrada que conserva la
 fecha y los ajustes (unos 3 meses). Al insertar la batería principal, la
-de respaldo recupera la carga completa tras unas 60 horas. Así que no
-dejes la batería principal fuera un año y te olvides (manual).
+de respaldo recupera la carga completa tras unas 60 horas (sin encender
+la cámara). Para guardar mucho tiempo, el manual dice retirar la
+batería principal; el coste es que a los ~3 meses la de respaldo se
+agota y hay que rehacer los ajustes personales. No dejes la batería
+principal en la cámara un año sin vigilancia (descarga profunda).
 
 ## Autonomía: cifras oficiales y experiencia de la comunidad
 
-- Oficial: unas 350 fotos con carga completa, unas 280 al 80 %
-  (manual).
-- Experiencia de la comunidad: los números reales varían mucho; los
-  informes suelen caer entre 250 y 450 fotos. Revisar mucho en la
+- Oficial: unas 350 fotos con carga completa (norma CIPA, revisando
+  cada foto 4 s), unas 280 al 80 % (manual).
+- Experiencia de la comunidad: los números reales varían mucho. Con
+  baterías nuevas las pruebas suelen llegar a unas 400–500 fotos (más
+  usando poco la pantalla); las baterías envejecidas pueden caer muy
+  por debajo de las 350 oficiales. Revisar mucho en la
   pantalla trasera y el frío reducen la cuenta de forma notable;
   desactivar la revisión automática y mirar poco la pantalla la alarga.
 - El firmware 1.196 mejoró la gestión de energía: la cámara vigila
@@ -88,10 +101,11 @@ dejes la batería principal fuera un año y te olvides (manual).
 
 ## Viajar
 
-- Según las normas aéreas generales, las baterías de litio viajan en
-  cabina, nunca en bodega, y los repuestos necesitan los terminales
-  protegidos (caja o cinta). Comprueba las normas actuales de tu
-  aerolínea y aeropuerto antes de salir.
+- Según las normas aéreas generales, **las baterías de litio de
+  repuesto (sin instalar) viajan solo en cabina, nunca en bodega**, con
+  los terminales protegidos (caja o cinta); si una batería instalada en
+  la cámara puede facturarse depende de la aerolínea. Comprueba las
+  normas actuales de tu aerolínea y aeropuerto antes de salir.
 - El cargador 14470 es multivoltaje; solo necesitas el adaptador de
   enchufe adecuado. Al comprar un cargador de segunda mano, comprueba
   con qué cable de red viene.
@@ -102,7 +116,8 @@ dejes la batería principal fuera un año y te olvides (manual).
 
 - Carga del todo antes de una
   [actualización de firmware](actualizar-firmware.md) o una sesión
-  larga; la cámara avisa y se niega a actualizar con carga baja.
+  larga; la cámara avisa con carga baja (Leica no publica el umbral):
+  si aparece el aviso, no sigas.
 - El modo de limpieza del sensor necesita al menos un 60 % de carga
   (ver [Limpieza del sensor](limpieza-sensor.md)).
 - Un ligero calor al cargar es normal. Si la batería o el cargador
@@ -135,5 +150,10 @@ dejes la batería principal fuera un año y te olvides (manual).
 - Notas del firmware 1.196 (gestión de energía, sustitución a los
   3 años):
   https://blog.bergencountycamera.com/2012/08/leica-m9-firmware-v-1-196/
-- Informes de autonomía de la comunidad (250–450 fotos, envejecimiento):
-  https://www.adorama.com/used-leica-rechargeable-battery-m8-14464-bp-scl1-for-digital-m-series-rangefinder-cameras/p/us1613467
+- Pruebas de autonomía de la comunidad (baterías nuevas, unas 400+
+  fotos, más usando poco la pantalla): reseña de la M9 de Ken Rockwell
+  https://KENROCKWELL.COM/leica/m9.htm ; reseña de Amateur
+  Photographer (unas 400–500 fotos tras unos ciclos)
+  https://other.kelsey.host/amateurphotographer/review/leica-m9/9/
+- Batería original actual marcada 1860 mAh: página BP-SCL1 de Leica y B&H
+  https://www.bhphotovideo.com/c/product/1864127-REG/leica_420_220_020_000_bp_scl1_lithium_ion_battery_pack.html

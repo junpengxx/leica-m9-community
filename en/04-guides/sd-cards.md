@@ -5,7 +5,7 @@
 [Back to home](../README.md) | Keywords: SD card, SDHC, SDXC, 32GB, SanDisk, photos won't save
 
 **In short: buy only SD or SDHC, 32 GB maximum; do not buy SDXC
-(64 GB and up) — the camera won't recognise it. 8–16 GB is the most
+(64 GB and up) — unsupported, and usually not recognised. 8–16 GB is the most
 practical size; carry several cards.**
 
 ## Background
@@ -13,7 +13,9 @@ practical size; carry several cards.**
 The M9 has a single card slot and no in-camera backup, so both the
 card you choose and your habits matter. It is a 2009 camera and its
 slot stops at SDHC: SD up to 2 GB, SDHC up to 32 GB. SDXC (64 GB and
-up) is not supported; the camera will not recognise it or will error.
+up) is not officially supported; the camera usually will not recognise
+it or will error (isolated forum reports of FAT32-reformatted SDXC
+working are unverified, to be checked).
 
 ## Capacity: how many photos per card
 
@@ -37,7 +39,8 @@ a dedicated firmware-update card.
 ## Speed: a fast card does not help much
 
 The bottleneck is the camera itself: processing one DNG takes a few
-seconds, the buffer holds at most 8 frames, and the red write light
+seconds, the official specification is about 2 frames/s for at least
+8 frames in sequence (actual count varies with format), and the red write light
 staying on for a few seconds is normal. Tests back in 2009 already
 found that a faster card barely changes in-camera write times — a fast
 card mainly speeds up copying to the computer. So:
@@ -126,12 +129,15 @@ important again.
 
 ## Sources
 
-- M9 official technical data (slot limits, file sizes), via Leica Wiki:
+- M9 official technical data (slot limits, file sizes, continuous
+  shooting): Leica PDF
+  https://leica-camera.com/sites/default/files/pm-29341-Leica-M-9--M-9-P_Technical-Data_en.pdf
+  and via Leica Wiki:
   https://wiki.l-camera-forum.com/leica-wiki.en/index.php?title=M9&diff=cur&oldid=6992
 - 1.174 / 1.176 / 1.196 firmware notes (SD compatibility, SanDisk
   note): same Leica Wiki M9 entry; 1.196 also at
   https://blog.bergencountycamera.com/2012/08/leica-m9-firmware-v-1-196/
 - 2009 SD card speed test (M9 write bottleneck is camera processing):
   https://www.kenrockwell.com/tech/sd-speed-test-2009-10.htm
-- M9 specification summary (8-frame buffer, file sizes, slot limits):
+- M9 specification summary (file sizes, slot limits):
   https://www.capstan.at/Photography/R_Leicam9.html

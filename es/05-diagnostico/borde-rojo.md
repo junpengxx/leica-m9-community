@@ -8,7 +8,7 @@
 
 ## El síntoma
 
-En cielos o paredes blancas, un borde se va a rojo/magenta y el otro a cian,
+En cielos o paredes blancas, un borde se va a rojo/magenta y el otro a cian/verde (las fuentes no coinciden en qué lado va el rojo; puede invertirse según objetivo y corrección interna),
 como la bandera italiana: de ahí «red edge» / «Italian flag». Distínguelo
 del viñeteado ordinario: el viñeteado oscurece todos los lados
 simétricamente, mientras que el borde rojo es una **dominante asimétrica
@@ -21,7 +21,7 @@ Cuándo aparece (experiencia de la comunidad):
 - Angulares antiguos compactos y diseños simétricos cuyo elemento trasero
   queda cerca del sensor (ultraangulares tempranos, por ejemplo): incidencia
   más inclinada, peor dominante.
-- Apenas visible desde 35mm. Si un 35/50mm también muestra una dominante
+- Apenas visible desde 35mm, aunque hay registros de bordes magenta leves a 35mm. Si un 35/50mm muestra una dominante
   izquierda–derecha clara, sospecha primero detección errónea o un filtro,
   no el borde rojo en sí.
 - Más visible sobre fondos claros y uniformes (cielo, paredes blancas,
@@ -30,11 +30,13 @@ Cuándo aparece (experiencia de la comunidad):
 ## Por qué (en simple)
 
 Los rayos del borde de un gran angular llegan muy inclinados al sensor y
-recorren más cristal de cubierta y microlentes, cambiando el color. El
-cuerpo corrige ese sombreado de color según el modelo de objetivo; modelo
-equivocado, corrección equivocada. El mecanismo exacto de la asimetría
-izquierda–derecha se debate en la comunidad desde hace años sin acuerdo
-completo (por verificar), pero el diagnóstico no depende de él: las
+recorren más cristal de cubierta, produciendo un sombreado cian. El cuerpo
+corrige ese sombreado según el modelo de objetivo; modelo equivocado,
+corrección equivocada. El mecanismo exacto de la asimetría
+izquierda–derecha no está cerrado: la teoría principal de la comunidad es
+la asimetría inherente de la matriz Bayer con fuga de luz inclinada entre
+píxeles vecinos, pero Leica no ha publicado explicación ni hay consenso
+(por verificar), pero el diagnóstico no depende de él: las
 variables que importan son **focal, diseño del objetivo y ajuste de
 detección de objetivo**.
 

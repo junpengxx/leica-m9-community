@@ -23,7 +23,7 @@ autor.
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
 | <a id="offline-m9"></a>[OffLineM9](anycam-offlinem9.md) | @benbaobaoshigemi | Réplica de revelado RAW | Recreación de revelado RAW sin conexión mediante ingeniería inversa del «Leica Moment · M9» del Xiaomi 17 Ultra, con análisis del estilo M9 y listas de comprobación de nodos |
-| <a id="anycam"></a>[AnyCam](anycam-offlinem9.md) | @benbaobaoshigemi | Traslado de color | Traslado de color con sensor virtual: trasplanta el color CCD y el B/N de la M9, las simulaciones de película de Fujifilm y otros procesos a cualquier archivo RAW (GPL-3.0) |
+| <a id="anycam"></a>[AnyCam](anycam-offlinem9.md) | @benbaobaoshigemi | Traslado de color | Traslado de color con sensor virtual: trasplanta el color CCD y el B/N de la M9, las simulaciones de película de Fujifilm y otros procesos a cualquier archivo RAW (GPL-3.0-or-later) |
 | <a id="leica-m9-style-lut"></a>[leica-m9-style-lut](leica-m9-style-lut.md) | @LaowuENT | LUT de color | LUT de estilo extraídos del firmware de la M9 (1.210/1.216): ICC de Capture One, .cube genéricos, XMP de Lightroom; B/N / vintage / color |
 | <a id="leica-m-darkroom"></a>[leica-m-darkroom](leica-m-darkroom.md) | @marvinsir | App de cuarto oscuro | App de cuarto oscuro sin conexión para Android: modelo de color CCD de la M9 que revela RAW localmente en el móvil, con revelado de negativos de película y LUT |
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | LUT de simulación de color | Simulación de la ciencia del color de la M9: LUT .cube STD de 33 puntos (Rec.709) y una demo web |
@@ -33,7 +33,7 @@ autor.
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
 | <a id="leicam8-mod"></a>[LeicaM8-mod](leicam8-mod.md) | @lukebaze | Firmware película M8 | Aspectos de película Kodachrome 64 / Portra 160 para el proceso JPG de la M8 (modelados desde hojas de datos de Kodak), combinables con el parche DNG de 14 bits al flashear |
-| <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | Parche de firmware M8 | Parches comunitarios de firmware para la M8: DNG de 14 bits, perfiles de usuario, EV/ISO con el dial, etc.; su modelo de no incluir el firmware de Leica y hacer que los usuarios parcheen su propio archivo de fábrica vale la pena tomarlo prestado para la M9 |
+| <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | Parche de firmware M8 | Parches comunitarios de firmware para la M8: DNG de 14 bits, estadísticas INFO, EV/ISO con el dial, etc.; su modelo de no incluir el firmware de Leica y hacer que los usuarios parcheen su propio archivo de fábrica vale la pena tomarlo prestado para la M9 |
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](m8-firmware-refresh.md) | @WarsawYing | Parche combinado M8 | Parches integrados para M8 2.014: ISO con flechas / desplazamiento de balance de blancos, cambio de looks JPG A/B, DNG de 14 bits, combinando el trabajo de gasdevmco y lukebaze (docs bilingües) |
 | <a id="m8raw2dng2"></a>[m8raw2dng2](m8raw2dng2.md) | @botrx555 | Conversor RAW a DNG | Conversor Python clean-room de volcados RAW del modo diagnóstico de la M8 a DNG |
 | <a id="m8raw2dng"></a>[m8raw2dng](m8raw2dng.md) | @BlackCursive | Conversor RAW a DNG | Conversor RAW a DNG para Leica M8 (implementación anterior) |
@@ -41,8 +41,8 @@ autor.
 ## Relacionado pero no es M9 (evitando confusiones)
 
 - <a id="open-camera-firmware"></a>[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)
-  (@iampaulc): su soporte de Leica es para cámaras de clase D-Lux / V-Lux
-  con motor Venus y no tiene nada que ver con la M9.
+  (@iampaulc): su soporte de Leica es para cámaras de clase D-Lux / V-Lux / C-Lux
+  con motor Venus y la Q (.quf), y no tiene nada que ver con la M9.
 - libgphoto2: la M9 está en su lista de soporte de control USB/PTP
   (transferencia de archivos / control remoto, no flasheo).
 

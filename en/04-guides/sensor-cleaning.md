@@ -107,8 +107,10 @@ risk.
   streaks.
 - Sensor loupe: optional, helps locate dust; sky shots work too.
 
-Never use: cotton buds, lens cloths, tissues, clothing, compressed-air
-cans.
+Never use: cotton buds, lens cloths, tissues, clothing, high-pressure
+compressed-air cans (the manual bans high-pressure air; special
+low-pressure cleaning sprays such as Tetenal Antidust may be used per
+their instructions, but if a blower suffices there is no need to risk it).
 
 ## Corroded sensors: don'ts
 
