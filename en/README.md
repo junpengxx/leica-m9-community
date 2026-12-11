@@ -48,24 +48,22 @@ guides, and troubleshooting checks.
 ## Guides & Checks
 
 <table>
-<thead><tr><th>Name</th><th>Category</th><th>Type</th></tr></thead>
-<tbody>
-<tr><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td rowspan="3" valign="middle">Buying &amp; Checking</td><td>[M9 guide]</td></tr>
+<tr><th>Category</th><th>Name</th><th>Type</th></tr>
+<tr><td rowspan="3" valign="middle">Buying &amp; Checking</td><td><a href="04-guides/used-buying-checklist.md">Used-buying checklist</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/m9-m9p-me.md">M9 vs M9-P vs M-E</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/serial-number-lookup.md">Body and lens serial number lookup</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td rowspan="5" valign="middle">Using Your M9</td><td>[M9 guide]</td></tr>
+<tr><td rowspan="5" valign="middle">Using Your M9</td><td><a href="04-guides/firmware-update.md">Firmware update steps</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/sd-cards.md">Choosing an SD card</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/battery-charger.md">Battery and charger</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/lens-detection-6bit.md">Lens detection and 6-bit coding</a></td><td>[M9 guide]</td></tr>
 <tr><td><a href="04-guides/sensor-cleaning.md">Sensor cleaning</a></td><td>[M9 guide]</td></tr>
-<tr><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td rowspan="5" valign="middle">Troubleshooting</td><td>[M9 check]</td></tr>
+<tr><td rowspan="5" valign="middle">Troubleshooting</td><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>[M9 check]</td></tr>
 <tr><td><a href="05-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>[M9 check]</td></tr>
 <tr><td><a href="05-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>[M9 check]</td></tr>
 <tr><td><a href="05-troubleshooting/red-edge.md">Red edge and wide-angle colour shift</a></td><td>[M9 check]</td></tr>
 <tr><td><a href="05-troubleshooting/common-errors.md">Common errors: first checks</a></td><td>[M9 check]</td></tr>
-<tr><td><a href="07-links/README.md">Links (manuals / forums / repairs)</a></td><td rowspan="2" valign="middle">Links &amp; FAQ</td><td>[Links]</td></tr>
+<tr><td rowspan="2" valign="middle">Links &amp; FAQ</td><td><a href="07-links/README.md">Links (manuals / forums / repairs)</a></td><td>[Links]</td></tr>
 <tr><td><a href="08-faq.md">FAQ</a></td><td>[FAQ]</td></tr>
-</tbody>
 </table>
 
 ## Firmware

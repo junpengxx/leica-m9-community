@@ -47,24 +47,22 @@
 ## 指南与自查
 
 <table>
-<thead><tr><th>名称</th><th>分类</th><th>类型</th></tr></thead>
-<tbody>
-<tr><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td rowspan="3" valign="middle">选购与验机</td><td>[M9 指南]</td></tr>
+<tr><th>分类</th><th>名称</th><th>类型</th></tr>
+<tr><td rowspan="3" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/编号查询.md">机身与镜头编号查询</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td rowspan="5" valign="middle">使用指南</td><td>[M9 指南]</td></tr>
+<tr><td rowspan="5" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/SD卡怎么选.md">SD 卡怎么选</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/电池与充电器.md">电池与充电器</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>[M9 指南]</td></tr>
 <tr><td><a href="04-新手指南/传感器清洁.md">传感器清洁</a></td><td>[M9 指南]</td></tr>
-<tr><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td rowspan="5" valign="middle">故障自查</td><td>[M9 自查]</td></tr>
+<tr><td rowspan="5" valign="middle">故障自查</td><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>[M9 自查]</td></tr>
 <tr><td><a href="05-故障自查/快门数怎么看.md">快门数怎么看</a></td><td>[M9 自查]</td></tr>
 <tr><td><a href="05-故障自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>[M9 自查]</td></tr>
 <tr><td><a href="05-故障自查/红移与广角偏色.md">红移与广角偏色</a></td><td>[M9 自查]</td></tr>
 <tr><td><a href="05-故障自查/常见报错自查.md">常见报错自查</a></td><td>[M9 自查]</td></tr>
-<tr><td><a href="07-资料链接/README.md">资料链接（说明书/论坛/维修）</a></td><td rowspan="2" valign="middle">资料与问答</td><td>[资料]</td></tr>
+<tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="07-资料链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>[资料]</td></tr>
 <tr><td><a href="08-常见问题.md">常见问题</a></td><td>[FAQ]</td></tr>
-</tbody>
 </table>
 
 ## 固件

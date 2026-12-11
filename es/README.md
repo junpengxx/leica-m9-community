@@ -49,24 +49,22 @@ uso y comprobaciones de diagnóstico.
 ## Guías y comprobaciones
 
 <table>
-<thead><tr><th>Nombre</th><th>Categoría</th><th>Tipo</th></tr></thead>
-<tbody>
-<tr><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td rowspan="3" valign="middle">Compra y revisión</td><td>[guía M9]</td></tr>
+<tr><th>Categoría</th><th>Nombre</th><th>Tipo</th></tr>
+<tr><td rowspan="3" valign="middle">Compra y revisión</td><td><a href="04-guias/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/m9-m9p-me.md">M9 / M9-P / M-E: cuál elegir</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/numero-de-serie.md">Consulta de número de serie (cuerpo y objetivo)</a></td><td>[guía M9]</td></tr>
-<tr><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td rowspan="5" valign="middle">Uso</td><td>[guía M9]</td></tr>
+<tr><td rowspan="5" valign="middle">Uso</td><td><a href="04-guias/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/tarjetas-sd.md">Elegir tarjeta SD</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/bateria-cargador.md">Batería y cargador</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/deteccion-objetivo-6bit.md">Detección de objetivo y codificación 6-bit</a></td><td>[guía M9]</td></tr>
 <tr><td><a href="04-guias/limpieza-sensor.md">Limpieza del sensor</a></td><td>[guía M9]</td></tr>
-<tr><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td rowspan="5" valign="middle">Diagnóstico</td><td>[comprobación M9]</td></tr>
+<tr><td rowspan="5" valign="middle">Diagnóstico</td><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>[comprobación M9]</td></tr>
 <tr><td><a href="05-diagnostico/contador-disparos.md">Consultar el contador de disparos</a></td><td>[comprobación M9]</td></tr>
 <tr><td><a href="05-diagnostico/comprobar-telemetro.md">Comprobación del parche telemétrico</a></td><td>[comprobación M9]</td></tr>
 <tr><td><a href="05-diagnostico/borde-rojo.md">Borde rojo y dominante en gran angular</a></td><td>[comprobación M9]</td></tr>
 <tr><td><a href="05-diagnostico/errores-comunes.md">Errores comunes: primeras comprobaciones</a></td><td>[comprobación M9]</td></tr>
-<tr><td><a href="07-enlaces/README.md">Enlaces (manuales / foros / reparaciones)</a></td><td rowspan="2" valign="middle">Enlaces y preguntas</td><td>[Enlaces]</td></tr>
+<tr><td rowspan="2" valign="middle">Enlaces y preguntas</td><td><a href="07-enlaces/README.md">Enlaces (manuales / foros / reparaciones)</a></td><td>[Enlaces]</td></tr>
 <tr><td><a href="08-preguntas-frecuentes.md">Preguntas frecuentes</a></td><td>[FAQ]</td></tr>
-</tbody>
 </table>
 
 ## Firmware
