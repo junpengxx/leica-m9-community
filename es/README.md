@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Leica M9 / M9-P / M-E / M Monochrom — todo en un solo sitio</strong><br>
-  Firmware oficial · firmware de película comunitario · reparación de píxeles calientes · corrosión CCD · contador de disparos · guías
+  Firmware oficial · firmware de película comunitario · reparación de píxeles calientes · corrosión CCD · contador de disparos · guías · captura conectada · investigación de color · recursos de reparación
 </p>
 
 <p align="center">
@@ -28,10 +28,7 @@
   <a href="08-preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
 </p>
 
-Biblioteca de recursos para usuarios de la M9 / M9-P / M-E: firmware
-oficial, firmware comunitario con aspecto de película, herramientas de
-reparación de píxeles calientes / muertos / líneas defectuosas, guías de
-uso y comprobaciones de diagnóstico.
+Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8: firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Aportaciones y correcciones bienvenidas.
 
 > [!IMPORTANT]
 > Archivo comunitario no oficial, no es la web de Leica. Firmware oficial más reciente: **1.216**.

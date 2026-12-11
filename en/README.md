@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Leica M9 / M9-P / M-E / M Monochrom — everything in one place</strong><br>
-  Official firmware · community film firmware · hot pixel repair · CCD corrosion check · shutter count · user guides
+  Official firmware · community film firmware · hot pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources
 </p>
 
 <p align="center">
@@ -28,9 +28,7 @@
   <a href="08-faq.md"><strong>FAQ</strong></a>
 </p>
 
-A resource library for M9 / M9-P / M-E users: official firmware, community
-film-look firmware, hot-pixel / dead-pixel / bad-line repair tools, user
-guides, and troubleshooting checks.
+A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Contributions and corrections welcome.
 
 > [!IMPORTANT]
 > Unofficial community archive, not a Leica website. Latest official firmware: **1.216**.
