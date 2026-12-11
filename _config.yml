@@ -1,0 +1,11 @@
+title: Leica M9 Community Archive 徕卡 M9 社区资料库
+description: Leica M9 / M9-P / M-E / M8 community archive — firmware, repair tools, guides, troubleshooting and research. 中文 / English / Español.
+theme: jekyll-theme-cayman
+lang: zh-CN
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
