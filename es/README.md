@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="../assets/banner.svg" alt="Archivo comunitario Leica M9 — Leica M9 firmware download, actualizar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos" width="100%">
+  <img src="../assets/banner-v4.png" alt="Archivo comunitario Leica M9 — Leica M9 firmware download, actualizar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos" width="100%">
 </p>
 
 <p align="center">

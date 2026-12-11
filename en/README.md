@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="../assets/banner.svg" alt="Leica M9 Community Archive — Leica M9 firmware download, film firmware, hot pixel repair, CCD corrosion, shutter count" width="100%">
+  <img src="../assets/banner-v4.png" alt="Leica M9 Community Archive — Leica M9 firmware download, film firmware, hot pixel repair, CCD corrosion, shutter count" width="100%">
 </p>
 
 <p align="center">
