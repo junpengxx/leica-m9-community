@@ -37,32 +37,58 @@
 ## 目录
 
 - [我想……（点这里）](#我想点这里)
+  - [固件 Firmware](#固件-firmware)
+  - [工具 Tools](#工具-tools)
+  - [色彩与研究 Colour & Research](#色彩与研究-colour--research)
+  - [指南与自查 Guides & Checks](#指南与自查-guides--checks)
 - [全部目录](#全部目录)
 - [作者与参与](#作者与参与)
 - [关键词](#关键词)
 
 ## 我想……（点这里）
 
-不用翻目录：找到你想做的事，点「去哪一页」直达；作者和原网页都在同一行。
+不用翻目录：按分类找到你想做的事，点「去哪一页」直达；作者和原网页都在同一行。
+
+### 固件 Firmware
 
 | 我想做什么 | 去哪一页 | 作者 | 原网页 |
 |---|---|---|---|
-| 下载官方最新固件、看每个版本改了什么 | [01-固件下载](01-固件下载/README.md) | Leica 官方 | [徕卡官网下载区](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| 下载官方固件 1.216 / 1.210 / 1.202、看每个版本改了什么 | [01-固件下载](01-固件下载/README.md) | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) / [徕卡官网下载区](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | 直出胶片色彩（黑白/彩色各 4 款胶片固件） | [02-社区固件/Leica-M-FilmLab](02-社区固件/Leica-M-FilmLab-胶片固件.md) | @shanleiguang | [Leica-M-FilmLab](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| 照片有亮点、红点、竖线，想机内清除 | [03-修复工具/M9亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | 达不溜先森（小红书） | [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| 给 M8 打社区固件补丁（14-bit DNG、拨轮 EV/ISO，姊妹机型） | [06-研究工具](06-研究工具/README.md) | @gasdevmco | [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) |
+| 看 M8 的胶片外观固件（Kodachrome 64 / Portra 160，姊妹机型） | [06-研究工具](06-研究工具/README.md) | @lukebaze | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) |
+| 用 M8 整合补丁（方向键 ISO/白平衡偏移、A/B 双外观、14-bit DNG，姊妹机型） | [06-研究工具](06-研究工具/README.md) | @WarsawYing | [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) |
+
+### 工具 Tools
+
+| 我想做什么 | 去哪一页 | 作者 | 原网页 |
+|---|---|---|---|
+| 照片有亮点、红点、竖线，想机内清除 | [03-修复工具/M9亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) / [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| 在手机上用 M9 色彩显影 RAW（Android 暗房 App） | [06-研究工具](06-研究工具/README.md) | @marvinsir | [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) |
+| 把 M8 诊断模式 RAW 转储转成 DNG（净室重写版） | [06-研究工具](06-研究工具/README.md) | @botrx555 | [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) |
+| 把 M8 RAW 转成 DNG（早期实现） | [06-研究工具](06-研究工具/README.md) | @BlackCursive | [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) |
+| 解包 M8/M9 固件、处理 XOR 加密 | [06-研究工具](06-研究工具/README.md) | @alexhude | [LeicaHacks](https://github.com/alexhude/LeicaHacks) |
+
+### 色彩与研究 Colour & Research
+
+| 我想做什么 | 去哪一页 | 作者 | 原网页 |
+|---|---|---|---|
+| 研究 M9 固件结构（容器/色彩/镜头表/维修控制台） | [06-研究工具](06-研究工具/README.md) | @jacobjuul | [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) |
+| 了解 M9 机身内部（USB/PTP、维修接口） | [06-研究工具](06-研究工具/README.md) | @saramhs5-art | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) |
+| 把 M9 色彩移植到其他相机 RAW | [06-研究工具](06-研究工具/README.md) | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) / [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| 用 M9 固件提取的 LUT 后期调色 | [06-研究工具](06-研究工具/README.md) | @LaowuENT | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) |
+| 用 M9 色彩模拟 LUT 调色（.cube） | [06-研究工具](06-研究工具/README.md) | @Starship111-dyx | [m9-simulation](https://github.com/Starship111-dyx/m9-simulation) |
+
+### 指南与自查 Guides & Checks
+
+| 我想做什么 | 去哪一页 | 作者 | 原网页 |
+|---|---|---|---|
 | 一步步升级固件 | [04-新手指南/固件升级步骤](04-新手指南/固件升级步骤.md) | 本仓维护者 | — |
 | 知道该买什么 SD 卡 | [04-新手指南/SD卡怎么选](04-新手指南/SD卡怎么选.md) | 本仓维护者 | — |
 | 知道电池、充电器型号 | [04-新手指南/电池与充电器](04-新手指南/电池与充电器.md) | 本仓维护者 | — |
 | 检查 CCD 有没有脱膜（腐蚀） | [05-故障自查/CCD脱膜自查](05-故障自查/CCD脱膜自查.md) | 本仓维护者 | — |
 | 查看快门数 | [05-故障自查/快门数怎么看](05-故障自查/快门数怎么看.md) | 本仓维护者 | — |
 | 黄斑对不准、跑焦，先自查 | [05-故障自查/黄斑对焦自查](05-故障自查/黄斑对焦自查.md) | 本仓维护者 | — |
-| 研究 M9 固件结构（容器/色彩/镜头表/维修控制台） | [06-研究工具](06-研究工具/README.md) | @jacobjuul | [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) |
-| 解包 M8/M9 固件、处理 XOR 加密 | [06-研究工具](06-研究工具/README.md) | @alexhude | [LeicaHacks](https://github.com/alexhude/LeicaHacks) |
-| 了解 M9 机身内部（USB/PTP、维修接口） | [06-研究工具](06-研究工具/README.md) | @saramhs5-art | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) |
-| 把 M9 色彩移植到其他相机 RAW | [06-研究工具](06-研究工具/README.md) | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) / [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| 用 M9 固件提取的 LUT 后期调色 | [06-研究工具](06-研究工具/README.md) | @LaowuENT | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) |
-| 在手机上用 M9 色彩显影 RAW | [06-研究工具](06-研究工具/README.md) | @marvinsir | [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) |
-| 看 M8 的胶片外观固件（姊妹机型） | [06-研究工具](06-研究工具/README.md) | @lukebaze | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) |
 | 找说明书、论坛、维修渠道 | [07-资料链接](07-资料链接/README.md) | 本仓维护者 | — |
 | 快速查一个问题 | [08-常见问题](08-常见问题.md) | 本仓维护者 | — |
 
