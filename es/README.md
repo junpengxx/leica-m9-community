@@ -38,62 +38,56 @@ uso y comprobaciones de diagnóstico.
 
 ## Contenido
 
-- [Quiero... (empieza aquí)](#quiero-empieza-aquí)
-  - [Firmware](#firmware)
-  - [Herramientas](#herramientas)
-  - [Color e investigación](#color-e-investigación)
-  - [Guías y comprobaciones](#guías-y-comprobaciones)
+- [Firmware](#firmware)
+- [Herramientas](#herramientas)
+- [Color e investigación](#color-e-investigación)
+- [Guías y comprobaciones](#guías-y-comprobaciones)
 - [Directorio completo](#directorio-completo)
 - [Autores y participación](#autores-y-participación)
 - [Palabras clave](#palabras-clave)
 
-## Quiero... (empieza aquí)
+## Firmware
 
-Sin rebuscar en carpetas: encuentra tu categoría y entra directo;
-el autor y el enlace original están en la misma fila.
-
-### Firmware
-
-| Quiero... | Página | Autor | Original |
+| Nombre | Tipo | Autor | Original / Descarga |
 |---|---|---|---|
-| Descargar el firmware oficial 1.216 / 1.210 / 1.202 y ver qué cambió cada versión | [01-firmware](01-firmware/README.md) | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) / [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| Fotografiar con colores de película directos de cámara (firmware con 4 películas B/N + 4 en color) | [02-firmware-comunitario/Leica-M-FilmLab](02-firmware-comunitario/Leica-M-FilmLab.md) | @shanleiguang | [Leica-M-FilmLab](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| Parchear una M8 con firmware comunitario (DNG de 14 bits, EV/ISO con el dial; modelo hermano) | [06-investigacion](06-investigacion/README.md) | @gasdevmco | [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) |
-| Ver firmware con aspecto de película para la M8 (Kodachrome 64 / Portra 160; modelo hermano) | [06-investigacion](06-investigacion/README.md) | @lukebaze | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) |
-| Usar el parche integrado de la M8 (ISO con flechas / desplazamiento de balance de blancos, looks A/B, DNG de 14 bits; modelo hermano) | [06-investigacion](06-investigacion/README.md) | @WarsawYing | [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) |
+| [Firmware oficial 1.216 / 1.210 / 1.202](01-firmware/README.md) | [firmware M9] | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Leica-M-FilmLab, firmware con aspecto de película](02-firmware-comunitario/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [LeicaM8-mod, aspectos de película](06-investigacion/README.md) | [firmware M8] | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware, parches DNG de 14 bits](06-investigacion/README.md) | [firmware M8] | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh, parches integrados](06-investigacion/README.md) | [firmware M8] | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
 
-### Herramientas
+## Herramientas
 
-| Quiero... | Página | Autor | Original |
+| Nombre | Tipo | Autor | Original / Descarga |
 |---|---|---|---|
-| Eliminar píxeles calientes, puntos rojos o líneas verticales desde la cámara | [03-herramientas-reparacion/M9-reparacion-pixeles](03-herramientas-reparacion/M9-reparacion-pixeles.md) | Dabuliuxiansen (Xiaohongshu) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) / [Publicación original en Xiaohongshu](https://xhslink.com/o/JjZ9Ot4ayn) |
-| Revelar RAW con el color de la M9 en el móvil (app de cuarto oscuro Android) | [06-investigacion](06-investigacion/README.md) | @marvinsir | [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) |
-| Convertir volcados RAW del modo diagnóstico de la M8 a DNG (reescritura clean-room) | [06-investigacion](06-investigacion/README.md) | @botrx555 | [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) |
-| Convertir RAW de la M8 a DNG (implementación anterior) | [06-investigacion](06-investigacion/README.md) | @BlackCursive | [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) |
-| Desempaquetar firmware de M8/M9 y tratar el cifrado XOR | [06-investigacion](06-investigacion/README.md) | @alexhude | [LeicaHacks](https://github.com/alexhude/LeicaHacks) |
+| [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Dabuliuxiansen (Xiaohongshu) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Publicación original en Xiaohongshu](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [Leica M Darkroom, app de cuarto oscuro](06-investigacion/README.md) | [herramienta de color M9] | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-investigacion/README.md) | [herramienta M8] | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-investigacion/README.md) | [herramienta M8] | @BlackCursive | [Repositorio en GitHub](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks, desempaquetado de firmware](06-investigacion/README.md) | [herramienta M8/M9] | @alexhude | [Repositorio en GitHub](https://github.com/alexhude/LeicaHacks) |
 
-### Color e investigación
+## Color e investigación
 
-| Quiero... | Página | Autor | Original |
+| Nombre | Tipo | Autor | Original |
 |---|---|---|---|
-| Estudiar la estructura del firmware de la M9 (contenedor / color / tabla de objetivos / consola de servicio) | [06-investigacion](06-investigacion/README.md) | @jacobjuul | [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) |
-| Entender el interior de la M9 (USB/PTP, interfaces de servicio) | [06-investigacion](06-investigacion/README.md) | @saramhs5-art | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) |
-| Trasladar el color de la M9 a archivos RAW de otras cámaras | [06-investigacion](06-investigacion/README.md) | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) / [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| Etalonar con LUT extraídos del firmware de la M9 | [06-investigacion](06-investigacion/README.md) | @LaowuENT | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) |
-| Etalonar con un LUT de simulación del color de la M9 (.cube) | [06-investigacion](06-investigacion/README.md) | @Starship111-dyx | [m9-simulation](https://github.com/Starship111-dyx/m9-simulation) |
+| [leica-m9-firmware, ingeniería inversa completa](06-investigacion/README.md) | [investigación M9] | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-m9-research-public, interior de la cámara](06-investigacion/README.md) | [investigación M9] | @saramhs5-art | [Repositorio en GitHub](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9, traslado del color](06-investigacion/README.md) | [color M9] | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-investigacion/README.md) | [color M9] | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation, LUT de simulación del color](06-investigacion/README.md) | [color M9] | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
 
-### Guías y comprobaciones
+## Guías y comprobaciones
 
-| Quiero... | Página | Autor | Original |
-|---|---|---|---|
-| Actualizar el firmware paso a paso | [04-guias/actualizar-firmware](04-guias/actualizar-firmware.md) | Mantenedores del archivo | — |
-| Saber qué tarjeta SD comprar | [04-guias/tarjetas-sd](04-guias/tarjetas-sd.md) | Mantenedores del archivo | — |
-| Saber los modelos de batería y cargador | [04-guias/bateria-cargador](04-guias/bateria-cargador.md) | Mantenedores del archivo | — |
-| Comprobar si el CCD tiene corrosión del cristal protector (deslaminación) | [05-diagnostico/corrosion-ccd](05-diagnostico/corrosion-ccd.md) | Mantenedores del archivo | — |
-| Consultar el contador de disparos | [05-diagnostico/contador-disparos](05-diagnostico/contador-disparos.md) | Mantenedores del archivo | — |
-| Autocomprobar un parche telemétrico desalineado / error de enfoque | [05-diagnostico/comprobar-telemetro](05-diagnostico/comprobar-telemetro.md) | Mantenedores del archivo | — |
-| Encontrar manuales, foros y canales de reparación | [07-enlaces](07-enlaces/README.md) | Mantenedores del archivo | — |
-| Consultar una duda rápida | [08-preguntas-frecuentes](08-preguntas-frecuentes.md) | Mantenedores del archivo | — |
+| Nombre | Tipo | Autor |
+|---|---|---|
+| [Pasos para actualizar el firmware](04-guias/actualizar-firmware.md) | [guía M9] | Mantenedores del archivo |
+| [Elegir tarjeta SD](04-guias/tarjetas-sd.md) | [guía M9] | Mantenedores del archivo |
+| [Batería y cargador](04-guias/bateria-cargador.md) | [guía M9] | Mantenedores del archivo |
+| [Comprobación de corrosión del CCD](05-diagnostico/corrosion-ccd.md) | [comprobación M9] | Mantenedores del archivo |
+| [Consultar el contador de disparos](05-diagnostico/contador-disparos.md) | [comprobación M9] | Mantenedores del archivo |
+| [Comprobación del parche telemétrico](05-diagnostico/comprobar-telemetro.md) | [comprobación M9] | Mantenedores del archivo |
+| [Enlaces (manuales / foros / reparaciones)](07-enlaces/README.md) | [Enlaces] | Mantenedores del archivo |
+| [Preguntas frecuentes](08-preguntas-frecuentes.md) | [FAQ] | Mantenedores del archivo |
 
 ## Directorio completo
 

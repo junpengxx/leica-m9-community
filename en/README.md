@@ -37,62 +37,56 @@ guides, and troubleshooting checks.
 
 ## Contents
 
-- [I want to... (start here)](#i-want-to-start-here)
-  - [Firmware](#firmware)
-  - [Tools](#tools)
-  - [Colour & Research](#colour--research)
-  - [Guides & Checks](#guides--checks)
+- [Firmware](#firmware)
+- [Tools](#tools)
+- [Colour & Research](#colour--research)
+- [Guides & Checks](#guides--checks)
 - [Full directory](#full-directory)
 - [Authors and participation](#authors-and-participation)
 - [Keywords](#keywords)
 
-## I want to... (start here)
+## Firmware
 
-No need to dig through folders: find your category and click straight
-to the page — author and original link are on the same row.
-
-### Firmware
-
-| I want to... | Page | Author | Original |
+| Name | Type | Author | Original / Download |
 |---|---|---|---|
-| Download official firmware 1.216 / 1.210 / 1.202 and see what each version changed | [01-firmware](01-firmware/README.md) | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) / [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| Shoot film colours straight out of camera (4 B&W + 4 colour film firmware) | [02-community-firmware/Leica-M-FilmLab](02-community-firmware/Leica-M-FilmLab.md) | @shanleiguang | [Leica-M-FilmLab](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| Patch an M8 with community firmware (14-bit DNG, dial EV/ISO; sibling model) | [06-research](06-research/README.md) | @gasdevmco | [leica-m8-firmware](https://github.com/gasdevmco/leica-m8-firmware) |
-| See film-look firmware for the M8 (Kodachrome 64 / Portra 160; sibling model) | [06-research](06-research/README.md) | @lukebaze | [LeicaM8-mod](https://github.com/lukebaze/LeicaM8-mod) |
-| Use the integrated M8 patch (arrow-key ISO / white-balance shift, A/B looks, 14-bit DNG; sibling model) | [06-research](06-research/README.md) | @WarsawYing | [m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) |
+| [Official firmware 1.216 / 1.210 / 1.202](01-firmware/README.md) | [M9 firmware] | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [LeicaM8-mod film looks](06-research/README.md) | [M8 firmware] | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware 14-bit DNG patches](06-research/README.md) | [M8 firmware] | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh integrated patches](06-research/README.md) | [M8 firmware] | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
 
-### Tools
+## Tools
 
-| I want to... | Page | Author | Original |
+| Name | Type | Author | Original / Download |
 |---|---|---|---|
-| Clear hot pixels, red dots or vertical lines in-camera | [03-repair-tools/M9-hot-pixel-repair](03-repair-tools/M9-hot-pixel-repair.md) | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) / [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
-| Develop RAW with M9 colour on a phone (Android darkroom app) | [06-research](06-research/README.md) | @marvinsir | [leica-m-darkroom](https://github.com/marvinsir/leica-m-darkroom) |
-| Convert M8 diagnostic-mode RAW dumps to DNG (clean-room rewrite) | [06-research](06-research/README.md) | @botrx555 | [m8raw2dng2](https://github.com/botrx555/m8raw2dng2) |
-| Convert M8 RAW to DNG (earlier implementation) | [06-research](06-research/README.md) | @BlackCursive | [m8raw2dng](https://github.com/BlackCursive/m8raw2dng) |
-| Unpack M8/M9 firmware and handle the XOR encryption | [06-research](06-research/README.md) | @alexhude | [LeicaHacks](https://github.com/alexhude/LeicaHacks) |
+| [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [Leica M Darkroom app](06-research/README.md) | [M9 colour tool] | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](06-research/README.md) | [M8 tool] | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](06-research/README.md) | [M8 tool] | @BlackCursive | [GitHub repository](https://github.com/BlackCursive/m8raw2dng) |
+| [LeicaHacks firmware unpacking](06-research/README.md) | [M8/M9 tool] | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
 
-### Colour & Research
+## Colour & Research
 
-| I want to... | Page | Author | Original |
+| Name | Type | Author | Original |
 |---|---|---|---|
-| Study the M9 firmware structure (container / colour / lens table / service console) | [06-research](06-research/README.md) | @jacobjuul | [leica-m9-firmware](https://github.com/jacobjuul/leica-m9-firmware) |
-| Understand the M9's internals (USB/PTP, service interfaces) | [06-research](06-research/README.md) | @saramhs5-art | [leica-m9-research-public](https://github.com/saramhs5-art/leica-m9-research-public) |
-| Port M9 colour to other cameras' RAW files | [06-research](06-research/README.md) | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) / [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| Grade with LUTs extracted from M9 firmware | [06-research](06-research/README.md) | @LaowuENT | [leica-m9-style-lut](https://github.com/LaowuENT/leica-m9-style-lut) |
-| Grade with an M9 colour-simulation LUT (.cube) | [06-research](06-research/README.md) | @Starship111-dyx | [m9-simulation](https://github.com/Starship111-dyx/m9-simulation) |
+| [leica-m9-firmware full reverse engineering](06-research/README.md) | [M9 research] | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
+| [leica-m9-research-public internals](06-research/README.md) | [M9 research] | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 colour porting](06-research/README.md) | [M9 colour] | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](06-research/README.md) | [M9 colour] | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation colour-simulation LUT](06-research/README.md) | [M9 colour] | @Starship111-dyx | [GitHub repository](https://github.com/Starship111-dyx/m9-simulation) |
 
-### Guides & Checks
+## Guides & Checks
 
-| I want to... | Page | Author | Original |
-|---|---|---|---|
-| Update the firmware step by step | [04-guides/firmware-update](04-guides/firmware-update.md) | Archive maintainers | — |
-| Know which SD card to buy | [04-guides/sd-cards](04-guides/sd-cards.md) | Archive maintainers | — |
-| Know the battery and charger models | [04-guides/battery-charger](04-guides/battery-charger.md) | Archive maintainers | — |
-| Check the CCD for cover-glass corrosion (delamination) | [05-troubleshooting/ccd-corrosion](05-troubleshooting/ccd-corrosion.md) | Archive maintainers | — |
-| Check the shutter count | [05-troubleshooting/shutter-count](05-troubleshooting/shutter-count.md) | Archive maintainers | — |
-| Self-check a misaligned rangefinder patch / focus error | [05-troubleshooting/rangefinder-check](05-troubleshooting/rangefinder-check.md) | Archive maintainers | — |
-| Find manuals, forums and repair channels | [07-links](07-links/README.md) | Archive maintainers | — |
-| Look up a quick question | [08-faq](08-faq.md) | Archive maintainers | — |
+| Name | Type | Author |
+|---|---|---|
+| [Firmware update steps](04-guides/firmware-update.md) | [M9 guide] | Archive maintainers |
+| [Choosing an SD card](04-guides/sd-cards.md) | [M9 guide] | Archive maintainers |
+| [Battery and charger](04-guides/battery-charger.md) | [M9 guide] | Archive maintainers |
+| [CCD cover-glass corrosion check](05-troubleshooting/ccd-corrosion.md) | [M9 check] | Archive maintainers |
+| [Checking the shutter count](05-troubleshooting/shutter-count.md) | [M9 check] | Archive maintainers |
+| [Rangefinder patch check](05-troubleshooting/rangefinder-check.md) | [M9 check] | Archive maintainers |
+| [Links (manuals / forums / repairs)](07-links/README.md) | [Links] | Archive maintainers |
+| [FAQ](08-faq.md) | [FAQ] | Archive maintainers |
 
 ## Full directory
 
