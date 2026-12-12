@@ -38,3 +38,19 @@ body { background:#000; color:#f5f0e6; font-family:"Helvetica Neue",Helvetica,Ar
 .card h3{margin:0 0 .4rem;font-weight:300;letter-spacing:2px}
 .card p{margin:0;color:#8e908f;font-size:.9rem}
 .site-footer{padding:2rem 1.5rem;text-align:center}
+
+/* v3 modern: Inter, glow, glass nav, rounded bento cards */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+body{font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;background:#050505}
+.site-nav{background:rgba(5,5,5,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero{position:relative;padding-top:3.5rem}
+.hero::before{content:"";position:absolute;inset:-40px 0 auto;height:420px;background:radial-gradient(600px 260px at 50% 0,rgba(201,164,92,.22),transparent 70%),radial-gradient(400px 200px at 80% 10%,rgba(226,6,18,.10),transparent 70%);pointer-events:none}
+.hero img{border-radius:20px;border:1px solid #262626;position:relative}
+.hero-line{font-size:1.15rem;color:#b8b2a6}
+.cards{gap:1.1rem}
+.card{border-radius:16px;background:linear-gradient(180deg,#141414,#0d0d0d);transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:#c9a45c}
+.main-content h1{font-size:2.6rem;font-weight:600;letter-spacing:-.02em}
+.main-content h2{font-weight:500}
+.main-content table{border-radius:12px}
+.main-content img{border-radius:12px}
