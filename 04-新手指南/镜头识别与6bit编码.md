@@ -150,6 +150,15 @@ M9 换了更厚的盖板玻璃、内置红外截止更强，官方说法是不�
 | APO-Summicron-M 90 f/2 ASPH | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
 
+| Elmarit-M 28mm f/2.8 IV | 011011 | ⬜⬛⬛⬜⬛⬛ | — |
+| Summicron-M 35mm f/2 IV | 000110 | ⬜⬜⬜⬛⬛⬜ | Zeiss Biogon 35 f/2 ZM |
+| Summarit-M 35mm f/2.5 | 101011 | ⬛⬜⬛⬜⬛⬛ | Voigtländer 35 f/2.5 |
+| Summicron-M 50mm f/2 IV/V | 100001 | ⬛⬜⬜⬜⬜⬛ | Zeiss Planar 50 f/2 ZM |
+| Summilux-M 50mm f/1.4 II | 000101 | ⬜⬜⬜⬛⬜⬛ | — |
+| Summarit-M 50mm f/2.5 | 101100 | ⬛⬜⬛⬛⬜⬜ | Voigtländer 50 f/2.5 |
+| Summilux-M 75mm f/1.4 | 100011 | ⬛⬜⬜⬜⬛⬛ | — |
+| Elmarit-M 90mm f/2.8 | 100110 | ⬛⬜⬜⬛⬛⬜ | — |
+
 借码只影响机身修正与 EXIF，不改变光学；效果实拍白墙验证。完整表可以看这里：[全部镜头 6-bit 编码表](全部镜头6bit编码表.md)
 
 ## 来源
