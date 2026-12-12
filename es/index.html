@@ -147,7 +147,7 @@ nav .links a{margin-left:14px}}
 <footer>Leica M9 Community Archive · Docs CC BY 4.0 · Archivo comunitario, no es el sitio oficial de Leica · Firmware oficial más reciente 1.216</footer>
 <script>
 (function(){var img=document.querySelector('.hero-img');if(!img)return;
-var hero=document.querySelector('.hero');
+var hero=document.querySelector('.hero');var blurMax=window.innerWidth<=640?1.2:2.4;
 img.style.position='fixed';img.style.left='50%';img.style.top='112px';img.style.transform='translateX(-50%)';
 img.style.zIndex='1';img.style.pointerEvents='none';img.style.transition='none';
 hero.style.paddingTop='308px';hero.style.transition='padding-top .6s ease';
@@ -165,11 +165,11 @@ if(p<1)requestAnimationFrame(step);else{if(el!==glow){el.style.webkitMaskImage='
 if(el===glow){el.style.transition='opacity .35s ease';el.style.opacity='0';setTimeout(function(){el.remove()},400);}else if(!document.body.classList.contains('intro-in'))el.style.filter='brightness(1)';}})(performance.now());}
 sweep(glow,0,'brightness(3.2) saturate(1.9)',true);
 sweep(img,120,'brightness(1.05)',false);
-setTimeout(function(){var t0=performance.now();(function step(now){var p=Math.min((now-t0)/2200,1);var e=p*p*(3-2*p);img.style.filter='blur('+(e*2.4)+'px) brightness('+(1-e*0.55)+')';if(p>0.25&&!hero.classList.contains('intro-in')){hero.classList.add('intro-in');document.body.classList.add('intro-in');}if(p<1)requestAnimationFrame(step);})(t0);},2850);
+setTimeout(function(){var t0=performance.now();(function step(now){var p=Math.min((now-t0)/2200,1);var e=p*p*(3-2*p);img.style.filter='blur('+(e*blurMax)+'px) brightness('+(1-e*0.55)+')';if(p>0.25&&!hero.classList.contains('intro-in')){hero.classList.add('intro-in');document.body.classList.add('intro-in');}if(p<1)requestAnimationFrame(step);})(t0);},2850);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
 hero.style.paddingTop=(308-Math.min(y,300)*0.20)+'px';
 if(document.body.classList.contains('intro-in'))
-img.style.filter='blur('+(2.4+p*2.4)+'px) brightness('+(0.45-p*0.10)+')';}
+img.style.filter='blur('+(blurMax+p*blurMax)+'px) brightness('+(0.45-p*0.10)+')';}
 window.addEventListener('scroll',onScroll,{passive:true});})();
 </script>
 </body>
