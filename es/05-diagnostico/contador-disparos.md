@@ -130,3 +130,10 @@ falte el campo no prueba fraude; confirma primero que el archivo es original.
 - Stefan Groenveld, CCD ID y la afirmación de «no se reinicia al cambiar el sensor» (variante Derecha ×1): https://stefangroenveld.com/2026/an-affordable-yet-high-quality-introduction-to-the-leica-m-world/
 - Foro GetDPI, registro comunitario de la conversión hexadecimal del EXIF ImageUniqueID: https://forum.getdpi.com/forum/index.php?threads/frame-count-on-m9.13922/
 - La Vida Leica, secuencia del menú oculto (Derecha ×3) y NumExposures en M9/M Monochrom/M-E: https://lavidaleica.com/content/service-mode-m9mmm-e-cameras
+
+
+## Menú de servicio en detalle
+
+El menú oculto es el menú de servicio para técnicos. Entrada: DELETE, Arriba Arriba Abajo Abajo Abajo Abajo Izquierda Izquierda Izquierda Derecha Derecha Derecha, INFO.
+
+Muestra Body Debug Data (con NumExposures), Hardware IDs (CCD ID, CCD Board ID, Control Brd ID, M16C ID) y calibraciones como Colour Shading y Black Level. Solo leer; no cambiar nada; apagar para salir.

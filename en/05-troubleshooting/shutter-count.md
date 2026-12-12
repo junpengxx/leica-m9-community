@@ -128,3 +128,10 @@ fraud; first confirm the file is original.
 - Stefan Groenveld, CCD ID and the "not reset on sensor replacement" claim (Right ×1 variant): https://stefangroenveld.com/2026/an-affordable-yet-high-quality-introduction-to-the-leica-m-world/
 - GetDPI forum, community record of the EXIF ImageUniqueID hex conversion: https://forum.getdpi.com/forum/index.php?threads/frame-count-on-m9.13922/
 - La Vida Leica, hidden-menu sequence (Right ×3) and NumExposures on M9/M Monochrom/M-E: https://lavidaleica.com/content/service-mode-m9mmm-e-cameras
+
+
+## Service menu in detail
+
+The hidden menu is the service (engineering) menu for technicians. Enter with DELETE, then Up Up Down Down Down Down Left Left Left Right Right Right, then INFO.
+
+It shows Body Debug Data (including NumExposures), Hardware IDs (CCD ID, CCD Board ID, Control Brd ID, M16C ID), and calibration items such as Colour Shading and Black Level. Read only; change nothing; power off to exit.
