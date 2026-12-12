@@ -127,6 +127,31 @@ M9 换了更厚的盖板玻璃、内置红外截止更强，官方说法是不�
 
 多数 M 卡口镜头都能装，但说明书列明例外：Hologon 15mm f/8、带近摄档的 Summicron 50mm f/2、1954–1968 年伸缩式 Elmar 90mm f/4 不能用；伸缩镜头在机身上绝不能缩回（现行 Macro-Elmar-M 90mm f/4 除外），会损坏机身。
 
+
+## 常见镜头 6-bit 编码表
+
+黑=1、白=0，编码区在 12 点位置顺时针读。完整表见 La Vida Leica（来源节）。
+
+| 镜头 | 编码 | 黑白格 | 可借码的副厂镜头 |
+|---|---|---|---|
+| Tri-Elmar-M 16-18-21 f/4 ASPH | 010000 | ⬜⬛⬜⬜⬜⬜ | Voigtländer 15 f/4.5 |
+| Super-Elmar-M 18 f/3.8 ASPH | 110100 | ⬛⬛⬜⬛⬜⬜ | Zeiss Distagon 18 f/4 ZM |
+| Elmarit-M 21 f/2.8 ASPH | 011000 | ⬜⬛⬛⬜⬜⬜ | Voigtländer 21 f/4、Zeiss Biogon 21 f/2.8 ZM |
+| Summilux-M 21 f/1.4 ASPH | 101111 | ⬛⬜⬛⬛⬛⬛ | — |
+| Elmarit-M 24 f/2.8 ASPH | 011001 | ⬜⬛⬛⬜⬜⬛ | Zeiss Biogon 25 f/2.8 ZM |
+| Elmarit-M 28 f/2.8 ASPH | 011100 | ⬜⬛⬛⬛⬜⬜ | Zeiss Biogon 28 f/2.8 ZM |
+| Summicron-M 28 f/2 ASPH | 011010 | ⬜⬛⬛⬜⬛⬜ | Voigtländer 28 f/1.9 / f/3.5 |
+| Summicron-M 35 f/2 ASPH | 011110 | ⬜⬛⬛⬛⬛⬜ | Voigtländer 35 f/1.7 Ultron |
+| Summilux-M 35 f/1.4 ASPH | 011101 | ⬜⬛⬛⬛⬜⬛ | Voigtländer 40 f/1.4 Nokton |
+| Summicron-M 50 f/2 (IV/V) | 100001 | ⬛⬜⬜⬜⬜⬛ | Zeiss Planar 50 f/2 ZM |
+| Summilux-M 50 f/1.4 ASPH | 100000 | ⬛⬜⬜⬜⬜⬜ | Voigtländer 50 f/1.5 Nokton、Zeiss C Sonnar 50 f/1.5 |
+| Noctilux-M 50 f/0.95 ASPH | 110001 | ⬛⬛⬜⬜⬜⬛ | — |
+| APO-Summicron-M 75 f/2 ASPH | 100100 | ⬛⬜⬜⬛⬜⬜ | — |
+| APO-Summicron-M 90 f/2 ASPH | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
+| APO-Telyt-M 135 f/3.4 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
+
+借码只影响机身修正与 EXIF，不改变光学；效果实拍白墙验证。
+
 ## 来源
 
 - M9/M9-P 说明书「镜头识别」一节（Auto/Manual/Off、

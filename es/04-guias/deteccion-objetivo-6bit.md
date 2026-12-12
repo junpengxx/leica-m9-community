@@ -151,6 +151,31 @@ usarlo o no en la M9 es preferencia personal.
 
 La mayoría de objetivos M encajan, pero el manual lista excepciones: el Hologon 15mm f/8, el Summicron 50mm f/2 con rango de enfoque cercano y el Elmar 90mm f/4 retráctil de 1954–1968 no se deben usar; nunca retraigas un objetivo retráctil en la cámara (excepto el Macro-Elmar-M 90mm f/4 actual): puede dañar el cuerpo.
 
+
+## Códigos 6-bit habituales
+
+Negro=1, blanco=0, lectura en sentido horario con el código a las 12. Tabla completa en La Vida Leica (Fuentes).
+
+| Objetivo | Código | Patrón | Objetivos de terceros que pueden usarlo |
+|---|---|---|---|
+| Tri-Elmar-M 16-18-21 f/4 ASPH | 010000 | ⬜⬛⬜⬜⬜⬜ | Voigtländer 15 f/4.5 |
+| Super-Elmar-M 18 f/3.8 ASPH | 110100 | ⬛⬛⬜⬛⬜⬜ | Zeiss Distagon 18 f/4 ZM |
+| Elmarit-M 21 f/2.8 ASPH | 011000 | ⬜⬛⬛⬜⬜⬜ | Voigtländer 21 f/4、Zeiss Biogon 21 f/2.8 ZM |
+| Summilux-M 21 f/1.4 ASPH | 101111 | ⬛⬜⬛⬛⬛⬛ | — |
+| Elmarit-M 24 f/2.8 ASPH | 011001 | ⬜⬛⬛⬜⬜⬛ | Zeiss Biogon 25 f/2.8 ZM |
+| Elmarit-M 28 f/2.8 ASPH | 011100 | ⬜⬛⬛⬛⬜⬜ | Zeiss Biogon 28 f/2.8 ZM |
+| Summicron-M 28 f/2 ASPH | 011010 | ⬜⬛⬛⬜⬛⬜ | Voigtländer 28 f/1.9 / f/3.5 |
+| Summicron-M 35 f/2 ASPH | 011110 | ⬜⬛⬛⬛⬛⬜ | Voigtländer 35 f/1.7 Ultron |
+| Summilux-M 35 f/1.4 ASPH | 011101 | ⬜⬛⬛⬛⬜⬛ | Voigtländer 40 f/1.4 Nokton |
+| Summicron-M 50 f/2 (IV/V) | 100001 | ⬛⬜⬜⬜⬜⬛ | Zeiss Planar 50 f/2 ZM |
+| Summilux-M 50 f/1.4 ASPH | 100000 | ⬛⬜⬜⬜⬜⬜ | Voigtländer 50 f/1.5 Nokton、Zeiss C Sonnar 50 f/1.5 |
+| Noctilux-M 50 f/0.95 ASPH | 110001 | ⬛⬛⬜⬜⬜⬛ | — |
+| APO-Summicron-M 75 f/2 ASPH | 100100 | ⬛⬜⬜⬛⬜⬜ | — |
+| APO-Summicron-M 90 f/2 ASPH | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
+| APO-Telyt-M 135 f/3.4 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
+
+Solo afecta a la corrección en cámara y al EXIF; verifica en una pared blanca.
+
 ## Fuentes
 
 - Manual de M9/M9-P, sección de detección de objetivo (Auto/Manual/Off,
