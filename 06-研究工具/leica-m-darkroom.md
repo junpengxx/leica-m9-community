@@ -4,6 +4,8 @@
 
 [返回研究项目列表](README.md) ｜ [返回首页](../README.md)
 
+
+> 作者更新（2026-12-12）：v1.6.0 正式版已发布，显影、LUT、色调调整与底片反转整合到同一 App，长按对照原图、逐步撤销/重做；免费无广告，照片全程手机本地处理（Android 10+，ARM64）。下载：https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.0
 **一句话特点：** 一个 Android 手机上的离线暗房 App：把 M9 CCD 的色彩模型装进手机，在本地显影 RAW 照片，还能显影胶片负片、套 LUT，全程不用联网、不上传照片。
 
 | 项目 | 内容 |
