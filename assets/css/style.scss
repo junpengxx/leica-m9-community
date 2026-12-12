@@ -1,0 +1,26 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Leica M9 Community Archive — black/grey ladder, gold hairlines, red dot only */
+body { background:#000; color:#f5f0e6; font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif; font-weight:300; line-height:1.7; }
+.page-header { background:#000; background-image:none; padding:2rem 1rem 1rem; }
+.project-name { font-weight:300; letter-spacing:2px; color:#f5f0e6; }
+.project-tagline { color:#8e908f; font-weight:300; letter-spacing:1px; }
+.btn { border:1px solid #444; color:#f5f0e6; border-radius:999px; background:transparent; }
+.btn:hover { border-color:#c9a45c; color:#c9a45c; background:transparent; }
+.main-content { max-width:1100px; margin:0 auto; padding:2rem 1.5rem 4rem; }
+.main-content h1,.main-content h2,.main-content h3 { color:#f5f0e6; font-weight:300; letter-spacing:2px; }
+.main-content h2 { border-bottom:1px solid #333; padding-bottom:.4rem; margin-top:2.5rem; }
+.main-content a { color:#f5f0e6; border-bottom:1px solid #c9a45c; text-decoration:none; }
+.main-content a:hover { color:#c9a45c; text-decoration:none; }
+.main-content table { display:block; overflow-x:auto; width:100%; border-collapse:collapse; background:#0d0d0d; font-size:.95rem; }
+.main-content th,.main-content td { border:none; border-bottom:1px solid #262626; padding:.6rem .75rem; text-align:left; }
+.main-content th { color:#8e908f; font-weight:400; letter-spacing:1px; background:#141414; }
+.main-content tr:nth-child(even) { background:#111; }
+.main-content tr:hover { background:#1a1a1a; }
+.main-content blockquote { border-left:2px solid #e20612; color:#d8d2c4; background:transparent; }
+.main-content code { background:#1a1a1a; color:#e8dfc8; }
+.main-content img { max-width:100%; }
+.site-footer { border-top:1px solid #262626; color:#8e908f; }
