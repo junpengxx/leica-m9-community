@@ -152,6 +152,9 @@ img.style.position='fixed';img.style.left='50%';img.style.top='112px';img.style.
 img.style.zIndex='0';img.style.pointerEvents='none';img.style.transition='filter 1.6s ease,opacity 1.6s ease';
 hero.style.paddingTop='308px';hero.style.transition='padding-top .6s ease';
 document.querySelectorAll('section,.final,footer').forEach(function(el){el.style.position='relative';el.style.zIndex='1'});
+var t0=performance.now();(function step(now){var p=Math.min((now-t0)/3000,1);var x=-20+p*160;
+img.style.clipPath='polygon(0 0,'+x+'% 0,'+(x-45)+'% 100%,0 100%)';
+if(p<1)requestAnimationFrame(step);else img.style.clipPath='none';})(t0);
 setTimeout(function(){hero.classList.add('intro-in');document.body.classList.add('intro-in');
 img.style.filter='blur(3px) brightness(.45)';},4200);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
