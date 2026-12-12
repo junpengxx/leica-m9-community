@@ -144,13 +144,17 @@ nav .links a{margin-left:14px}}
 <footer>Leica M9 Community Archive · Docs CC BY 4.0 · Community archive, not an official Leica website · Latest official firmware 1.216</footer>
 <script>
 (function(){var img=document.querySelector('.hero-img');if(!img)return;
-img.style.position='fixed';img.style.top='84px';img.style.left='50%';img.style.transform='translateX(-50%)';img.style.zIndex='0';img.style.pointerEvents='none';
-var hero=document.querySelector('.hero');hero.style.paddingTop='300px';
+var hero=document.querySelector('.hero');
+img.style.position='fixed';img.style.left='50%';img.style.zIndex='0';img.style.pointerEvents='none';
+img.style.top='50%';img.style.transform='translate(-50%,-58%)';img.style.transition='top 1.4s ease,transform 1.4s ease,filter 1.4s ease,opacity 1.4s ease';
+hero.style.paddingTop='330px';
 document.querySelectorAll('section,.final,footer').forEach(function(el){el.style.position='relative';el.style.zIndex='1'});
+setTimeout(function(){hero.classList.add('intro-in');
+img.style.top='96px';img.style.transform='translateX(-50%)';},1400);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
 img.style.filter='blur('+(p*4.2)+'px) brightness('+(1-p*0.30)+')';
 img.style.opacity=String(1-p*0.20);}
-window.addEventListener('scroll',onScroll,{passive:true});onScroll();setTimeout(function(){hero.classList.add('intro-in')},1200);})();
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
 </script>
 </body>
 </html>
