@@ -42,3 +42,9 @@ Black=1, white=0, read clockwise at 12 o'clock. Checked against the public La Vi
 | APO-Summicron-M 90 f/2 ASPH | 11884 / 11885 | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | Elmarit-M 135 f/2.8 I/II | 11829 | 001001 | ⬜⬜⬛⬜⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 11889 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
+
+## Coding template (3D print)
+
+- yukosteel 6-bit coding template (STL, free): https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- Fit the template on the mount, mark the black positions from the table, let it dry, set Lens Detection to Auto and verify.
+- Paint on flat mounts wears; recheck periodically. A wrong code misidentifies the lens.

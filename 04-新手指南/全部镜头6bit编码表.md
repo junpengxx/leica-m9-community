@@ -42,3 +42,9 @@
 | APO-Summicron-M 90 f/2 ASPH | 11884 / 11885 | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | Elmarit-M 135 f/2.8 I/II | 11829 | 001001 | ⬜⬜⬛⬜⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 11889 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
+
+## 编码辅助器（3D 打印模板）
+
+- yukosteel 6-bit 编码模板（STL，免费下载）：https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- 用法：打印模板套在卡口上，按表在对应格子描黑（记号笔/漆），白格不描。描前擦净卡口，描完等干透再装机，装上后菜单 Lens Detection 设 Auto 验证识别型号。
+- 注意：平面卡口的漆会磨损，定期检查补描；描错会误识别，核对编码再下笔。

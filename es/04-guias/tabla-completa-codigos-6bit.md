@@ -42,3 +42,9 @@ Negro=1, blanco=0, lectura horaria a las 12. Verificado con la tabla pública de
 | APO-Summicron-M 90 f/2 ASPH | 11884 / 11885 | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | Elmarit-M 135 f/2.8 I/II | 11829 | 001001 | ⬜⬜⬛⬜⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 11889 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
+
+## Plantilla de codificación (impresión 3D)
+
+- Plantilla 6-bit de yukosteel (STL, gratis): https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
+- Coloca la plantilla, marca las posiciones negras según la tabla, deja secar y verifica con Lens Detection en Auto.
+- La pintura se desgasta; revísala periódicamente.
