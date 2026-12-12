@@ -160,7 +160,7 @@ function sweep(el,delay,filter,bandOnly){var t0=performance.now()+delay;
 (function step(now){var p=Math.min(Math.max((now-t0)/2400,0),1);var x=-15+p*130;
 var m=bandOnly?('linear-gradient(90deg,transparent '+(x-5)+'%,#000 '+x+'%,transparent '+(x+5)+'%)')
 :('linear-gradient(90deg,#000 '+x+'%,rgba(0,0,0,.55) '+(x+10)+'%,transparent '+(x+22)+'%)');
-el.style.webkitMaskImage=m;el.style.maskImage=m;el.style.filter=filter;
+el.style.webkitMaskImage=m;el.style.maskImage=m;el.style.filter=filter;if(bandOnly){el.style.webkitMaskComposite='source-in';el.style.maskComposite='intersect';var v='linear-gradient(180deg,transparent 0%,#000 18%,#000 82%,transparent 100%)';el.style.webkitMaskImage=m+','+v;el.style.maskImage=m+','+v;}
 if(p<1)requestAnimationFrame(step);else{el.style.webkitMaskImage='none';el.style.maskImage='none';
 if(el===glow)el.remove();else el.style.filter='brightness(1)';}})(performance.now());}
 sweep(glow,0,'brightness(1.9) saturate(1.4)',true);
