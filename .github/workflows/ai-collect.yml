@@ -25,7 +25,7 @@ jobs:
           import os,json,urllib.request
           cands=open('/tmp/candidates.tsv').read()
           prompt="You maintain a Leica M9/M8 community archive. Rules: only M9/M9-P/M-E/M Monochrom/M8 firmware, tools, repair or research; credit author; no version numbers for actively maintained projects; describe what it does and advantage; long-unmaintained tools in detail; trilingual zh/en/es; link original repo, never copy files without permission.\nCandidates:\n"+cands+"\nReply ONLY markdown checklist ACCEPT/REJECT with one-line reason. Do not invent facts."
-          req=urllib.request.Request(os.environ['LLM_API_BASE'].rstrip('/')+'/chat/completions',data=json.dumps({'model':os.environ.get('LLM_MODEL') or 'auto','messages':[{'role':'user','content':prompt}]}).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['LLM_API_KEY']})
+          req=urllib.request.Request(os.environ['LLM_API_BASE'].rstrip('/')+'/chat/completions',data=json.dumps({'model':os.environ.get('LLM_MODEL') or 'auto','messages':[{'role':'user','content':prompt}]}).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['LLM_API_KEY'],'User-Agent':'Mozilla/5.0'})
           r=json.load(urllib.request.urlopen(req,timeout=120))
           open('/tmp/review.md','w').write(r['choices'][0]['message']['content'])
           PY
