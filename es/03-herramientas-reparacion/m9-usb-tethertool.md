@@ -12,7 +12,7 @@ Leica nunca hizo conexión oficial para la M9; esto cubre el hueco.
 | Dato | Contenido |
 |---|---|
 | Autor | Tobias Spranger |
-| Publicación original | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether (versión 1.1.4 al comprobarlo el 2026-12-11) |
+| Publicación original | https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether |
 | Licencia | Gratis para suscriptores (según la página del autor); este archivo solo enlaza, no realoja archivos |
 | Tipo | Herramienta de disparo conectado (Windows 11 + componente Lightroom) |
 | Compatibilidad | M9 en Windows 11 (64 bits); M9-P / M-E no indicados en la página del autor |

@@ -5,7 +5,7 @@
 [Volver a la lista de proyectos de investigación](README.md) | [Volver al inicio](../README.md)
 
 
-> Actualización del autor (2026-12-12): v1.6.0 publicada — revelado, LUT, ajustes tonales e inversión de negativos en una app, comparación manteniendo pulsado, deshacer/rehacer paso a paso; gratis, sin anuncios, todo en el teléfono (Android 10+, ARM64). Descarga: https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.0
+> Revelado, LUT, ajustes tonales e inversión de negativos en una app, con comparación manteniendo pulsado y deshacer/rehacer paso a paso; gratis, sin anuncios, todo en el teléfono (Android 10+, ARM64). Descargas en Releases del repo original.
 **En una línea:** Una app de cuarto oscuro sin conexión para móviles Android: pone un modelo de color del CCD de la M9 en tu móvil para revelar fotos RAW localmente, y también revela negativos de película y aplica LUT, todo sin internet y sin subir tus fotos.
 
 | Dato | Detalle |

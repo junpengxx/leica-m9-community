@@ -5,7 +5,7 @@
 [Back to research projects list](README.md) | [Back to home](../README.md)
 
 
-> Author update (2026-12-12): v1.6.0 released — development, LUTs, tonal adjustments and negative conversion in one app, press-and-hold comparison, step-by-step undo/redo; free, ad-free, fully on-device (Android 10+, ARM64). Download: https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.0
+> Development, LUTs, tonal adjustments and negative conversion in one app, with press-and-hold comparison and step-by-step undo/redo; free, ad-free, fully on-device (Android 10+, ARM64). Downloads in the original repo Releases.
 **In one line:** An offline darkroom app for Android phones: it puts an M9 CCD colour model in your phone to develop RAW photos locally, and also develops film negatives and applies LUTs — all without internet and without uploading your photos.
 
 | Item | Details |
