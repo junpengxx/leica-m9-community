@@ -158,7 +158,7 @@ glow.style.transform='translateX(-50%)';glow.style.zIndex='0';glow.style.pointer
 glow.style.width=getComputedStyle(img).width;
 function sweep(el,delay,filter,bandOnly){var t0=performance.now()+delay;
 (function step(now){var p=Math.min(Math.max((now-t0)/2400,0),1);var x=-15+p*130;
-var m=bandOnly?('linear-gradient(90deg,transparent '+(x-14)+'%,#000 '+x+'%,transparent '+(x+14)+'%)')
+var m=bandOnly?('linear-gradient(90deg,transparent '+(x-8)+'%,#000 '+x+'%,transparent '+(x+8)+'%)')
 :('linear-gradient(90deg,#000 '+x+'%,rgba(0,0,0,.55) '+(x+10)+'%,transparent '+(x+22)+'%)');
 el.style.webkitMaskImage=m;el.style.maskImage=m;el.style.filter=filter;
 if(p<1)requestAnimationFrame(step);else{el.style.webkitMaskImage='none';el.style.maskImage='none';
