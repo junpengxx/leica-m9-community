@@ -163,7 +163,7 @@ var m=bandOnly?('linear-gradient(90deg,transparent '+(x-5)+'%,#000 '+x+'%,transp
 el.style.webkitMaskImage=m;el.style.maskImage=m;el.style.filter=filter;
 if(p<1)requestAnimationFrame(step);else{el.style.webkitMaskImage='none';el.style.maskImage='none';
 if(el===glow)el.remove();else el.style.filter='brightness(1)';}})(performance.now());}
-sweep(glow,0,'drop-shadow(0 0 22px rgba(201,164,92,.9)) brightness(1.6)',true);
+sweep(glow,0,'brightness(1.9) saturate(1.4)',true);
 sweep(img,120,'brightness(1.05)',false);
 setTimeout(function(){img.style.transition='filter 1.6s ease,opacity 1.6s ease';hero.classList.add('intro-in');document.body.classList.add('intro-in');
 img.style.filter='blur(3px) brightness(.45)';},4200);
