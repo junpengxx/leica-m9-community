@@ -174,7 +174,7 @@ Negro=1, blanco=0, lectura en sentido horario con el código a las 12. Tabla com
 | APO-Summicron-M 90 f/2 ASPH | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
 
-Solo afecta a la corrección en cámara y al EXIF; verifica en una pared blanca.
+Solo afecta a la corrección en cámara y al EXIF; verifica en una pared blanca. Tabla completa aquí: [Tabla completa 6-bit](tabla-completa-codigos-6bit.md)
 
 ## Fuentes
 
@@ -195,4 +195,3 @@ Solo afecta a la corrección en cámara y al EXIF; verifica en una pared blanca.
 - Incluido en este archivo: [uncoded, corrección de metadatos de objetivo](../03-herramientas-reparacion/uncoded.md) (reescribe el nombre de objetivo prestado en los DNG)
 - Manual de la M Monochrom (el menú incluye Lens detection, reconocimiento por codificación 6-bit): https://manualmachine.com/leica/10771/1339199-user-manual/
 
-Todos los códigos: [Tabla completa 6-bit](tabla-completa-codigos-6bit.md)

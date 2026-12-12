@@ -167,7 +167,7 @@ Black=1, white=0, read clockwise with the code area at 12 o'clock. Full table at
 | APO-Summicron-M 90 f/2 ASPH | 100101 | ⬛⬜⬜⬛⬜⬛ | — |
 | APO-Telyt-M 135 f/3.4 | 110101 | ⬛⬛⬜⬛⬜⬛ | — |
 
-Borrowing affects in-camera correction and EXIF only; verify on a white wall.
+Borrowing affects in-camera correction and EXIF only; verify on a white wall. Full table here: [Full 6-bit code table](full-6bit-code-table.md)
 
 ## Sources
 
@@ -186,4 +186,3 @@ Borrowing affects in-camera correction and EXIF only; verify on a white wall.
 - Listed in this archive: [uncoded lens-metadata fixer](../03-repair-tools/uncoded.md) (rewrites borrowed-code lens names in DNG files)
 - M Monochrom manual (menu includes Lens detection, 6-bit coding recognition): https://manualmachine.com/leica/10771/1339199-user-manual/
 
-All lens codes: [Full 6-bit code table](full-6bit-code-table.md)
