@@ -54,6 +54,7 @@ nav .links a{margin-left:14px}}
 .hero-img{display:block;width:min(300px,62%);margin:0 auto 30px}
 @media(max-width:640px){.hero{padding:36px 20px 52px;text-align:center}.hero::before{background:radial-gradient(420px 200px at 50% -40px,rgba(201,164,92,.20),transparent 70%);opacity:1}.hero-img{width:62%;max-width:240px;margin:0 auto 22px}.sub{margin:20px auto 30px}.cta{justify-content:center}nav{padding:14px 18px}nav .links a{margin-left:14px}}
 .hero .badge,.hero h1,.hero .sub,.hero .cta{opacity:0;transform:translateY(36px);transition:opacity 1.1s ease,transform 1.1s ease}.hero.intro-in .badge{opacity:1;transform:none;transition-delay:.05s}.hero.intro-in h1{opacity:1;transform:none;transition-delay:.18s}.hero.intro-in .sub{opacity:1;transform:none;transition-delay:.32s}.hero.intro-in .cta{opacity:1;transform:none;transition-delay:.46s}
+.hero .badge,.hero h1,.hero .sub,.hero .cta{text-shadow:0 2px 18px rgba(0,0,0,.95),0 0 42px rgba(0,0,0,.9)}section,.final{opacity:0;transform:translateY(24px);transition:opacity 1.2s ease .25s,transform 1.2s ease .25s}body.intro-in section,body.intro-in .final{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -145,16 +146,16 @@ nav .links a{margin-left:14px}}
 <script>
 (function(){var img=document.querySelector('.hero-img');if(!img)return;
 var hero=document.querySelector('.hero');
-img.style.position='fixed';img.style.left='50%';img.style.zIndex='0';img.style.pointerEvents='none';
-img.style.top='50%';img.style.transform='translate(-50%,-58%)';img.style.transition='top 1.4s ease,transform 1.4s ease,filter 1.4s ease,opacity 1.4s ease';
-hero.style.paddingTop='330px';
+img.style.position='fixed';img.style.left='50%';img.style.top='118px';img.style.transform='translateX(-50%)';
+img.style.zIndex='0';img.style.pointerEvents='none';img.style.transition='filter 1.6s ease,opacity 1.6s ease';
+hero.style.paddingTop='340px';
 document.querySelectorAll('section,.final,footer').forEach(function(el){el.style.position='relative';el.style.zIndex='1'});
-setTimeout(function(){hero.classList.add('intro-in');
-img.style.top='96px';img.style.transform='translateX(-50%)';},1400);
+setTimeout(function(){hero.classList.add('intro-in');document.body.classList.add('intro-in');
+img.style.filter='brightness(.55)';},1400);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
-img.style.filter='blur('+(p*4.2)+'px) brightness('+(1-p*0.30)+')';
-img.style.opacity=String(1-p*0.20);}
-window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
+if(document.body.classList.contains('intro-in'))
+img.style.filter='blur('+(p*4.2)+'px) brightness('+(0.55-p*0.15)+')';}
+window.addEventListener('scroll',onScroll,{passive:true});})();
 </script>
 </body>
 </html>
