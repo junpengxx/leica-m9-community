@@ -151,10 +151,10 @@ img.style.zIndex='0';img.style.pointerEvents='none';img.style.transition='filter
 hero.style.paddingTop='320px';
 document.querySelectorAll('section,.final,footer').forEach(function(el){el.style.position='relative';el.style.zIndex='1'});
 setTimeout(function(){hero.classList.add('intro-in');document.body.classList.add('intro-in');
-img.style.filter='brightness(.55)';},1400);
+img.style.filter='blur(3px) brightness(.45)';},2000);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
 if(document.body.classList.contains('intro-in'))
-img.style.filter='blur('+(p*4.2)+'px) brightness('+(0.55-p*0.15)+')';}
+img.style.filter='blur('+(3+p*3)+'px) brightness('+(0.45-p*0.10)+')';}
 window.addEventListener('scroll',onScroll,{passive:true});})();
 </script>
 </body>
