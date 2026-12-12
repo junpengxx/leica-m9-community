@@ -1,0 +1,25 @@
+name: Weekly collected-project update check
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check upstream repos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repos="shanleiguang/Leica-M-FilmLab jacobjuul/leica-m9-firmware DujDDx/leica-bedrock marvinsir/leica-m-darkroom arthursoares/uncoded WarsawYing/m8-firmware-refresh lukebaze/LeicaM8-mod gasdevmco/leica-m8-firmware alexhude/LeicaHacks saramhs5-art/leica-m9-research-public benbaobaoshigemi/AnyCam LaowuENT/leica-m9-style-lut Starship111-dyx/m9-simulation botrx555/m8raw2dng2 BlackCursive/m8raw2dng gphoto/libgphoto2"
+          since=$(date -u -d '8 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          body=""
+          for r in $repos; do
+            pushed=$(gh api repos/$r --jq .pushed_at 2>/dev/null || echo "")
+            if [ -n "$pushed" ] && [ "$pushed" \> "$since" ]; then body="$body\n- [$r](https://github.com/$r) updated $pushed"; fi
+          done
+          if [ -n "$body" ]; then printf "Collected projects updated in the last week:%b\n\nReview and update trilingual pages if needed." "$body" > /tmp/body.md; gh issue create --title "Weekly update check $(date +%F)" --body-file /tmp/body.md; else echo "No updates."; fi
