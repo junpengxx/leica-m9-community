@@ -91,7 +91,7 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | 达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | @达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
 | [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
@@ -134,7 +134,7 @@
 本仓收录的作品与作者：
 
 - 胶片风格固件 Leica-M-FilmLab：@shanleiguang
-- M9 亮点坏线简单修复工具：达不溜先森（小红书）
+- M9 亮点坏线简单修复工具：@达不溜先森（小红书）
 - FixBadPixels 后期坏点修复：Eric Chan
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art、@DujDDx
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
