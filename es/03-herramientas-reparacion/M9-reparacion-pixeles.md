@@ -90,6 +90,29 @@ restaurar.
 - Los pasos de esta página son un resumen; lee las instrucciones completas
   dentro de la página de la herramienta antes de operar.
 
+
+## Puntos clave de la propia herramienta (recopilados el 2026-12-12)
+
+- **La toma decide la detección**: tapa bien cerrada, cámara firme; dos tomas de
+  1 s y luego dos de 8 s, antes de que el sensor se caliente. Con el cuerpo
+  caliente, dos tomas extra de 8 s (cuatro en total); ese grupo exige al menos 3.
+- **Lógica de detección**: por velocidad, luego frío/caliente según el ruido.
+  En frío debe aparecer en todas las tomas, y también cuenta un solo fotograma
+  por encima de 40 ADU. En caliente se exigen al menos 3 coincidencias.
+- **Parámetros**: desplazamientos ox/oy en coordenadas del sensor; sensibilidad
+  de línea vertical z (menor = más sensible). Normalmente no se tocan.
+- **Comprobaciones**: se valida la estructura de eeprom.bin; un CRC final que
+  no coincide solo avisa. Una imagen con cero registros no sirve de base.
+- **Generación**: píxeles a la sección A, líneas a la D (4 escrituras cada una),
+  registros de fábrica intactos; puntos que persisten reciben otro registro
+  (máx. 4), una interpolación solo quita ~80 %. Usa la vista previa simulada.
+- **Escritura**: dos archivos en la raíz de la tarjeta, batería llena, encender.
+  Sobrescritura completa; un corte deja estado a medias. La melodía Popcorn indica
+  ejecución; espera a que acabe (~8 s) más 2 s y apaga.
+- **Vuelta atrás**: base archivada como eeprom.bin en la raíz, ini `ep l 0 0`.
+- **Solo local**: un HTML, sin red ni instalación ni subidas; ~1 GB de RAM con
+  cuatro DNG de 36 MB. No lo abras/guardes con un editor de texto enriquecido.
+
 ## Proyectos relacionados
 
 - [FixBadPixels, reparación en posproducción](fixbadpixels.md): Arreglar la cámara o la foto: esta cubre las fotos futuras, aquella las ya hechas

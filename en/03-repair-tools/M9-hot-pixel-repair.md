@@ -81,6 +81,32 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 - The steps on this page are a summary; read the full instructions inside
   the tool page before operating.
 
+
+## Key points from the tool itself (compiled 2026-12-12)
+
+- **Shooting decides detection**: lens cap tight, camera steady; two 1s frames
+  then two 8s frames, finished before the sensor warms up. If the body is warm,
+  shoot two extra 8s frames (four total); warm dark-current noise hides weak
+  hot pixels, that bracket needs at least 3 frames or the tool skips it.
+- **Detection logic**: grouped by shutter speed, then split cold/warm by noise.
+  Cold frames must hit in every frame, plus any single frame over 40 ADU counts
+  (some defects are intermittent). Warm frames need at least 3 hits.
+  The 1s group catches structural defects, the 8s group dark-current hot pixels.
+- **Parameters**: offsets ox/oy in sensor coordinates; vertical-line sensitivity
+  z (column deviation / robust scale, lower is more sensitive). Usually leave them.
+- **Import checks**: eeprom.bin structure is validated; a tail CRC mismatch only
+  warns (camera-rewritten images have CRC zeroed). An image with zero records
+  cannot be a baseline.
+- **Generation**: hot pixels appended to section A, lines to section D (4 writes
+  each), factory records kept. Points still detected get another record (max 4);
+  one interpolation removes only about 80%. Use the simulated preview first.
+- **Writing**: two files in the card root, full battery, power on. Whole-image
+  overwrite; power loss mid-write leaves a half-written state. The Popcorn tune
+  means the command ran; wait for it to finish (about 8s) plus 2s, then power off.
+- **Rollback**: archived baseline renamed eeprom.bin in card root, ini `ep l 0 0`.
+- **Local only**: single HTML file, no network, no install, no uploads; about
+  1 GB RAM peak for four 36 MB DNGs. Do not open/save it in a rich-text editor.
+
 ## Related projects
 
 - [FixBadPixels post-processing repair](fixbadpixels.md): Fix the camera vs fix the photo: this one covers future shots, that one covers shots already taken
