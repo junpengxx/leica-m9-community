@@ -15,7 +15,7 @@ utilidad para Mac reescribe los metadatos con el objetivo real.
 | Repositorio | https://github.com/arthursoares/uncoded |
 | Licencia | GPL-3.0 |
 | Tipo | Corrección en posproducción (reescribe metadatos de objetivo en DNG ya fotografiados, sin tocar la cámara) |
-| Compatibilidad | macOS 14 o posterior; el autor no indica pruebas en M8/M9 (el motor de escritura se validó con archivos de M11): verifica primero con copias |
+| Compatibilidad | macOS 14 o posterior; el autor confirmó el 2026-12-12: aún no detecta automáticamente los códigos 6-bit de M8/M9; la selección manual debería funcionar pero no está verificada con archivos M9 reales (manual workflow, unverified) |
 
 ## Qué es
 
@@ -37,7 +37,7 @@ sistema de códigos y el préstamo se explican en
 
 ## Notas
 
-- El autor no indica pruebas en M8/M9: pruébalo primero con copias de
+- En M8/M9 solo selección manual, sin verificar: pruébalo primero con copias de
   unos DNG y confirma que Lightroom y demás los leen bien antes de
   procesar originales en lote.
 - Haz copia de los originales antes de reescribir metadatos; un error

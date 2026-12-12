@@ -15,7 +15,7 @@ metadata to the lens you actually used.
 | Repository | https://github.com/arthursoares/uncoded |
 | Licence | GPL-3.0 |
 | Type | Post-processing fix (rewrites lens metadata in already-shot DNG files, never touches the camera) |
-| Works with | macOS 14 or later; the author does not state M8/M9 testing (the writer was validated on M11 files) — M9 users should verify on copies first |
+| Works with | macOS 14 or later; author confirmed 2026-12-12: cannot yet auto-detect M8/M9 6-bit lens codes; manual lens selection should work but is unverified on real M9 files (manual workflow, unverified) |
 
 ## What it is
 
@@ -37,7 +37,7 @@ borrowing method are explained in
 
 ## Notes
 
-- The author does not state M8/M9 testing: try it on copies of a
+- M8/M9 is manual-selection only and unverified: try it on copies of a
   few DNG files first and confirm Lightroom etc. read them fine
   before batch-processing originals.
 - Back up originals before rewriting metadata; batch mistakes are
