@@ -19,14 +19,14 @@ nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#e20612;margin-right:10px}
 nav .links a{color:#9a958a;margin-left:22px;font-size:14px}
 nav .links a:hover{color:#c9a45c}
-.hero{position:relative;text-align:left;padding:110px 24px 90px;overflow:hidden;max-width:1180px;margin:0 auto}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 30% -60px,rgba(201,164,92,.22),transparent 70%),linear-gradient(90deg,#050505 38%,rgba(5,5,5,.35) 62%,rgba(5,5,5,.05)),url("./assets/banner-v5.png") right 24px center/auto 78% no-repeat;opacity:.82}
+.hero{position:relative;text-align:center;padding:56px 24px 72px;overflow:hidden;max-width:1180px;margin:0 auto}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 30% -60px,rgba(201,164,92,.22),transparent 70%),radial-gradient(700px 320px at 50% -60px,rgba(201,164,92,.22),transparent 70%)}
 .hero>*{position:relative}
 .badge{display:inline-block;border:1px solid #333;border-radius:999px;padding:5px 14px;font-size:13px;color:#c9a45c;margin-bottom:26px}
 h1{font-size:clamp(38px,6vw,68px);font-weight:700;letter-spacing:-.02em;line-height:1.12}
 h1 .gold{background:linear-gradient(90deg,#e8cf9a,#c9a45c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:#a49e92;font-size:18px;max-width:560px;margin:22px 0 34px;font-weight:300}
-.cta{display:flex;gap:14px;flex-wrap:wrap}.final .cta{justify-content:center}
+.sub{color:#a49e92;font-size:18px;max-width:640px;margin:22px auto 34px;font-weight:300}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.final .cta{justify-content:center}
 .btn{border-radius:999px;padding:13px 28px;font-size:15px;font-weight:500}
 .btn.primary{background:#f5f0e6;color:#050505}
 .btn.primary:hover{background:#c9a45c}
@@ -51,8 +51,8 @@ h2{font-size:30px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
 .final{text-align:center;padding:88px 24px}
 footer{border-top:1px solid #1f1f1f;padding:32px;text-align:center;color:#6f6a60;font-size:13.5px}
 nav .links a{margin-left:14px}}
-.hero-img{display:none}
-@media(max-width:640px){.hero{padding:36px 20px 52px;text-align:center}.hero::before{background:radial-gradient(420px 200px at 50% -40px,rgba(201,164,92,.20),transparent 70%);opacity:1}.hero-img{display:block;width:78%;max-width:340px;margin:0 auto 26px}.sub{margin:20px auto 30px}.cta{justify-content:center}nav{padding:14px 18px}nav .links a{margin-left:14px}}
+.hero-img{display:block;width:min(560px,86%);margin:0 auto 30px}
+@media(max-width:640px){.hero{padding:36px 20px 52px;text-align:center}.hero::before{background:radial-gradient(420px 200px at 50% -40px,rgba(201,164,92,.20),transparent 70%);opacity:1}.hero-img{width:88%;max-width:380px;margin:0 auto 22px}.sub{margin:20px auto 30px}.cta{justify-content:center}nav{padding:14px 18px}nav .links a{margin-left:14px}}
 </style>
 </head>
 <body>
@@ -65,7 +65,7 @@ nav .links a{margin-left:14px}}
 </nav>
 
 <header class="hero">
-  <img class="hero-img" src="./assets/banner-v5.png" alt="Leica M9">
+  <img class="hero-img" src="./assets/m9-lineart-transparent.png" alt="Leica M9">
   <span class="badge">民间社区存档 · 中文 / English / Español</span>
   <h1>徕卡 M9 的一切<br><span class="gold">都在这一个资料库</span></h1>
   <p class="sub">官方固件存档、坏点修复、脱膜自查、胶片固件与逆向研究——散落在论坛和各个仓库里的 M9 资料，署名收录，一处查全。</p>
