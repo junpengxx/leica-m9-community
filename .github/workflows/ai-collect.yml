@@ -1,0 +1,32 @@
+name: AI collect new M9 projects
+on:
+  schedule:
+    - cron: '30 8 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search and AI-review candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then echo "LLM secrets not set, skipping."; exit 0; fi
+          gh api "search/repositories?q=leica+m9+OR+leica+m8&sort=updated&per_page=20" --jq '.items[] | [.full_name,.html_url,.description,.pushed_at] | @tsv' > /tmp/candidates.tsv
+          python3 - <<'PY'
+          import os,json,urllib.request
+          cands=open('/tmp/candidates.tsv').read()
+          prompt="You maintain a Leica M9/M8 community archive. Rules: only M9/M9-P/M-E/M Monochrom/M8 firmware, tools, repair or research; credit author; no version numbers for actively maintained projects; describe what it does and advantage; long-unmaintained tools in detail; trilingual zh/en/es; link original repo, never copy files without permission.\nCandidates:\n"+cands+"\nReply ONLY markdown checklist ACCEPT/REJECT with one-line reason. Do not invent facts."
+          req=urllib.request.Request(os.environ['LLM_API_BASE'].rstrip('/')+'/chat/completions',data=json.dumps({'model':os.environ.get('LLM_MODEL') or 'auto','messages':[{'role':'user','content':prompt}]}).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['LLM_API_KEY']})
+          r=json.load(urllib.request.urlopen(req,timeout=120))
+          open('/tmp/review.md','w').write(r['choices'][0]['message']['content'])
+          PY
+          gh issue create --title "AI candidate review $(date +%F)" --body-file /tmp/review.md
