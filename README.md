@@ -7,7 +7,7 @@
   官方固件 firmware · 社区胶片固件 · 亮点修复 · CCD 脱膜/腐蚀自查 · 快门数 · 新手指南 · 联机 · 色彩研究 · 维修资源
 </p>
 
-<p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m9-community/">junpengxx.github.io/leica-m9-community</a></strong></p>
+<p align="center"><strong>🌐 主页：<a href="https://junpengxx.github.io/leica-m9-community/">junpengxx.github.io/leica-m9-community</a></strong></p>
 
 <p align="center">
   <img src="assets/banner-v5.png" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
