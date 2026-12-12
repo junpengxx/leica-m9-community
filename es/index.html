@@ -148,11 +148,12 @@ nav .links a{margin-left:14px}}
 var hero=document.querySelector('.hero');
 img.style.position='fixed';img.style.left='50%';img.style.top='76px';img.style.transform='translateX(-50%)';
 img.style.zIndex='0';img.style.pointerEvents='none';img.style.transition='filter 1.6s ease,opacity 1.6s ease';
-hero.style.paddingTop='320px';
+hero.style.paddingTop='380px';hero.style.transition='padding-top .6s ease';
 document.querySelectorAll('section,.final,footer').forEach(function(el){el.style.position='relative';el.style.zIndex='1'});
 setTimeout(function(){hero.classList.add('intro-in');document.body.classList.add('intro-in');
 img.style.filter='blur(3px) brightness(.45)';},2000);
 function onScroll(){var y=window.scrollY||0;var p=Math.min(y/760,1);
+hero.style.paddingTop=(380-Math.min(y,300)*0.27)+'px';
 if(document.body.classList.contains('intro-in'))
 img.style.filter='blur('+(3+p*3)+'px) brightness('+(0.45-p*0.10)+')';}
 window.addEventListener('scroll',onScroll,{passive:true});})();
