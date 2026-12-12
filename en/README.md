@@ -7,6 +7,10 @@
   Official firmware · community film firmware · hot pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources
 </p>
 
+<p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m9-community/en/">junpengxx.github.io/leica-m9-community/en</a></strong></p>
+
+<p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m9-community/en/">junpengxx.github.io/leica-m9-community/en</a></strong></p>
+
 <p align="center">
   <img src="../assets/banner-v5.png" alt="Leica M9 Community Archive — Leica M9 firmware download, film firmware, hot pixel repair, CCD corrosion, shutter count" width="100%">
 </p>

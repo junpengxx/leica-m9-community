@@ -7,6 +7,10 @@
   Firmware oficial · firmware de película comunitario · reparación de píxeles calientes · corrosión CCD · contador de disparos · guías · captura conectada · investigación de color · recursos de reparación
 </p>
 
+<p align="center"><strong>🌐 Página principal: <a href="https://junpengxx.github.io/leica-m9-community/es/">junpengxx.github.io/leica-m9-community/es</a></strong></p>
+
+<p align="center"><strong>🌐 Página principal: <a href="https://junpengxx.github.io/leica-m9-community/es/">junpengxx.github.io/leica-m9-community/es</a></strong></p>
+
 <p align="center">
   <img src="../assets/banner-v5.png" alt="Archivo comunitario Leica M9 — Leica M9 firmware download, actualizar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos" width="100%">
 </p>
