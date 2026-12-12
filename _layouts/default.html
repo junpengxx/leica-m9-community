@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'zh-CN' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header class="site-nav">
+  <a class="brand" href="{{ '/' | relative_url }}"><span class="dot"></span>LEICA M9 COMMUNITY ARCHIVE</a>
+  <nav>
+    <a href="{{ '/' | relative_url }}">中文</a>
+    <a href="{{ '/en/' | relative_url }}">English</a>
+    <a href="{{ '/es/' | relative_url }}">Español</a>
+    <a href="https://github.com/junpengxx/leica-m9-community">GitHub</a>
+  </nav>
+</header>
+{% if page.url == '/' or page.url == '/en/' or page.url == '/es/' %}
+<section class="hero">
+  <img src="{{ '/assets/banner-v5.png' | relative_url }}" alt="Leica M9">
+  <p class="hero-line">M9 / M9-P / M-E / M Monochrom / M8 — firmware, repair, guides &amp; research, in one place.</p>
+  <div class="cards">
+    <a class="card" href="#指南与自查"><h3>指南与自查</h3><p>验机、脱膜、快门数、黄斑</p></a>
+    <a class="card" href="#固件"><h3>固件</h3><p>官方 1.216 存档 · 胶片固件</p></a>
+    <a class="card" href="#工具"><h3>工具</h3><p>坏点修复 · 联机 · 色彩</p></a>
+    <a class="card" href="#色彩与研究"><h3>色彩与研究</h3><p>完全逆向 · M9 模拟器</p></a>
+  </div>
+</section>
+{% endif %}
+<main class="main-content">{{ content }}</main>
+<footer class="site-footer">Leica M9 Community Archive · CC BY 4.0 · Not affiliated with Leica Camera AG</footer>
+</body>
+</html>
