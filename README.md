@@ -7,7 +7,7 @@
   官方固件 firmware · 社区胶片固件 · 亮点修复 · CCD 脱膜/腐蚀自查 · 快门数 · 新手指南 · 联机 · 色彩研究 · 维修资源
 </p>
 
-<p align="center"><strong>🌐 主页：<a href="https://junpengxx.github.io/leica-m9-community/">junpengxx.github.io/leica-m9-community</a></strong></p>
+<p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m9-community/">junpengxx.github.io/leica-m9-community</a></strong></p>
 
 <p align="center">
   <img src="assets/banner-v5.png" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
@@ -93,7 +93,7 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| ⭐ [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | @达不溜先森（小红书） | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [小红书原帖](https://xhslink.com/o/JjZ9Ot4ayn) |
+| ⭐ [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | @达不溜先森（小红书） | 下载暂停（作者维护中） · 链接暂停（作者维护中） |
 | [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |

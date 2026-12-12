@@ -2,6 +2,8 @@
 
 # Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9
 
+> **Aviso del autor (2026-12-12): herramienta en mantenimiento; enlaces y descargas pausados, ficha conservada como registro.**
+
 [Volver a la lista de herramientas de reparación](README.md) | [Volver al inicio](../README.md)
 Palabras clave: reparación de píxeles calientes, línea defectuosa, tabla de defectos, fotograma oscuro, eeprom, enmascarado en cámara
 
@@ -14,8 +16,8 @@ enmascarado en cámara, no de retoque fotográfico.**
 | Dato | Detalles |
 |---|---|
 | Autor | @Dabuliuxiansen (Xiaohongshu) |
-| Publicación original | Publicación de Xiaohongshu «徕卡M9系列亮点坏线简易清除工具» (herramienta sencilla de eliminación de píxeles calientes / líneas defectuosas de la Leica M9) https://xhslink.com/o/JjZ9Ot4ayn ; Baidu Netdisk del autor https://pan.baidu.com/s/1NnBfCab1aNPdpNU_7U6c3A?pwd=iu6r (código de extracción iu6r) |
-| Copyright y permiso | El copyright pertenece al autor original; **redistribución aquí aprobada por el autor** (2026-12-11). Descarga: [LeicaM9HotPixelRepair.zip](https://github.com/junpengxx/leica-m9-community/releases/download/hot-pixel-tool/LeicaM9HotPixelRepair.zip) (31.481 bytes, SHA-256 `7c7b51c5c6c1be4203f227b0b51e2bc85fb51591d490e5a3092c2ed9cb182d8e`); canales originales arriba |
+| Publicación original | Publicación de Xiaohongshu «徕卡M9系列亮点坏线简易清除工具» (herramienta sencilla de eliminación de píxeles calientes / líneas defectuosas de la Leica M9) （链接暂停，作者维护中） ; Baidu Netdisk del autor （链接暂停，作者维护中） (código de extracción iu6r) |
+| Copyright y permiso | El copyright pertenece al autor original; **redistribución aquí aprobada por el autor** (2026-12-11). Descarga: 下载暂停（作者维护中） (31.481 bytes, SHA-256 `7c7b51c5c6c1be4203f227b0b51e2bc85fb51591d490e5a3092c2ed9cb182d8e`); canales originales arriba |
 | Tipo | Enmascarado en cámara (escribe la tabla de defectos EEPROM de la cámara) |
 | Cómo se ejecuta | HTML de un solo archivo; doble clic para abrirlo en un navegador en Windows / macOS / Linux; se ejecuta totalmente en local |
 | Archivos | LeicaM9HotPixelRepair.html (92.060 bytes); archivo comprimido LeicaM9HotPixelRepair.zip (31.481 bytes, contiene el mismo HTML) |

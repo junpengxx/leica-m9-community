@@ -95,7 +95,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
-| ⭐ [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | @Dabuliuxiansen (Xiaohongshu) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Original Xiaohongshu post](https://xhslink.com/o/JjZ9Ot4ayn) |
+| ⭐ [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | @Dabuliuxiansen (Xiaohongshu) | 下载暂停（作者维护中） · 链接暂停（作者维护中） |
 | [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |

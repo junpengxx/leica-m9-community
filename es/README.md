@@ -95,7 +95,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
-| ⭐ [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Herramienta web local, oculta píxeles calientes/líneas en cámara; alto riesgo, haz copia antes | @Dabuliuxiansen (Xiaohongshu) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/hot-pixel-tool) · [Publicación original en Xiaohongshu](https://xhslink.com/o/JjZ9Ot4ayn) |
+| ⭐ [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Herramienta web local, oculta píxeles calientes/líneas en cámara; alto riesgo, haz copia antes | @Dabuliuxiansen (Xiaohongshu) | 下载暂停（作者维护中） · 链接暂停（作者维护中） |
 | [FixBadPixels, reparación en posproducción](03-herramientas-reparacion/fixbadpixels.md) | [herramienta M9] | Repara píxeles muertos/líneas en fotos ya hechas, sin tocar la cámara | Eric Chan | [PDF del autor](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Descargar ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom, app de cuarto oscuro](06-investigacion/leica-m-darkroom.md) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-investigacion/m8raw2dng2.md) | [herramienta M8] | RAW de diagnóstico M8 a DNG, reescrito desde cero | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |
