@@ -168,3 +168,5 @@ M9 换了更厚的盖板玻璃、内置红外截止更强，官方说法是不�
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - 本站收录：[uncoded 镜头元数据修正](../03-修复工具/uncoded镜头元数据修正.md)（改回借码写错的 DNG 镜头型号）
 - M Monochrom 说明书（菜单含 Lens detection、6-bit 编码识别）：https://manualmachine.com/leica/10771/1339199-user-manual/
+
+想看全部镜头的编码：[全部镜头 6-bit 编码表](全部镜头6bit编码表.md)

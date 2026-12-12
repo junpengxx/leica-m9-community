@@ -194,3 +194,5 @@ Solo afecta a la corrección en cámara y al EXIF; verifica en una pared blanca.
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - Incluido en este archivo: [uncoded, corrección de metadatos de objetivo](../03-herramientas-reparacion/uncoded.md) (reescribe el nombre de objetivo prestado en los DNG)
 - Manual de la M Monochrom (el menú incluye Lens detection, reconocimiento por codificación 6-bit): https://manualmachine.com/leica/10771/1339199-user-manual/
+
+Todos los códigos: [Tabla completa 6-bit](tabla-completa-codigos-6bit.md)

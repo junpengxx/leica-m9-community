@@ -185,3 +185,5 @@ Borrowing affects in-camera correction and EXIF only; verify on a white wall.
   https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files
 - Listed in this archive: [uncoded lens-metadata fixer](../03-repair-tools/uncoded.md) (rewrites borrowed-code lens names in DNG files)
 - M Monochrom manual (menu includes Lens detection, 6-bit coding recognition): https://manualmachine.com/leica/10771/1339199-user-manual/
+
+All lens codes: [Full 6-bit code table](full-6bit-code-table.md)
